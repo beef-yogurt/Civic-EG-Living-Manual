@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 27, 2026: build your own car
+
+- New settings file, `mycar.js`: choose a car, name, paint and miles, take parts off, write notes on parts and add your own 3D parts.
+- New guide, `BUILD-YOUR-OWN.md`, with examples to copy.
+- Tap the car's name at the top to look at other cars. Lessons switch to the Civic, since that's the car they show.
+- Added a license, credits for sounds and tool models, project notes, and a test that opens six car setups and runs every lesson step.
+
 ## December 27, 2026: name and pictures on GitHub
 
 - Capitalized the project name: Civic EG Living Manual.

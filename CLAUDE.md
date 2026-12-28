@@ -1,0 +1,37 @@
+# Project notes for AI sessions
+
+Read this first. It saves rediscovering the project.
+
+## What it is
+Static page, no build step, no libraries. `index.html` loads the scripts in order. Own WebGL2 renderer. Users are beginners: plain words, few buttons, one action per step, works on a phone.
+
+## Map
+- `g.js` shape kit (`G.box/cyl/tube/ring/sheet/merge/T/R`). `parts.js`, `more.js` part list (`LIB`), one line per part.
+- `cars.js` car list, `MINE` (the real car), `MY` (its part facts). `mycar.js` is the settings file for other people's cars.
+- `build.js` builds every car. For the real car it also merges `body doors cabin hoses details extras plugs`, then `Fit()` applies `fit.js`.
+- `app.js` screens, camera, lessons player, walkthroughs (`Walk`), log (`Garage`). `render.js` drawing.
+- `guide.js`, `lessons2.js` lesson text. `demo*.js` lesson animations. `motion.js`, `grab.js` things that move. `sounds.js` clips.
+- `car.mine` is true only for the detailed Civic. `car.owned` is true for a car from `mycar.js`. Other cars are simple models.
+
+## Coordinates
+Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `body.js`, `more.js`, `build.js` local y = world y + 4.8.
+
+## Traps
+- No `Math.round` on u or v inside a `sheet()` function. Its normals come from small differences, so it goes black.
+- Fastener shifts in `fit.js` are by index within a part id. Adding or reordering bolts shifts them.
+- Never draw the real plate, VIN or the Honda "H" emblem.
+- State uncertain facts as uncertain. Don't invent torque values or part numbers.
+
+## Before every push
+1. `node --check` each changed file.
+2. `python3 tests/check.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
+3. Look at a picture of whatever changed, at desktop and phone size.
+4. Add a plain entry at the top of `CHANGELOG.md`.
+
+The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses `chooser: false`.
+
+## Open tasks
+- Wires hidden behind the dash still touch in places. A few hidden bolts sit slightly off their surface.
+- Simple car bodies have gaps around the fenders and look boxy.
+- Not yet checked: short wide phone screens (800 x 360).
+- `publish.bat` has not been run on Windows.

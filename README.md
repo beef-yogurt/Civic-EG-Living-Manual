@@ -4,6 +4,13 @@ An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX h
 
 ![The car with the hood open](docs/images/hero.jpg)
 
+## Download
+
+**[Download everything (ZIP)](https://github.com/beef-yogurt/Civic-EG-Living-Manual/archive/refs/heads/main.zip)**, unzip it, then pick one:
+
+- **The 1994 Honda Civic EG:** double-click `index.html`. That's the whole manual, ready to use.
+- **Your own car:** open `mycar.js`, change `use: false` to `use: true`, and follow [BUILD-YOUR-OWN.md](BUILD-YOUR-OWN.md).
+
 ## What it does
 
 - **Explore the car.** About 1,600 separate pieces, from body panels down to bolts and washers. Tap one for its name, what it does and what it looks like when it fails.
@@ -11,6 +18,12 @@ An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX h
 - **Work the controls.** Turn the steering wheel, honk the horn, use the lights and wipers, shift gears and slide the heater levers, with sound.
 - **Fix it.** Take-apart walkthroughs show the tools, the bolts and the order. A troubleshooter helps with noises and warning lights.
 - **Keep a log.** Record maintenance by date and mileage.
+
+## Build your own car
+
+Edit one file, `mycar.js`, to set your car, its name and paint, take parts off, write notes on parts and add new 3D parts. [BUILD-YOUR-OWN.md](BUILD-YOUR-OWN.md) walks you through it with examples.
+
+A 1992-95 Civic hatchback gets the full detail. Other cars start as a simple model in the right size, which you can add to.
 
 ## Pictures
 
@@ -46,7 +59,7 @@ The copy opened this way saves your log in that browser only. Features that ask 
 
 ## Send updates to GitHub
 
-On Windows, double-click `publish.bat`. It asks for a short note about what changed, then uploads everything. The first time, it helps you create the repository and GitHub asks you to sign in. It needs [Git for Windows](https://git-scm.com/download/win).
+This is for keeping a copy on your own GitHub. On Windows, double-click `publish.bat`. It asks for your GitHub user name once, then for a short note about what changed, then uploads everything. The first time, it helps you create the repository and GitHub asks you to sign in. It needs [Git for Windows](https://git-scm.com/download/win).
 
 ## How it's built
 
@@ -60,15 +73,22 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
 | `grab.js`, `motion.js`, `sounds.js` | Controls you can move, and their sounds |
 | `render.js`, `app.js`, `app.css` | Drawing, screens and buttons |
+| `cars.js`, `mycar.js` | The list of cars, and the settings for yours |
 
 ## Please read before turning a wrench
 
 Shapes come from photos, parts pictures and measurements, not factory drawings, so some details are estimates. Check torque specs and safety steps in the Honda service manual before you work on a car.
 
+## Test it
+
+`python3 tests/check.py` opens the page with several car setups and runs every lesson step. It needs [Playwright](https://playwright.dev/python/) with Chromium.
+
 ## Changes
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
-## Credits
+## License and credits
+
+The project's own code, shapes and writing are under the [MIT license](LICENSE), so you can copy, change and share them. Sounds, tool models and brand names have their own terms, listed in [NOTICE.md](NOTICE.md).
 
 Sound clips from [soundza.com](https://soundza.com). Several tool models from [Poly Haven](https://polyhaven.com) (CC0). This is a personal project and isn't affiliated with Honda.
