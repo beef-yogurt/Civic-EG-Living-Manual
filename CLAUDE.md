@@ -34,7 +34,6 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses `chooser: false`.
 
 ## Open tasks
-- Finish recording the voice lines that `Talk.recorded()` says are missing.
 - Wires hidden behind the dash still touch in places. A few hidden bolts sit slightly off their surface.
 - Simple car bodies have gaps around the fenders and look boxy.
 - Not yet checked: short wide phone screens (800 x 360).

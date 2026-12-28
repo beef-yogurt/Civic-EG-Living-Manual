@@ -9,7 +9,7 @@ Newest first.
 - Fixed small black dots floating in the air whenever the car was jacked up. They were bolt holes drawn in the wrong place.
 - The core support now moves as one piece when the car is pulled apart.
 - Rebuilt the short ram intake with straight ends, so both blue couplers sit square on the pipe and the filter's neck goes into its coupler.
-- New recorded voices, Mike and Sara, replace the computer's robot voice in the lessons recorded so far.
+- New recorded voices, Mike and Sara, replace the computer's robot voice in every lesson and walkthrough. Pick one under Voice.
 - The web version can be installed on Android, iPhone and computers, and works offline.
 
 ## December 27, 2026: build your own car
