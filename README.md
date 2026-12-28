@@ -63,6 +63,10 @@ A 1992-95 Civic hatchback gets the full detail. Other cars start as a simple mod
 |---|---|
 | ![Lesson: changing a flat](docs/images/flat-tire.jpg) | ![Wind tunnel](docs/images/wind-tunnel.jpg) |
 
+Other cars start from a simple model like these, in the right size and layout:
+
+![Six other cars](docs/images/other-cars.jpg)
+
 ## Open it
 
 There is nothing to install. It needs a browser with 3D graphics turned on.
@@ -80,6 +84,7 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 | Files | What's in them |
 |---|---|
 | `body.js`, `doors.js`, `cabin.js` | Body shell, doors and interior shapes |
+| `shell.js` | The outside of every other car |
 | `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
 | `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |

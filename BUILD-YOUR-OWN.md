@@ -19,7 +19,7 @@ If you still see the original orange Civic, look for a missing comma or quote ma
 | A car in the built-in list | A simple body in the right size, with the right engine layout and drive type. A few hundred pieces |
 | Any other car | The same simple model, sized from the numbers you type in |
 
-The simple models are a starting shape, not a likeness. Panels are plain and some have gaps. Lessons and walkthroughs always show the Civic, so check your own car's manual for steps, sizes and torque.
+The simple models are a starting shape, not a likeness. Every sedan shares the same face, and so does every truck. Lessons and walkthroughs always show the Civic, so check your own car's manual for steps, sizes and torque.
 
 ## Pick the car
 

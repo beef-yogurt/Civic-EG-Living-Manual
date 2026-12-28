@@ -2,6 +2,17 @@
 
 Newest first.
 
+## December 28, 2026: other cars, sounds and clearer jobs
+
+- New bodies for every other car: sedans, coupes, hatchbacks, wagons, SUVs, trucks, convertibles and Jeeps. Panels now meet with no holes, and they have real roof lines, wheel openings, wrapped lights, grilles, bumpers, mirrors and handles.
+- Coolant change: added the radiator's drain valve. A hand opens it, the coolant runs into the pan, and the hand closes it. The radiator cap is set down on the radiator and put back at the end.
+- Gearbox oil: you can now see the oil run into the pan, and the refill is shown through the open hood.
+- Oil cap and radiator cap rest on something instead of floating while you pour.
+- Loosening wheel nuts now shows the hand on the wrench.
+- New sounds for oil draining and dripping, pouring from a bottle, and pumping the jack.
+- Rerouted 14 more wires and hoses that touched other parts, and seated the head bolts.
+- On a phone held sideways, the step card sits beside the picture instead of covering it.
+
 ## December 28, 2026: oil change, intake, voices and installing it
 
 - Oil change redone. The drain pan is in place before the plug comes out. Gloved hands hold the tools and parts, the oil shoots out, slows and drips, and the pan fills. Steps play slower.

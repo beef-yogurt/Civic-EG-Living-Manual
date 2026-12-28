@@ -8,6 +8,7 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 ## Map
 - `g.js` shape kit (`G.box/cyl/tube/ring/sheet/merge/T/R`). `parts.js`, `more.js` part list (`LIB`), one line per part.
 - `cars.js` car list, `MINE` (the real car), `MY` (its part facts). `mycar.js` is the settings file for other people's cars.
+- `shell.js` draws the outside of every simple car. All panels are cut from one body shape (`P()` ends, `side()` sides), so they always meet. Change the shape there, not panel by panel.
 - `build.js` builds every car. For the real car it also merges `body doors cabin hoses details extras plugs`, then `Fit()` applies `fit.js`.
 - `app.js` screens, camera, lessons player, walkthroughs (`Walk`), log (`Garage`). `render.js` drawing.
 - `voice/index.js` maps each line (`Talk.key`) to a sound file, `m*.js` Mike and `f*.js` Sara. If any wording changes, that line falls back to the browser voice until it's recorded again (Kokoro, voices am_michael and af_heart).
@@ -34,7 +35,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses `chooser: false`.
 
 ## Open tasks
-- Wires hidden behind the dash still touch in places. A few hidden bolts sit slightly off their surface.
-- Simple car bodies have gaps around the fenders and look boxy.
-- Not yet checked: short wide phone screens (800 x 360).
+- Most wires that still cross a surface do it on purpose (firewall holes, plugs). A few behind the dash still touch.
+- Simple cars share one generic face per body style. They aren't a likeness of each model.
+- Drain, pour, drip and jack sounds are built from the other clips. Real recordings would be better.
 - `publish.bat` has not been run on Windows.
