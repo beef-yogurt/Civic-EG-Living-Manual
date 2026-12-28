@@ -37,5 +37,4 @@ The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses
 ## Open tasks
 - Most wires that still cross a surface do it on purpose (firewall holes, plugs). A few behind the dash still touch.
 - Simple cars share one generic face per body style. They aren't a likeness of each model.
-- Drain, pour, drip and jack sounds are built from the other clips. Real recordings would be better.
 - `publish.bat` has not been run on Windows.

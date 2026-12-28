@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 28, 2026: better sounds
+
+- Real recordings for the ratchet, oil and coolant dripping, and pouring from a bottle.
+- New AI-made sounds for fluid draining into the pan and for the floor jack. The jack has three takes, so each pump sounds a little different.
+
 ## December 28, 2026: phone held sideways
 
 - During a job or a lesson, the top bar gets out of the way and the picture uses the full height.
