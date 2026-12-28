@@ -2,7 +2,7 @@
 
 An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX hatchback with a JDM B18C swap. Spin it, pull it apart, tap any part to see what it does, and follow step-by-step lessons written for a beginner.
 
-![The car with the hood open](docs/images/hero.jpg)
+![The car](docs/images/hero.jpg)
 
 ## Try it now
 
@@ -85,6 +85,7 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 |---|---|
 | `body.js`, `doors.js`, `cabin.js` | Body shell, doors and interior shapes |
 | `shell.js` | The outside of every other car |
+| `refit.js` | Photo corrections to the real car: header, gearbox plugs, pedals, horn buttons |
 | `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
 | `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
