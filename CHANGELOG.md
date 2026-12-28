@@ -2,6 +2,16 @@
 
 Newest first.
 
+## December 28, 2026: oil change, intake, voices and installing it
+
+- Oil change redone. The drain pan is in place before the plug comes out. Gloved hands hold the tools and parts, the oil shoots out, slows and drips, and the pan fills. Steps play slower.
+- Slowed down every take-apart walkthrough.
+- Fixed small black dots floating in the air whenever the car was jacked up. They were bolt holes drawn in the wrong place.
+- The core support now moves as one piece when the car is pulled apart.
+- Rebuilt the short ram intake with straight ends, so both blue couplers sit square on the pipe and the filter's neck goes into its coupler.
+- New recorded voices, Mike and Sara, replace the computer's robot voice in the lessons recorded so far.
+- The web version can be installed on Android, iPhone and computers, and works offline.
+
 ## December 27, 2026: build your own car
 
 - New settings file, `mycar.js`: choose a car, name, paint and miles, take parts off, write notes on parts and add your own 3D parts.

@@ -4,11 +4,23 @@ An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX h
 
 ![The car with the hood open](docs/images/hero.jpg)
 
+## Try it now
+
+**[Open it in your browser](https://beef-yogurt.github.io/Civic-EG-Living-Manual/)**. Nothing to download. It works on phones, tablets and computers.
+
 ## Download
 
-**[Download everything (ZIP)](https://github.com/beef-yogurt/Civic-EG-Living-Manual/archive/refs/heads/main.zip)**, unzip it, then pick one:
+| Your device | Get it |
+|---|---|
+| **Windows** | [Download ZIP](https://github.com/beef-yogurt/Civic-EG-Living-Manual/archive/refs/heads/main.zip), right-click it, choose **Extract All**, then double-click `index.html` |
+| **Mac** | [Download ZIP](https://github.com/beef-yogurt/Civic-EG-Living-Manual/archive/refs/heads/main.zip), double-click it to unzip, then double-click `index.html` |
+| **Linux** | [Download tar.gz](https://github.com/beef-yogurt/Civic-EG-Living-Manual/archive/refs/heads/main.tar.gz), extract it, then open `index.html` in your browser |
+| **Android** | Open the [web version](https://beef-yogurt.github.io/Civic-EG-Living-Manual/) in Chrome, tap the three dots, then **Add to Home screen** and **Install**. It gets its own icon and also works offline |
+| **iPhone or iPad** | Open the [web version](https://beef-yogurt.github.io/Civic-EG-Living-Manual/) in Safari, tap **Share**, then **Add to Home Screen** |
 
-- **The 1994 Honda Civic EG:** double-click `index.html`. That's the whole manual, ready to use.
+Everyone gets the same files, because the manual runs in a web browser. After downloading, pick one:
+
+- **The 1994 Honda Civic EG:** that's what opens. It's the whole manual, ready to use.
 - **Your own car:** open `mycar.js`, change `use: false` to `use: true`, and follow [BUILD-YOUR-OWN.md](BUILD-YOUR-OWN.md).
 
 ## What it does
@@ -53,7 +65,7 @@ A 1992-95 Civic hatchback gets the full detail. Other cars start as a simple mod
 
 ## Open it
 
-Download the project (green **Code** button, then **Download ZIP**), unzip it, and double-click `index.html`. There is nothing to install. It needs a browser with 3D graphics turned on.
+There is nothing to install. It needs a browser with 3D graphics turned on.
 
 The copy opened this way saves your log in that browser only. Features that ask Claude for help work only in the claude.ai version.
 
@@ -73,6 +85,7 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
 | `grab.js`, `motion.js`, `sounds.js` | Controls you can move, and their sounds |
 | `render.js`, `app.js`, `app.css` | Drawing, screens and buttons |
+| `voice/`, `talk.js` | Recorded lesson voices, and what they say |
 | `cars.js`, `mycar.js` | The list of cars, and the settings for yours |
 
 ## Please read before turning a wrench

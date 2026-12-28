@@ -1,0 +1,24 @@
+{
+ "name": "Civic EG Living Manual",
+ "short_name": "Civic EG",
+ "description": "A 3D car you can take apart, with beginner lessons.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#d6d7d8",
+ "theme_color": "#101a1b",
+ "icons": [
+  {
+   "src": "docs/images/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "docs/images/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
