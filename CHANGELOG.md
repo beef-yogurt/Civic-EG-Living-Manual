@@ -13,6 +13,19 @@ Ideas from the open-source [REA-Car](https://github.com/Qwinty/rea-car) Lamborgh
 - New paint: metal flake that glows when light hits it, and clear coat and glass that mirror crisp lights instead of a gray haze.
 - New check, `tests/lint.py`, finds pieces that touch nothing. Fixed 14 side skirt clips, the hood sticker and the dots under the hood that hung in the air.
 
+## December 28, 2026: mirrors, header, plugs and pedals
+
+- Side mirrors reshaped from a photo: a rounder egg-shaped shell and a thick neck that flares out of the corner cover.
+- The exhaust header is now a 4-2-1: four pipes into two, then one. Shaped from a product photo, not measured.
+- Gearbox drain and fill plugs moved to the passenger side of the gearbox, under the axle. The drain plug has a square hole for a 3/8 ratchet. The gearbox oil job now looks from that side.
+- The dipstick tube and the oxygen sensor wire no longer touch the header.
+- The oil sits in the deep end of the pan.
+- Inner fenders run all the way to the front support on both sides.
+- Pedals sit about 8 cm closer to the front wall.
+- The horn works from the two side buttons only. The airbag isn't a button.
+- Window cranks turn with a plain drag up or down, or a tap, and make no sound.
+- Up close, a sticker can be tilted with a finger, and light slides across it.
+
 ## December 28, 2026: better sounds
 
 - Real recordings for the ratchet, oil and coolant dripping, and pouring from a bottle.
