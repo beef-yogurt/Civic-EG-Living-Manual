@@ -31,6 +31,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 - State uncertain facts as uncertain. Don't invent torque values or part numbers.
 
 ## Before every push
+0. More than one chat works on this project. `git fetch` first and merge `origin/main`. Never copy whole files from an older working folder over the repo: `app.js`, `build.js`, `render.js`, `index.html` and `app.css` hold changes from several chats. The claude.ai page must get the merged files too.
 1. `node --check` each changed file.
 2. `python3 tests/check.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
 3. If a shape moved, `python3 tests/lint.py` (1 minute). It lists pieces that touch nothing. Keys, heater doors and lock faces are fine, they only show in use.
