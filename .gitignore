@@ -1,0 +1,19 @@
+# Windows and Mac clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.tmp
+*.bak
+*.log
+~$*
+
+# Private things that should never be uploaded
+.env
+*.key
+*.pem

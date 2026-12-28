@@ -1,0 +1,23 @@
+# Changes
+
+Newest first.
+
+## December 27, 2026: wires, bolts, trim and phone checks
+
+- Rerouted about 40 wires and hoses that passed through other parts in the engine bay and under the dash.
+- Moved the stereo wires so they no longer end inside the floor air duct.
+- Seated the throttle body bolts, header nuts and intake nuts against their surfaces.
+- Closed the gap in the black trim along the front fenders, where the orange inner fender showed through.
+- Checked 44 lesson steps at phone size. Pulled the camera back when the trunk floor lifts, made the jump-start tags larger, and fixed the highlight ring that circled the wrong tire.
+
+## December 27, 2026: controls, sounds and rebuilt parts
+
+- The steering wheel turns by hand, the horn honks while you hold it, and the wiper stalk has off, now and then, slow and fast.
+- Air noise follows the fan speed.
+- Separate sounds for latches, doors, caps, switches, the ratchet, clamps and pouring.
+- Rebuilt the core support, coolant bottle, washer bottle, door jambs and wheel spacers from reference pictures.
+- Set the battery label flat on the battery.
+
+## Earlier in December 2026
+
+- Built the car, the parts list, the lessons, the repair walkthroughs, the troubleshooter, the wind tunnel and the maintenance log.

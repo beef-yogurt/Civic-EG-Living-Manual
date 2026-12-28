@@ -1,0 +1,35 @@
+// Wind tunnel: smoke lines from a coarse 3D airflow solve of this car, plus drag math from published numbers.
+const Tunnel = (() => {
+  // [name, on your car now?, low %, middle %, high % change in drag, what it's based on, 1 = published figure, parts to hide when off]
+  const MODS = {
+    spoiler: ['Backyard Special style spoiler', 1, 0, 5, 8, 'Tests on hatchbacks run from 6% less drag to 8% more. Steep spoilers like yours add drag, and they cut lift at the back.', 1, ['spoiler']],
+    low: ['Lowered on Teins', 1, -10, -7, -3, 'One study found about 0.015 less Cd for every 30 mm. This assumes about 2 inches lower, judged from your photo.', 1, []],
+    lip: ['SiR style front lip', 1, -3, 0, 3, 'I couldn\'t find a test of this lip. Small lips usually do more for lift than drag.', 0, ['lip']],
+    mud: ['Mud guards', 1, 0, 1.5, 3, 'My estimate. I couldn\'t find a test.', 0, ['mudguard']],
+    rain: ['Rain guards', 1, 0, 1, 2, 'My estimate. I couldn\'t find a test.', 0, ['rainguard']],
+    nomir: ['Side mirrors removed', 0, -5, -3.5, -2, 'Studies found mirrors add 2% to 5%. Check your state\'s mirror law.', 1, []],
+    win: ['Windows down', 0, 3, 5, 7, 'Car engineering notes list about 5% more.', 1, []],
+    cover: ['Smooth wheel covers', 0, -2.7, -2, -1, 'One study found up to 2.7% less.', 1, []],
+    belly: ['Flat panels underneath', 0, -7, -4, -1, 'Car engineering notes list 1% to 7% less.', 1, []],
+    block: ['Half-blocked grille', 0, -4, -2, 0, 'My estimate. Less air through the engine bay means less drag. Watch the temperature.', 0, []],
+    split: ['Front splitter', 0, -2, 2, 5, 'My estimate. It depends a lot on shape and height. It\'s for front grip.', 0, []],
+    wing: ['Adjustable rear wing', 0, 6, 12, 25, 'My estimate. The steeper the angle, the more grip and the more drag.', 0, []],
+    duct: ['Roof edge deflector, instead of the spoiler', 0, 0, 3, 6, 'My estimate. It blows clean air down the back glass.', 0, []] };
+  const S = { on: false, mph: 70, m: {}, t: 0 }; for (const k in MODS) S.m[k] = !!MODS[k][1];
+  const CD0 = .31, AREA = 1.85, RHO = 1.2, KG = 1150, CRR = .012, WHP = 145;
+  const sums = set => { let mid = 0, a = 0, b = 0; for (const k in MODS) if (set[k]) { const [, , lo, m, hi] = MODS[k]; mid += m; a += (m - lo) ** 2; b += (hi - m) ** 2; } return [mid - Math.sqrt(a), mid, mid + Math.sqrt(b)]; };
+  const calc = (pct, mph) => { const v = mph * .44704, cda = CD0 * AREA * (1 + pct / 100), f = .5 * RHO * cda * v * v, roll = CRR * KG * 9.81; let t = 30; for (let i = 0; i < 40; i++) t -= (.5 * RHO * cda * t ** 3 + roll * t - WHP * 745.7) / (1.5 * RHO * cda * t * t + roll); return { cd: CD0 * (1 + pct / 100), lb: f / 4.448, hp: f * v / 745.7, all: (f + roll) * v / 745.7, top: t / .44704 }; };
+  const stage = () => S.m.spoiler ? 'now' : S.m.low || S.m.lip ? 'clean' : 'stock';
+  const hides = id => { if (S.m.duct && id === 'spoiler') return true; for (const k in MODS) if (!S.m[k] && MODS[k][7].includes(id)) return true; return S.m.nomir && (id === 'mirror' || id === 'sticker'); };
+  // ---------- smoke
+  let P = null, gl = null; const buf = {};
+  const make = g => { gl = g; const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, '#version 300 es\nprecision highp float;\n' + s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(o)); return o; }, p = gl.createProgram();
+    gl.attachShader(p, sh(gl.VERTEX_SHADER, 'layout(location=0) in vec3 a;layout(location=1) in vec3 b;layout(location=2) in vec4 q;uniform mat4 VP;uniform vec2 R;uniform float W,T;out vec3 o;out float s;vec3 wob(vec3 p,float sp,float h){float k=smoothstep(.95,.25,sp)*3.2;return p+k*vec3(sin(p.x*.11+T*11.+h*40.),cos(p.x*.13-T*9.+h*31.),sin(p.x*.09+T*10.+h*17.));}void main(){vec4 A=VP*vec4(wob(a,q.z,q.w),1.),B=VP*vec4(wob(b,q.z,q.w),1.);vec2 d=(B.xy/max(B.w,.01)-A.xy/max(A.w,.01))*R;float l=length(d);d=l>1e-5?d/l:vec2(1.,0.);vec2 n=vec2(-d.y,d.x);A.xy+=n*q.x*W/R*A.w;gl_Position=A;o=q.yzw;s=q.x;}'));
+    gl.attachShader(p, sh(gl.FRAGMENT_SHADER, 'in vec3 o;in float s;uniform float T,KS,DK,ST;out vec4 c;void main(){float sp=o.y,ph=fract(o.x-T+o.z);float p2=fract((o.x-T)*2.7+o.z*3.);float pulse=mix(smoothstep(.15,.8,ph)*smoothstep(1.,.93,ph)*(.62+.38*smoothstep(.2,.9,p2)),.75,ST);float e=1.-s*s;vec3 slow=vec3(.95,.13,.04),mid=mix(vec3(.12,.5,.52),vec3(.75,.93,.93),DK),fast=mix(vec3(.05,.12,.75),vec3(.25,.5,1.),DK);vec3 k=sp<1.?mix(slow,mid,smoothstep(.25,.92,sp)):mix(mid,fast,smoothstep(1.03,1.3,sp));float al=(.07+.9*pulse)*e;c=vec4(k*al*KS*1.15,al);}'));
+    gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p)); P = { p }; for (const u of ['VP', 'R', 'W', 'T', 'KS', 'DK', 'ST']) P[u] = gl.getUniformLocation(p, u); };
+  const load = k => { if (buf[k]) return buf[k]; const w = WIND[k], raw = atob(w.d), u8 = new Uint8Array(raw.length); for (let i = 0; i < raw.length; i++) u8[i] = raw.charCodeAt(i); const D = new Int16Array(u8.buffer), V = [], I = []; let o = 0, nv = 0;
+    w.n.forEach((n, L) => { [1, -1].forEach(sd => { let t = 0; const pt = i => [D[(o + i) * 4] / 10, D[(o + i) * 4 + 1] / 10, sd * D[(o + i) * 4 + 2] / 10]; for (let i = 0; i < n; i++) { const a = pt(i), nx = i < n - 1 ? pt(i + 1) : a.map((v, q) => 2 * v - pt(i - 1)[q]), sp = D[(o + i) * 4 + 3] / 1000; [-1, 1].forEach(e => V.push(...a, ...nx, e, t, sp, (L * .618 + (sd > 0 ? 0 : .37)) % 1)); t += Math.hypot(nx[0] - a[0], nx[1] - a[1], nx[2] - a[2]) / Math.max(sp, .15) / 95; if (i < n - 1) { const b = nv + i * 2; I.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); } } nv += n * 2; }); o += n; });
+    const vao = gl.createVertexArray(); gl.bindVertexArray(vao); const vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(V), gl.STATIC_DRAW); [[0, 3, 0], [1, 3, 12], [2, 4, 24]].forEach(([l, n, f]) => { gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, n, gl.FLOAT, false, 40, f); }); const ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint32Array(I), gl.STATIC_DRAW); gl.bindVertexArray(null); return buf[k] = { vao, n: I.length }; };
+  const draw = (g, VP, w, h, px, KS, dark, still) => { if (!S.on || typeof WIND === 'undefined') return; if (!P) make(g); const b = load(stage()); gl.useProgram(P.p); gl.uniformMatrix4fv(P.VP, false, VP); gl.uniform2f(P.R, w, h); gl.uniform1f(P.W, 1.9 * px); gl.uniform1f(P.T, S.t); gl.uniform1f(P.KS, KS); gl.uniform1f(P.DK, dark); gl.uniform1f(P.ST, still ? 1 : 0); gl.bindVertexArray(b.vao); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); gl.disable(gl.CULL_FACE); gl.drawElements(gl.TRIANGLES, b.n, gl.UNSIGNED_INT, 0); gl.bindVertexArray(null); gl.depthMask(true); gl.disable(gl.BLEND); };
+  return { S, MODS, sums, calc, hides, draw, stage, tick: dt => { S.t += dt * S.mph / 70 * .62; S.roll = (S.roll || 0) + dt * S.mph * .44704 / .2925 * 57.3; } };
+})();

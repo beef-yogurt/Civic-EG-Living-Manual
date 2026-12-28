@@ -1,0 +1,56 @@
+# Civic EG living manual
+
+An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX hatchback with a JDM B18C swap. Spin it, pull it apart, tap any part to see what it does, and follow step-by-step lessons written for a beginner.
+
+![The car with the hood open](docs/images/hero.jpg)
+
+## What it does
+
+- **Explore the car.** About 1,600 separate pieces, from body panels down to bolts and washers. Tap one for its name, what it does and what it looks like when it fails.
+- **Learn step by step.** Lessons move the car, the camera, the tools and a pair of gloved hands for you: gas, stick shift, oil, tires, jump-starts, spark plugs and more.
+- **Work the controls.** Turn the steering wheel, honk the horn, use the lights and wipers, shift gears and slide the heater levers, with sound.
+- **Fix it.** Take-apart walkthroughs show the tools, the bolts and the order. A troubleshooter helps with noises and warning lights.
+- **Keep a log.** Record maintenance by date and mileage.
+
+| Engine bay | Inside |
+|---|---|
+| ![Engine bay](docs/images/engine.jpg) | ![Steering wheel and dash](docs/images/inside.jpg) |
+
+| Core support | Changing a flat |
+|---|---|
+| ![Front structure with the bumper removed](docs/images/core-support.jpg) | ![A lesson step changing a tire](docs/images/flat-tire.jpg) |
+
+## Open it
+
+Download the project (green **Code** button, then **Download ZIP**), unzip it, and double-click `index.html`. There is nothing to install. It needs a browser with 3D graphics turned on.
+
+The copy opened this way saves your log in that browser only. Features that ask Claude for help work only in the claude.ai version.
+
+## Send updates to GitHub
+
+On Windows, double-click `publish.bat`. It asks for a short note about what changed, then uploads everything. The first time, it helps you create the repository and GitHub asks you to sign in. It needs [Git for Windows](https://git-scm.com/download/win).
+
+## How it's built
+
+Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries and no build step.
+
+| Files | What's in them |
+|---|---|
+| `body.js`, `doors.js`, `cabin.js` | Body shell, doors and interior shapes |
+| `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
+| `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
+| `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
+| `grab.js`, `motion.js`, `sounds.js` | Controls you can move, and their sounds |
+| `render.js`, `app.js`, `app.css` | Drawing, screens and buttons |
+
+## Please read before turning a wrench
+
+Shapes come from photos, parts pictures and measurements, not factory drawings, so some details are estimates. Check torque specs and safety steps in the Honda service manual before you work on a car.
+
+## Changes
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
+## Credits
+
+Sound clips from [soundza.com](https://soundza.com). Several tool models from [Poly Haven](https://polyhaven.com) (CC0). This is a personal project and isn't affiliated with Honda.

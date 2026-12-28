@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Civic EG 3D parts explorer</title>
+<meta name="claude:search" content="A living repair manual for a Thermal Orange 1994 Honda Civic hatchback VX with a B18C swap. Spin a detailed 3D car, pull it apart down to bearings and bolts, watch the engine run in step-by-step lessons, troubleshoot problems, follow repair walk-throughs, track maintenance from Honda's schedule, keep a private logbook, see which grease goes where, and get a ranked toolbag. Buttons link to RockAuto, Honda and Acura dealers and tuning shops.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<header>
+  <button id="carbtn" type="button" aria-haspopup="dialog"><b id="car">1994 Civic VX with B18C swap</b><span id="carsub">Loading your car</span></button>
+  <form id="find" autocomplete="off"><input id="q" type="search" placeholder="Search parts, how-tos, problems" aria-label="Search parts, how-tos and problems"><ul id="hits" hidden></ul></form>
+</header>
+<main>
+  <section id="stage" aria-label="3D model">
+    <canvas id="gl" tabindex="0" aria-label="3D car. Drag to spin, pinch or scroll to zoom, tap a part."></canvas>
+    <div id="boot" role="status"><b>Building your car</b><span>Drawing about 1,600 parts. This takes a few seconds.</span></div><div id="labels"></div><div id="tip" hidden></div>
+    <div id="viewbox"><div id="quick" role="group" aria-label="Look at"></div><button id="viewbtn" type="button" aria-expanded="false" aria-controls="views">More</button><div id="views" role="group" aria-label="More views" hidden></div></div>
+    <p id="where" hidden></p>
+    <div id="zoom" role="group" aria-label="Zoom"><button id="zin" type="button" aria-label="Zoom in">+</button><button id="zout" type="button" aria-label="Zoom out">−</button></div>
+    <p id="hint" hidden>Drag to spin, zoom in, tap a part</p>
+    <div id="tools"><label id="ex"><span id="exl">Pull apart</span><input id="explode" type="range" min="0" max="100" value="0"></label><button id="xray" type="button" aria-pressed="false" hidden>X-Ray</button><button id="reset" type="button">Start over</button></div>
+    <p id="fail" hidden>This browser can't draw 3D graphics. Turn on hardware acceleration in its settings, or try another browser.</p>
+  </section>
+  <div id="side"><button id="size" type="button" aria-label="Make the text area bigger" aria-expanded="false"></button><nav id="tabs" aria-label="Sections"></nav><aside id="info" aria-live="polite"></aside></div>
+</main>
+<dialog id="picker"><form method="dialog"><h2>Pick your car</h2>
+  <button id="mine" type="button"><b>My Civic</b><span>1994 VX hatch, B18C, GS-R 5-speed</span></button>
+  <div class="sel"><label>Year<select id="py"></select></label><label>Make<select id="pm"></select></label><label>Model<select id="po"></select></label><label>Trim or engine<select id="pt"></select></label></div>
+  <button id="pgo" class="big" type="button">Show this car</button><p id="pmsg" class="mute"></p>
+  <details id="other"><summary>My car isn't listed</summary><p class="mute" id="othernote">Type it in and Claude will estimate its size and layout. It's marked as an estimate, with no part numbers or torque specs.</p><label>Year, make, model and engine<input id="ot" placeholder="1987 Buick Regal 3.8L V6"></label><button id="ogo" type="button">Build it</button></details>
+  <button value="x" id="pclose">Close</button></form></dialog>
+<script src="g.js"></script><script src="parts.js"></script><script src="more.js"></script><script src="cars.js"></script><script src="plugs.js"></script><script src="decals.js"></script><script src="body.js"></script><script src="hoses.js"></script><script src="cabin.js"></script><script src="doors.js"></script><script src="details.js"></script><script src="sounds.js"></script><script src="extras.js"></script><script src="fit.js"></script><script src="build.js"></script><script src="render.js"></script><script src="shops.js"></script><script src="mods.js"></script><script src="care.js"></script><script src="facts.js"></script><script src="lessons2.js"></script><script src="guide.js"></script><script src="wind.js"></script><script src="tunnel.js"></script><script src="motion.js"></script><script src="thumbs.js"></script><script src="tree.js"></script><script src="tools3d.js"></script><script src="shop.js"></script><script src="toolguide.js"></script><script src="person.js"></script><script src="talk.js"></script><script src="demo.js"></script><script src="demo2.js"></script><script src="demo3.js"></script><script src="tryon.js"></script><script src="grab.js"></script><script src="uses.js"></script><script src="ways.js"></script><script src="app.js"></script>
+</body></html>
