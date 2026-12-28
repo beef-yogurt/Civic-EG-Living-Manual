@@ -11,7 +11,7 @@ if /i not "%~1"=="run" (
 cd /d "%~2"
 
 set "OWNER=beef-yogurt"
-set "REPO=civic-eg-living-manual"
+set "REPO=Civic-EG-Living-Manual"
 set "FIRST="
 set "URL=https://github.com/%OWNER%/%REPO%.git"
 

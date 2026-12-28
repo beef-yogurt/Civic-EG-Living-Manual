@@ -1,4 +1,4 @@
-# Civic EG living manual
+# Civic EG Living Manual
 
 An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX hatchback with a JDM B18C swap. Spin it, pull it apart, tap any part to see what it does, and follow step-by-step lessons written for a beginner.
 
@@ -12,13 +12,31 @@ An interactive 3D model of one real car: my Thermal Orange 1994 Honda Civic VX h
 - **Fix it.** Take-apart walkthroughs show the tools, the bolts and the order. A troubleshooter helps with noises and warning lights.
 - **Keep a log.** Record maintenance by date and mileage.
 
-| Engine bay | Inside |
-|---|---|
-| ![Engine bay](docs/images/engine.jpg) | ![Steering wheel and dash](docs/images/inside.jpg) |
+## Pictures
 
-| Core support | Changing a flat |
+| Rear view | Engine bay |
 |---|---|
-| ![Front structure with the bumper removed](docs/images/core-support.jpg) | ![A lesson step changing a tire](docs/images/flat-tire.jpg) |
+| ![Rear view](docs/images/rear.jpg) | ![Engine bay](docs/images/engine.jpg) |
+
+| See-through body | Every part pulled apart |
+|---|---|
+| ![See-through body](docs/images/see-through.jpg) | ![Every part pulled apart](docs/images/every-part.jpg) |
+
+| Engine apart | Wheel, brake and coilover apart |
+|---|---|
+| ![Engine apart](docs/images/engine-apart.jpg) | ![Wheel, brake and coilover apart](docs/images/wheel-apart.jpg) |
+
+| Inside | Learning the stick shift |
+|---|---|
+| ![Inside](docs/images/inside.jpg) | ![Learning the stick shift](docs/images/stick.jpg) |
+
+| Underneath | Front structure, bumper off |
+|---|---|
+| ![Underneath](docs/images/underneath.jpg) | ![Front structure, bumper off](docs/images/core-support.jpg) |
+
+| Lesson: changing a flat | Wind tunnel |
+|---|---|
+| ![Lesson: changing a flat](docs/images/flat-tire.jpg) | ![Wind tunnel](docs/images/wind-tunnel.jpg) |
 
 ## Open it
 

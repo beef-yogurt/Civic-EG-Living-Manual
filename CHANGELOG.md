@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 27, 2026: name and pictures on GitHub
+
+- Capitalized the project name: Civic EG Living Manual.
+- Added eight pictures to the main page: rear view, see-through body, every part pulled apart, engine apart, wheel and coilover apart, underneath, stick shift lesson and wind tunnel.
+
 ## December 27, 2026: wires, bolts, trim and phone checks
 
 - Rerouted about 40 wires and hoses that passed through other parts in the engine bay and under the dash.
