@@ -331,6 +331,6 @@ const buildCar = C => {
   { // airbag warning on the driver's visor, readable when the visor is up
     const { w, h } = Decals.ART.visorsrs; FIN.push({ id: 'visor', g: Decals.uv((a, b) => [-115.8 - b, 112.95 + b * .25 - .08, -24 + a], w, h, 'visorsrs', 2, 2), m: T(0, 0, 0), c: LOOK.label, e: [0, 0, 0] }); }
   // the core support is one welded piece, so it moves as one. Only its bolts and brackets come away
-  const DONE = Fit(egPlugs(Refine5(Refine4(Refine.shift(Extras.shift([...FIN, ...CL], LOOK)))))); for (const s of DONE) if (s.id === 'radsupport') s.e = s.c === LOOK.gold ? [58, 24, 0] : s.c === LOOK.trim ? [58, 14, 0] : [58, 0, 0];
+  const DONE = Settle(Fit(egPlugs(Refine5(Refine4(Refine.shift(Extras.shift([...FIN, ...CL], LOOK))))))); for (const s of DONE) if (s.id === 'radsupport') s.e = s.c === LOOK.gold ? [58, 24, 0] : s.c === LOOK.trim ? [58, 14, 0] : [58, 0, 0];
   return DONE;
 };
