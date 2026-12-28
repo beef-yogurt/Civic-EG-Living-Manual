@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 28, 2026: phone held sideways
+
+- During a job or a lesson, the top bar gets out of the way and the picture uses the full height.
+- Turning the phone keeps you on the same step, looking at the same part.
+- The More menu fits short screens and scrolls to the last item.
+- The step text is bigger, and "Read it to me" no longer hides behind Next.
+
 ## December 28, 2026: other cars, sounds and clearer jobs
 
 - New bodies for every other car: sedans, coupes, hatchbacks, wagons, SUVs, trucks, convertibles and Jeeps. Panels now meet with no holes, and they have real roof lines, wheel openings, wrapped lights, grilles, bumpers, mirrors and handles.

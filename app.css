@@ -173,5 +173,14 @@ button,a,summary,label.tick,input,select{touch-action:manipulation;-webkit-tap-h
 #gate{position:absolute;right:14px;top:70px;width:128px;background:rgba(20,26,28,.92);border-radius:12px;padding:8px 6px 4px;z-index:3;pointer-events:none}#gate svg{display:block;width:100%}
 @media(max-width:860px),(max-height:540px){#cue{font-size:15px;padding:7px 12px;top:10px}#gate{width:92px;top:64px;right:9px}}
 
-/* phone held sideways: the step card sits beside the picture, not over it */
-@media(orientation:landscape) and (max-height:540px) and (max-width:1000px){body.walking #nav{position:fixed;left:56vw;right:0;top:48px;bottom:0;max-height:none;border-radius:0;box-shadow:none;border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:auto}body.walking #nav .ctl{margin-top:auto}}
+/* phone held sideways: the step card sits beside the picture, and the bars get out of the way during a job or a lesson */
+@media(orientation:landscape) and (max-height:540px){
+#viewbox #views{max-height:calc(100dvh - 118px);overflow:auto;overscroll-behavior:contain}
+body.walking header,body:has(#info.lesson>.dots) header,body:has(#info.lesson>.dots) #tabs{display:none}
+body.walking #nav{position:fixed;left:calc(100vw - max(300px,44vw));right:0;top:0;bottom:0;max-width:none;max-height:none;margin:0;border:0;border-left:1px solid var(--line);border-radius:0;box-shadow:none;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;padding:4px 14px 10px}
+body.walking #nav>*{flex:none}
+body.walking #nav .ctl{margin-top:auto;bottom:-10px;margin-bottom:-10px;padding-bottom:10px}
+body.walking #nav .say{font-size:17px}
+#nav .head span{white-space:nowrap}#nav .head .link{padding:0 7px}
+}
+@media(orientation:landscape) and (max-height:350px){#hint{display:none!important}body.walking #nav:has(.picks) .ctl{position:static;margin-top:6px}body.walking #nav:has(.picks) .mute{display:none}body.walking #nav .picks{gap:6px;margin:4px 0}body.walking #nav .picks button{font-size:14px;line-height:1.2;min-height:44px;padding:5px 10px}}
