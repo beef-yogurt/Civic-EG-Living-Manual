@@ -2,16 +2,16 @@
 
 Newest first.
 
-## December 28, 2026: engine sound, new paint and a floating-part checker
+## December 28, 2026: lines under the car, caps, plug wires and seats
 
-Ideas from the open-source [REA-Car](https://github.com/Qwinty/rea-car) Lamborghini project (MIT). The code here is our own.
-
-- The engine makes sound now. It's worked out from how a B18C runs: four cylinders firing 1-3-4-2, the header and exhaust, the short ram intake and the valves. The starter cranks, it catches, idles, revs and shuts off.
-- The note changes at about 4,400 rpm, where the US GS-R engine's VTEC switches cams.
-- It sounds different by the tailpipe, over the engine and inside the car. It also plays in the driving lessons.
-- New Start engine button, then Hold to rev, with a live rpm reading. The Sounds setting turns it off.
-- New paint: metal flake that glows when light hits it, and clear coat and glass that mirror crisp lights instead of a gray haze.
-- New check, `tests/lint.py`, finds pieces that touch nothing. Fixed 14 side skirt clips, the hood sticker and the dots under the hood that hung in the air.
+- Brake, fuel and parking brake lines now run against the body with clips and bolts, and go around the gas tank instead of through it. Hose brackets added at the back wheels.
+- No more fuel color showing through the bottom of the gas tank.
+- Tap the washer bottle or the coolant bottle to open its cap. On the radiator cap, the red lever lifts first to let pressure out, then the cap turns and comes off. Tap the lever by itself to try it.
+- Valve cover: a deeper channel carries the plug wires under the plate and out the end. The plate now covers the hole at the driver's end.
+- Each plug wire has its cylinder number printed on it.
+- The A/C high side valve sits beside the low side valve, at the same height.
+- Seats rest on brackets bolted to the sliding rails, and the slide bar joins both rails.
+- Front and rear badges are larger. They're this project's own EG design.
 
 ## December 28, 2026: mirrors, header, plugs and pedals
 
