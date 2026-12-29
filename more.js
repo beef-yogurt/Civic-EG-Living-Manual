@@ -166,7 +166,7 @@ airbag|Driver's airbag|interior|Inflates in a crash. It's inside the middle of t
 airbagp|Passenger airbag|interior|Inflates in a crash, from the lid on top of the dash.|The SRS light stays on. Never mount a phone or gauge on this lid.|5|Airbag shop|None. Leave this to a trained tech||Plastic cover, nylon bag|car
 phonemount|Phone mount|interior|Clips to the center vent.|Droops, or cracks the vent slats.|1|1 min|None||Plastic|car
 usb|USB charger|interior|Charges your phone. The green light means it has power.|No light. Check its fuse.|1|30 min|Trim tool||Plastic, electronics|car
-switches|Dash switches|interior|Dimmer on the left, rear defroster on the right.|Stuck, or no light.|1|20 min|Trim tool||Plastic, copper|car
+switches|Dash switches|interior|A VX has blank covers and a coin pocket on the left, and the rear defroster button on the right.|Stuck, or no light.|1|20 min|Trim tool||Plastic, copper|car
 floormat|Floor mats|interior|Checkered mats that protect the carpet.|Sliding under the pedals. Keep the driver's mat hooked down.|1|1 min|None|interior,floor+mat,741|Carpet, rubber|car
 plugcover|Spark plug cover|engine|The brushed plate down the middle. It hides the plugs and wires.|Rattles if a nut is loose.|1|5 min|10 mm socket||Aluminum|car
 plugcoverbolt|Plug cover nut|engine|Holds the plate down. There are 4.|Strips if you lean on it. Just snug.|1|5 min|10 mm socket||Steel|car
@@ -306,7 +306,7 @@ const GROUNDS = [
   { p: [9.4, 61.6, 9.4], n: 3, e: [0, 60, 24], w: [[8.2, 63, 8], [3.6, 64.2, 5.6], [-1, 62.6, 3.4], [-3.4, 60.4, 2.4]] },
   { p: [46.4, 61.7, -49.4], n: 3, e: [40, 20, -30], w: [[45, 62.2, -48.4], [40.4, 62.2, -46.6], [33, 60, -47.4], [27, 58, -51], [22.4, 56.6, -57.6]] },
   { p: [20, 62.5, 62.4], n: 2, e: [20, 40, 40], w: [[18.8, 62.9, 60.6], [16.4, 60.4, 54], [15, 54, 46], [14, 51, 40.4]] },
-  { p: [-60, 54, -66.2], r: [90, 0, 0], n: 3, e: [0, 10, 40], w: [[-60, 55.4, -65.4], [-57.6, 58, -64], [-56, 63, -62.4], [-57, 68, -58]] },
+  { p: [-60, 54, -66.2], r: [90, 0, 0], n: 3, e: [0, 10, 40], w: [[-60, 55.4, -65.4], [-57.4, 58, -64], [-57, 61, -61.8], [-58, 63, -57.6]] },
   { p: [-60, 58, 66.2], r: [-90, 0, 0], n: 3, e: [0, 10, -40], w: [[-60, 59.4, 65.4], [-57.8, 62, 64], [-56, 66, 62], [-57, 70, 57]] },
   { p: [-290, 62, -61], r: [90, 0, 0], n: 2, e: [-20, 20, 30], w: [[-289, 63.4, -60.6], [-285, 66, -60], [-279, 68, -60], [-272, 68, -60.6]] }];
 // what sits behind the dash face: stereo body and its cage, the airbag's bolts, covers, cable reel, control unit and yellow wiring. Laid out from the owner's own Honda manual, section 23
@@ -316,7 +316,7 @@ const behindDash = ({ add, curve }) => { const { box, cyl, ring, lathe, tube, sh
     add('radio', merge([box(13, 4.9, 17.4, .3), T(-76.6, y, z)], ...Array.from({ length: 9 }, (_, i) => [box(.2, 3.6, 1, .1), T(-70, y, z - 6 + i * 1.5)]), [cyl(1.4, .8, 6), mul(T(-69.8, y + .8, z + 6.6), Z90)]), I, 'steel', [-34, 0, 0]);
     add('radiocage', merge(...[-1, 1].flatMap(k => [[box(12, .12, 18.4, .05), T(-77.4, y + k * 2.62, z)], [box(12, 5.3, .12, .05), T(-77.4, y, z + k * 9.15)]]), ...[-6, -2, 2, 6].flatMap(q => [-1, 1].map(k => [box(1.6, .1, 1.1, .04), mul(T(-73.4, y + k * 3, z + q), R(0, 0, k * 24))]))), I, 'alu', [-14, 0, 0]);
     [['YEL', 'Always has power. Keeps the memory and clock.'], ['RED', 'Power with the key on.'], ['BLK', 'Ground.'], ['BLU', 'Power antenna. Not used here, since your antenna is manual.'], ['BLU/WHT', 'Turns on an amplifier. You need this one for a subwoofer.'], ['WHT', 'Left front speaker, plus.'], ['WHT/BLK', 'Left front speaker, minus.'], ['GRY', 'Right front speaker, plus.'], ['GRY/BLK', 'Right front speaker, minus.'], ['GRN', 'Left rear speaker, plus.'], ['GRN/BLK', 'Left rear speaker, minus.'], ['VIO', 'Right rear speaker, plus.'], ['VIO/BLK', 'Right rear speaker, minus.']].forEach(([w, t], i) => { const [a, b] = w.split('/'), u = i % 2, k = (i - 6) * .3; wire2([[-69, y - .2 - u * .5, z - 1.5 + k], [-66, y - .6 - u * .4, z - 1.6 + k * .9], [-62.4, y - 2.4 - u * .3, z - 4 + k * .5], [-60.4, y - 3.6, z - 8 + k * .35], [-59.6, y - 3.8, z - 11.5 + k * .3]], .12, a, b).forEach((g, q) => { if (!g) return; g.nm = wireName(w) + ' on the stereo'; g.nt = t; add('radiowire', g, I, 'w' + (q ? b : a), [-10, 0, 0]); }); }); add('radiowire', box(1.8, 1.8, 4.4, .25), T(-69.2, y - .4, z - 1.5), 'pgray', [-14, 0, 0]);
-    add('radiowire', merge([tb([[-69.4, y + 1, z + 5.4], [-66, y + .8, z + 6], [-62, y + 4, z + 8], [-58, y + 9, z + 12]], .22), I], [cyl(.42, 1.6, 14), mul(T(-69.6, y + 1, z + 5.4), Z90)]), I, 'black', [-14, 0, 0]); }
+    add('radiowire', merge([tb([[-69.4, y + 1, z + 5.4], [-67.4, y + 1.4, z + 4], [-66.6, y + 5, z - 4], [-65, y + 8.6, z - 12], [-61, y + 12, z - 26], [-55, y + 14, z - 44], [-49, y + 13.6, z - 60], [-47, y + 13, z - 66]], .22), I], [cyl(.42, 1.6, 14), mul(T(-69.6, y + 1, z + 5.4), Z90)]), I, 'black', [-14, 0, 0]); }
   const at = (x, y, z, r) => r ? mul(W, T(x, y, z), r) : mul(W, T(x, y, z));
   // steering wheel hub: small lid behind the hub that holds the red short connector, side caps, two T30 Torx bolts, center nut
   add('srspanel', merge([box(2.6, 1.1, 7.4, .5), at(-7.2, -2.2, 0)], [box(1.6, .4, 5.4, .2), at(-7.2, -2.9, 0)]), I, 'trim', [-10, -30, 0]); add('srspanel', bolt(.6, 1.4, 1), at(-7.2, -3.1, 0, R(180, 0, 0)), 'dark', [-10, -40, 0]);

@@ -63,6 +63,8 @@ A 1992-95 Civic hatchback gets the full detail. Other cars start as a simple mod
 |---|---|
 | ![Lesson: changing a flat](docs/images/flat-tire.jpg) | ![Wind tunnel](docs/images/wind-tunnel.jpg) |
 
+![The dash](docs/images/dash.jpg)
+
 Other cars start from a simple model like these, in the right size and layout:
 
 ![Six other cars](docs/images/other-cars.jpg)

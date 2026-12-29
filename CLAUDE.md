@@ -19,6 +19,7 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - `voice/index.js` maps each line (`Talk.key`) to a sound file, `m*.js` Mike and `f*.js` Sara. If any wording changes, that line falls back to the browser voice until it's recorded again (Kokoro, voices am_michael and af_heart).
 - `engine.js` engine sound. `makeEngineSynth` makes short loops at ten speeds (runs in Node too), `EngineSound` plays them and draws the Start engine button. It reads the page through `EngineSound.hook` in `app.js`. All loops stay locked to one crank position, so keep every playback rate equal to rpm / loop rpm.
 - Pull apart: `mat()` in `app.js` opens the doors, hood and hatch through the `pull` value of `Motion.move`.
+- The dash face is one section curve, `sec(z, v)` in `build.js`. Side vents and trim are placed on it, so move the curve and they follow. Shape is from photos of a 1993 VX.
 - `settle.js` runs after `Fit()` and moves small floating pieces onto what holds them.
 - In `render.js`, `studio()` lights rough surfaces and `gloss()` is what clear coat and glass mirror.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
@@ -47,6 +48,6 @@ The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses
 
 ## Open tasks
 - `tests/lint.py` should list only keys, the key lock and the heater doors. Anything else is new and needs fixing.
-- Most wires that still cross a surface do it on purpose (firewall holes, plugs). A few behind the dash still touch.
+- Behind the dash, wires only meet parts where they plug in, clip on or pass through a hole. In the engine bay a few still cross a neighbor.
 - Simple cars share one generic face per body style. They aren't a likeness of each model.
 - `publish.bat` has not been run on Windows.

@@ -2,6 +2,14 @@
 
 Newest first.
 
+## December 28, 2026: dash from real VX photos, tidy wires, new pictures
+
+- The dash now follows photos of a 1993 Civic VX. The top over the gauges is a smooth arch, and both side vents sit up next to the gauges and the middle vents. They used to be too low.
+- Left of the wheel there are two blank covers over an open coin pocket, like on a VX. Other trims have switches there.
+- Wires behind the dash are routed around parts instead of through them. The radio's antenna lead now runs to the driver side pillar, and the module, airbag, camera and ground wires were moved clear.
+- Engine bay and rear suspension were compared with photos of other EGs. The layout matched, so nothing was changed there.
+- New pictures on the main page, including the car pulled apart with the doors, hood and hatch open.
+
 ## December 28, 2026: rear floor from real EG photos
 
 - The spare tire well is now a wide, squarish tub with a ribbed back wall and a round seat for the spare, like in photos of a stripped 1992 to 1995 hatchback. It used to be a round pan. Its exact size is an estimate.
