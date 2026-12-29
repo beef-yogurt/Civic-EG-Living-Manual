@@ -87,20 +87,19 @@ battery batterytie|A|Small AGM battery|Saves weight and clears space next to a B
 battery batcable|N|Trunk relocation|Moves weight to the back and tidies the bay.|Needs thick cable, a fuse at the battery and a vented box.|battery relocation kit
 groundwire batcable|N|Fresh ground wires|Corroded grounds cause odd faults on old Hondas. New ones are cheap and clear up a lot.||Honda Civic ground wire kit
 harness bayloom connector|A|Swap engine harness|A clean plug-in loom with every B18C plug in the right place.|Say which computer and which plugs your engine has.|B-series OBD1 engine harness Civic EG
-ecu|O|P72 computer|Made for the US Integra GS-R, so it knows this engine's VTEC point.|It expects a knock sensor and the two-stage intake valves. Your single-runner intake has no valves to run, so a tuner has to turn that check off.|OBD1 P72 ECU
+ecu|O|Type R computer (P73)|Honda's own settings for this engine.|Check which plugs it has. Many need an adapter harness, and some have an immobilizer.|Integra Type R P73 ECU
 ecu|A|Hondata S300 in a P28|Fully tunable. This is how you make your intake and header pay off.|You need a tuner. A P28 can't read the knock sensor.|Hondata S300 P28 ECU
 mainrelay|S|New main relay|The usual cause of a hot Honda that won't start.||1994 Honda Civic main relay
 o2|N|Wideband sensor and gauge|Shows the real air and fuel mix. A must before tuning.||wideband air fuel gauge kit
 mapsensor|A|3 or 4 bar sensor|Reads boost pressure.|Only for a turbo or supercharger.|Honda 4 bar MAP sensor
 distributor distcap rotorbutton igncoil icm|S|Stay with Honda, TEC or Hitachi|A cheap one can fail early and leave you stranded.||Integra GS-R distributor OEM
-plug|A|One step colder plugs|Resists knock with boost or lots of compression.|On a stock tune they can foul. Stay with the stock heat range.|NGK spark plugs B18C
+plug|A|One step colder plugs|Resists knock with boost or lots of compression.|Your Type R already uses a 7. Go to an 8 only if a tuner tells you to.|NGK BKR8E Integra Type R
 plugwire|A|NGK wires|You have these. Good fit and long life.||NGK plug wires Integra GS-R
 airbox intakearm|A|Cold air intake|Pulls cooler air from behind the bumper for a bit more power than a short ram.|It sits low. Deep water can wreck the engine.|B-series cold air intake Civic EG
 airbox|N|Heat shield for your short ram|Keeps hot engine air away from the filter.||short ram heat shield Honda
 coupler hoseclamp|A|Silicone couplers and T-bolt clamps|You have blue ones. They don't crack like rubber.||silicone intake coupler
-intake|O|Integra Type R intake manifold|Single short runners for more power up high. The classic OEM+ choice.|You give up a little low-down pull. You already have a single-runner style.|Integra Type R intake manifold B18C5
 intakegasket tbgasket|A|Thermal gaskets|Plastic instead of paper, so less heat soaks into the intake.|Reuse them only if they're flat.|Hondata thermal intake gasket B18C
-throttle|O|Type R throttle body|Slightly bigger and still bolts to Honda sensors.||Integra Type R throttle body
+throttle|O|Honda Type R throttle body|The size your engine was built with.|Many swaps end up with a smaller one. Measure yours.|Integra Type R throttle body
 throttlecable gaspedal|S|New throttle cable|If the pedal feels sticky, change the cable before anything else.||Civic B-series throttle cable
 injector|A|Bigger injectors|Needed when you add big cams or boost.|Useless without a tune. Check the plug type and resistance.|OBD1 fuel injectors B-series
 fuelrail fpr|A|Adjustable pressure regulator|Lets a tuner set fuel pressure exactly.||adjustable fuel pressure regulator Honda
@@ -125,13 +124,11 @@ starter|S|Rebuilt Denso or Mitsuba|Same story as the alternator.||Integra GS-R s
 oilpan pangasket|O|Honda steel pan with a new gasket|If yours is dented or weeping, this fixes it.||B18C oil pan OEM
 oilfilter|N|Oil cooler|Keeps oil thin enough to protect on long, hot track sessions.|Use one with a thermostat, or the oil never warms up on the street.|oil cooler kit Honda B-series thermostatic
 dipstick oilcap|O|Yellow Type R dipstick or oil cap|Cheap touches people love.|Check the dipstick length on your engine.|Honda Type R dipstick B-series
-valvecover plugcover|O|Type R red valve cover|You have the red look. A real one or a wrinkle red respray both work.||wrinkle red valve cover paint B-series
+valvecover plugcover|O|Fresh wrinkle red paint|Red is the factory Type R color, and yours is chipped.||wrinkle red valve cover paint B-series
 covergasket tubeseal coverwasher|S|Honda gasket set|Cheap sets leak onto your header and smell.||B18C valve cover gasket set OEM
-cam camgear valvespring retainer keeper|O|Integra Type R cams and springs|A factory-made power upgrade with Honda manners.|Springs and cams go in together. Needs a tune.|Integra Type R camshafts B18C5
 lma rocker|O|Type R or S2000 lost motion parts|Fresh ones stop the ticking and keep VTEC happy.||B-series lost motion assembly LMA
 vtecsol vtecgasket vtecswitch|S|Clean the screen, fit a new gasket|Fixes most VTEC problems and oil leaks for a few dollars.||VTEC solenoid gasket B-series
 headgasket headbolt|A|Head studs|Clamp the head tighter than bolts for boost or high rpm.|Not needed on a stock engine.|ARP head studs B18C
-piston rod wristpin pistonring|O|Type R pistons|More compression for more power, from the Honda parts bin.|A full rebuild. Needs premium gas and a tune.|B18C5 Type R pistons
 head block crank|N|Turbo or supercharger|The big power route.|Plan on fuel, clutch, cooling and a tune as part of the cost.|B-series turbo kit
 crankpulley|S|Keep the stock crank pulley|It has rubber inside that calms crank vibration.|Light solid pulleys remove that and can hurt the oil pump.|B18C crank pulley OEM
 flywheel clutch clutchdisc|A|Light flywheel and stage 1 clutch|The engine revs up quicker and the clutch holds more power.|Too light makes it easy to stall. Around 10 to 12 pounds is friendly.|B-series clutch flywheel kit

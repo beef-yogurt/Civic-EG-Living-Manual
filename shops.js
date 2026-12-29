@@ -36,9 +36,9 @@ steering H steering_wheel 78510-SR4-A03ZB -
 handle H door_handle - -
 doorseal H weather_strip - -
 cat H catalytic_converter 18160-P05-L00 - Made for the VX engine, so it may not suit your swap
-head A cylinder_head 12100-P72-000 1890.96
+head A cylinder_head 12100-P73-J00 - Ask for the Type R head
 headgasket A cylinder_head_gasket 12251-P30-014 118.97
-cam A camshaft 14111-P72-000 353.12 Intake. Exhaust is 14121-P72-000
+cam A camshaft 14111-P73-J00 - Type R intake cam. Exhaust is 14121-P73-J00
 crank A crankshaft 13310-P72-000 1133.60
 crankpulley A crankshaft_pulley 13810-P72-013 271.97
 belt A timing_belt 14400-P72-014 104.03
@@ -55,9 +55,9 @@ distcap A distributor_cap 30102-P72-006 44.94
 icm A igniter 30130-P72-006 213.88
 igncoil A ignition_coil 30510-PT2-006 205.92
 throttle A throttle_body 16400-P72-A01 520.97
-intake A intake_manifold 17100-P72-A00 373.85 One half. The other is 17110-P72-A00, $309.94
+intake A intake_manifold 17100-P73-A00 - Type R manifold
 exmanifold A exhaust_manifold 18100-P30-000 325.86
-block A engine_block 11000-P72-810 2435.58
+block A engine_block 11000-P72-811 -
 clutchdisc A clutch_disc 22200-P72-005 124.20
 releasebearing A release_bearing 22810-P21-003 116.14
 slavecyl A clutch_slave_cylinder 46930-SR3-013 182.10
@@ -70,8 +70,8 @@ covergasket A valve_cover_gasket 12341-PR3-000 20.57
 plugwire A spark_plug_wire 32701-P30-010 -
 o2 A oxygen_sensor 36532-P72-A01 210.19
 injector A fuel_injector 06164-P72-010 192.52
-rod A connecting_rod 13210-P72-000 154.37
-pistonring A piston_ring_set 13011-PR3-003 95.16
+rod A connecting_rod 13210-P73-000 - Ask for the Type R rod
+pistonring A piston_ring_set 13011-PR3-004 -
 rodbearing A rod_bearing - -
 rocker A rocker_arm 14620-P30-000 243.77 One arm. There are several kinds
 intvalve A intake_valve 14711-PR3-000 29.98
@@ -89,7 +89,7 @@ thermhousing A thermostat_housing 19320-P72-010 43.00 One half. The other is 193
 upperhose A radiator_hose 19501-P72-000 27.95
 lowerhose A radiator_hose 19502-P72-000 38.30
 pumpseal A water_pump_gasket 19222-PR4-003 -
-fpr A fuel_pressure_regulator 16740-P72-003 115.78
+fpr A fuel_pressure_regulator 16740-P73-003 -
 iacv A idle_control_valve 16500-P0A-A51 267.06
 knock A knock_sensor 30530-PV1-A01 380.87
 mapsensor A map_sensor 37830-PAA-S00 134.06

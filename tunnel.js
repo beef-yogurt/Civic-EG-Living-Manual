@@ -16,7 +16,7 @@ const Tunnel = (() => {
     wing: ['Adjustable rear wing', 0, 6, 12, 25, 'My estimate. The steeper the angle, the more grip and the more drag.', 0, []],
     duct: ['Roof edge deflector, instead of the spoiler', 0, 0, 3, 6, 'My estimate. It blows clean air down the back glass.', 0, []] };
   const S = { on: false, mph: 70, m: {}, t: 0 }; for (const k in MODS) S.m[k] = !!MODS[k][1];
-  const CD0 = .31, AREA = 1.85, RHO = 1.2, KG = 1150, CRR = .012, WHP = 145;
+  const CD0 = .31, AREA = 1.85, RHO = 1.2, KG = 1150, CRR = .012, WHP = 165;
   const sums = set => { let mid = 0, a = 0, b = 0; for (const k in MODS) if (set[k]) { const [, , lo, m, hi] = MODS[k]; mid += m; a += (m - lo) ** 2; b += (hi - m) ** 2; } return [mid - Math.sqrt(a), mid, mid + Math.sqrt(b)]; };
   const calc = (pct, mph) => { const v = mph * .44704, cda = CD0 * AREA * (1 + pct / 100), f = .5 * RHO * cda * v * v, roll = CRR * KG * 9.81; let t = 30; for (let i = 0; i < 40; i++) t -= (.5 * RHO * cda * t ** 3 + roll * t - WHP * 745.7) / (1.5 * RHO * cda * t * t + roll); return { cd: CD0 * (1 + pct / 100), lb: f / 4.448, hp: f * v / 745.7, all: (f + roll) * v / 745.7, top: t / .44704 }; };
   const stage = () => S.m.spoiler ? 'now' : S.m.low || S.m.lip ? 'clean' : 'stock';

@@ -2,9 +2,9 @@
 // Four cylinders fire 1-3-4-2, one every half turn. Each one sends a burst down the header and a gulp through the intake.
 // Short seamless loops are made at ten engine speeds, all locked to the same crank position, then blended and sped up as you rev.
 // Four layers: exhaust and engine bay, each on and off the gas.
-// VTEC: the US GS-R engine switches cams at about 4,400 rpm. A Japanese Type R switches later.
+// VTEC: a Japanese Type R switches cams at 5,700 to 6,000 rpm, depending on its computer. A GS-R does it near 4,400.
 const makeEngineSynth = () => {
-  const KNOTS = [850, 1150, 1550, 2100, 2800, 3650, 4350, 4600, 5900, 7900], VT = 4400, TAU = Math.PI * 2;
+  const KNOTS = [850, 1200, 1700, 2400, 3300, 4500, 5650, 5950, 7000, 8300], VT = 5800, TAU = Math.PI * 2;
   const rand = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   // small filters
   const lp = (f, fs) => { const a = 1 - Math.exp(-TAU * f / fs); let y = 0; return x => y += a * (x - y); };
@@ -13,7 +13,7 @@ const makeEngineSynth = () => {
   const pipe = (sec, back, cut, fs) => { const n = Math.max(2, Math.round(sec * fs)), b = new Float32Array(n), f = lp(cut, fs); let i = 0; return x => { const y = x - back * f(b[i]); b[i] = y; i = (i + 1) % n; return y; }; };
   // one loop. gas: 1 pulling, 0 off the gas
   const loop = (rpm, gas, fs = 44100, cut = null) => {
-    const cyc = 120 / rpm, N = Math.max(10, Math.round(1.7 / cyc)), len = Math.round(N * cyc * fs), spc = len / N, r = rand(rpm * 7 + gas), hi = rpm > VT, k = rpm / 8000;
+    const cyc = 120 / rpm, N = Math.max(10, Math.round(1.7 / cyc)), len = Math.round(N * cyc * fs), spc = len / N, r = rand(rpm * 7 + gas), hi = rpm > VT, k = rpm / 8400;
     // every cylinder is a little different, and no two burns are the same. A cammy idle is the least even
     const cyl = [1, .955, 1.03, .975], rough = gas ? .05 + .10 * (1 - k) : .10 + .10 * (1 - k), burn = Array.from({ length: N * 4 }, (_, i) => cyl[i % 4] * (1 + (r() - .5) * 2 * rough)), late = Array.from({ length: N * 4 }, () => (r() - .5) * (.012 - .008 * k));
     const lag = [0, .00022, .00034, .00010];                       // header tubes are not quite the same length
@@ -45,7 +45,7 @@ const makeEngineSynth = () => {
     const L = loop(TWO, 1, fs, Array.from({ length: Math.max(n, 400) }, (_, i) => cut[i % n])); return { rpm: L.rpm, ch: [level(L.ex, .24), level(L.bay, .10)] }; };
   // even out how loud the loops are, but keep high revs louder than idle
   const level = (a, to) => { let s = 0; for (const x of a) s += x * x; const g = to / Math.sqrt(s / a.length || 1e-9); for (let i = 0; i < a.length; i++) a[i] = Math.tanh(a[i] * g * .9) / .9; return a; };
-  const want = (rpm, gas) => { const k = Math.min(1, rpm / 7900); return { ex: gas ? .10 + .16 * k : .085 + .035 * k, bay: (gas ? .05 + .15 * k + (rpm > VT ? .035 : 0) : .042 + .035 * k) }; };
+  const want = (rpm, gas) => { const k = Math.min(1, rpm / 8300); return { ex: gas ? .10 + .16 * k : .085 + .035 * k, bay: (gas ? .05 + .15 * k + (rpm > VT ? .035 : 0) : .042 + .035 * k) }; };
   const knot = (i, fs) => { const rpm = KNOTS[i], on = loop(rpm, 1, fs), off = loop(rpm, 0, fs), a = want(rpm, 1), b = want(rpm, 0); return { rpm: on.rpm, len: on.len, ch: [level(on.ex, a.ex), level(off.ex, b.ex), level(on.bay, a.bay), level(off.bay, b.bay)] }; };
   // how much of each loop to use at a given speed. The cam switch blends over 250 rpm instead of a whole step
   const mix = rpm => { const g = KNOTS.map(() => 0), n = KNOTS.length; if (rpm <= KNOTS[0]) g[0] = 1; else if (rpm >= KNOTS[n - 1]) g[n - 1] = 1; else { let i = 0; while (rpm > KNOTS[i + 1]) i++; const t = Math.log(rpm / KNOTS[i]) / Math.log(KNOTS[i + 1] / KNOTS[i]); g[i] = 1 - t; g[i + 1] = t; } return g; };

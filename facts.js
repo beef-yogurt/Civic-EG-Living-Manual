@@ -23,8 +23,11 @@ wheel|Size|13 inch, 4 x 100 mm bolt pattern|Your message and Honda's pattern
 lugnut|Thread|12 x 1.5 mm|
 lugnut|Socket|19 mm|
 lugnut|Seat|Honda wheels use a ball seat. Most aftermarket wheels use a cone seat. Match your wheel|typical
-plug|Gap|1.1 mm (0.043 in)|Your Honda manual, page 23-3, B16A2
+plug|Gap|1.1 mm (0.043 in)|Same on the Type R and in your Honda manual, page 23-3
+plug|Heat range|7, one step colder than a GS-R|NGK listing for the Type R
 plug|Socket|16 mm (5/8 in)|
+cam|VTEC switches at|5,700 to 6,000 rpm on the factory computer|Several Type R spec lists
+piston|Compression|11.1 to 1|Several Type R spec lists
 rocker|Valve gap, cold|Intake 0.006 to 0.007 in, exhaust 0.007 to 0.008 in|1994 to 2001 Integra owners list, GS-R and Type R
 accbelt|Used belt, push test|7.0 to 10.5 mm (0.28 to 0.41 in) with 22 lb|Your Honda manual, page 3-37
 accbelt|New belt, push test|5.0 to 8.0 mm (0.20 to 0.31 in)|Your Honda manual, page 3-37. B16A2 is the tight end
@@ -56,7 +59,7 @@ jackpoint|Stands|Notched seam behind the front wheels and ahead of the rear ones
 speaker|Front door size|6.5 inch|typical
 spoiler|Style|Backyard Special|Your message
 crankpulley|Bolt|19 mm, plus a pulley holder tool|
-ecu|Type|OBD1 plugs. A P72 runs a GS-R engine|typical
+ecu|Type|OBD1 plugs. A stock P72 is set up for a GS-R, not a Type R|typical
 hood|Prop hole|Two holes. The second one holds it higher|Your message
 brakepad|Socket|12 mm caliper bolt|
 `.trim().split('\n').forEach(l => { const [i, a, b, c] = l.split('|'); (FACTS[i] ||= []).push([a, b, c]); });

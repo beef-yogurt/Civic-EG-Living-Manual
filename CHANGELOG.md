@@ -2,6 +2,15 @@
 
 Newest first.
 
+## December 29, 2026: Type R engine, new front details
+
+- The engine is now treated as a Japanese Integra Type R B18C with a GS-R gearbox: part numbers, specs, spark plugs, VTEC point, redline, lessons and engine sound.
+- Headlights: white lens with a round reflector, a dark divider, and a full amber corner.
+- Side mirrors: slimmer arm, better head shape, nothing poking through the foot. The corner plate behind it is black.
+- Hood creases are softer. The bumper sides are straighter. The grille has three black slats and a black radiator area behind them.
+- The hood and tailgate badge is a plain H on a six-sided plate. It is our own design, not Honda's emblem.
+- The hood's inner panel no longer shows inside the headlights.
+
 ## December 29, 2026: repair numbers checked, bumper beam and ball joints fixed
 
 - Torque numbers, fluid amounts and job steps were compared with outside sources. Most matched.
