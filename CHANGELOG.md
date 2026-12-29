@@ -4,6 +4,10 @@ Newest first.
 
 ## December 29, 2026: front end reshaped from photos
 
+- The front fenders rise at a flatter angle, matched to a straight-on EG photo.
+- The amber corner lights and the fender edge behind them lean forward at the top, like your car's.
+- The orange crossmember no longer hangs below the front lip. The front jack bracket moved up with it, and the jack lesson matches.
+- Reflections on the hood and fenders no longer kink by the headlights.
 - Headlights are about a third taller, with a flat top and a round inner end, and they hang below the hood line like the real ones.
 - The hood's front edge wraps around each headlight, and its two creases are sharper.
 - The bumper's middle opening is wider at the top with small upper corners. The side openings slant and have black louvers.

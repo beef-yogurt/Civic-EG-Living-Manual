@@ -495,7 +495,7 @@ const moreCar = ({ add, ws, sz, sill, drop, W2, s1 }) => {
   add('brakeres', merge([lathe([[0, -5], [3, -5], [3.4, -4], [3.4, 3], [0, 3]], 36), I]), T(-22, 79, sz), 'white', [-16, 78, -20]); add('brakeres', lathe([[3.7, 2.4], [3.7, 4.2], [2.4, 4.9], [0, 4.9], [0, 2.4]], 36), T(-22, 79, sz), 'dark', [-16, 84, -20]);
   behindDash({ add, curve });
   { // where Honda says to lift and hold the car: a bracket in the middle at each end, and a doubled, notched seam behind each front wheel and ahead of each rear one
-    add('jackpoint', merge(bx(9, .6, 11, 54.5, 14.4, 0, .25), bx(7, 1.1, 2.2, 54.5, 13.9, 0, .4), ...[-1, 1].map(k => [cyl(.7, .4, 6), T(54.5, 14, k * 4.2)])), I, 'steel', [0, -24, 0]);
+    add('jackpoint', merge(bx(9, .6, 11, 54.5, 17.6, 0, .25), bx(7, 1.1, 2.2, 54.5, 17.1, 0, .4), ...[-1, 1].map(k => [cyl(.7, .4, 6), T(54.5, 17.2, k * 4.2)])), I, 'steel', [0, -24, 0]);
     add('jackpoint', merge(tb([[-299, 35, -4.6], [-300.4, 31.6, -3.6], [-301, 30.6, 0], [-300.4, 31.6, 3.6], [-299, 35, 4.6]], .8), bx(4, 1, 12, -299.4, 35.4, 0, .3)), I, 'steel', [0, -24, 0]);
     for (const x of [-54, -212]) for (const s of [-1, 1]) add('jackpoint', merge(bx(9, 2, .7, x, 17.5, s * 72, .15), ...[-1, 1].map(k => bx(.8, 2.6, 1.1, x + k * 4.4, 17.6, s * 72, .15))), I, 'steel', [0, -20, s * 20]); }
   // thin ribbed heat shields between the exhaust and the floor
