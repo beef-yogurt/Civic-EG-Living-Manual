@@ -88,7 +88,7 @@ const FILLS = {
   washer: ['Washer fluid', 'Fill to the neck', 'Premixed fluid rated for freezing. Never plain water in winter.', ''],
   gas134: ['A/C refrigerant', 'Leave this to an A/C shop', 'Venting it is illegal, and it can freeze your skin. One of your A/C lines looks open, so the system is probably already empty.', '']
 };
-const MACRO = { '@bat': 'Disconnect the battery, negative cable first.', '@cold': 'Let the engine cool completely.', '@jack': 'Lift the car and set it on jack stands. Never trust only the jack.', '@cool': 'Drain the coolant into a pan, with the engine cold.', '@oil': 'Drain the engine oil.', '@mtf': 'Drain the gearbox fluid.', '@brake': 'Open the brake line and catch the fluid. It strips paint.', '@clutch': 'Open the clutch line and catch the fluid. It strips paint.', '@press': 'Release the fuel pressure. Loosen the gas cap, wrap a rag around the fuel filter fitting, and open its small bolt slowly.', '@bag': 'Disconnect the battery, negative first, and wait at least 3 minutes before you touch any airbag part.', '@hold': 'Hold the engine up with a jack and a block of wood under the oil pan.', '@tdc': 'Turn the engine to top dead center on cylinder 1 and line up the marks. Take a photo.', '@gas': 'Work outside, with no flames or sparks. Keep a fire extinguisher next to you.', '@term': 'Disconnect the battery, negative first, then positive.', '@shop': 'This one is a machine shop or pro job.' };
+const MACRO = { '@bat': 'Disconnect the battery, negative cable first.', '@cold': 'Let the engine cool completely.', '@jack': 'Lift the car and set it on jack stands. Never trust only the jack.', '@cool': 'Drain the coolant into a pan, with the engine cold.', '@oil': 'Drain the engine oil.', '@mtf': 'Drain the gearbox fluid.', '@brake': 'Open the brake line and catch the fluid. It strips paint.', '@clutch': 'Open the clutch line and catch the fluid. It strips paint.', '@press': 'Release the fuel pressure. Loosen the gas cap, wrap a rag around the fuel filter fitting, and open its small bolt slowly.', '@bag': 'Disconnect the battery, negative first, and wait at least 3 minutes before you touch any airbag part.', '@hold': 'Hold the engine up with a jack and a block of wood under the oil pan.', '@tdc': 'Turn the engine to top dead center on cylinder 1 and line up the marks. Take a photo.', '@axn': 'Do this first, with the parking brake on and the tires on the ground. Pull off the center cap, bend the dented lip of the axle nut out, and have a helper press the brakes while you loosen the nut half a turn.', '@gas': 'Work outside, with no flames or sparks. Keep a fire extinguisher next to you.', '@term': 'Disconnect the battery, negative first, then positive.', '@shop': 'This one is a machine shop or pro job.' };
 const MFILL = { '@cool': 'coolant', '@oil': 'oil', '@mtf': 'mtf', '@brake': 'brake', '@clutch': 'clutch' };
 
 // steps: a word starting with : is a part that comes off first
@@ -246,19 +246,19 @@ tyranno|@jack;Take out its clamp screws, then slide it off the shift shaft.
 shiftrod|@jack;:tyranno
 stabrod stabbush|@jack;:stabbush
 shiftboot2|@jack;:tyranno
-trans|@bat;:battery;:intakearm;@jack;@mtf;:axle;:slavecyl Leave its line connected and hang it aside.;:shiftrod;:stabrod;:starter;@hold;Hold the gearbox up with a second jack.;:transmount;:rearmount;:bellbolt;Slide it off straight.
+trans|@axn;@bat;:battery;:intakearm;@jack;@mtf;:axle;:slavecyl Leave its line connected and hang it aside.;:shiftrod;:stabrod;:starter;@hold;Hold the gearbox up with a second jack.;:transmount;:rearmount;:bellbolt;Slide it off straight.
 transfill|@jack;Unscrew the fill plug on the side of the gearbox.
 transwasher|:transdrain;Slide the old washers off the plugs. Always fit new ones.
 transdrain|@jack;Loosen the fill bolt first, so you know you can refill it.
 bellbolt|@jack;:starter;Hold the gearbox up with a second jack.
 casebolt inputshaft countershaft synchro shiftfork gearbearing diff diffbearing inputseal|:trans;@shop
-axleseal|@jack;@mtf;:axle;Pry the old seal out without scratching the case.
+axleseal|@axn;@jack;@mtf;:axle;Pry the old seal out without scratching the case.
 reverseswitch vss|@jack;Unplug it.
-axle|@jack;:wheel;:axlenut Loosen it with the wheel on the ground.;@mtf;:balljoint Separate the lower one.;Pry the inner end out of the gearbox.
-axlenut|Loosen it with the wheel on the ground and the brakes on.
-halfshaft|@jack;@mtf;:axle Driver side.
+axle|@axn;@jack;:wheel;:axlenut;@mtf;:balljoint Separate the lower one.;Pry the inner end out of the gearbox.
+axlenut|@axn;@jack;:wheel;Unscrew the axle nut the rest of the way. Honda uses a new one every time.
+halfshaft|@axn;@jack;@mtf;:axle Driver side.
 brakepad padclip|@jack;:wheel;:caliperbolt Lower one only. Swing the caliper up.
-rotor rotorscrew|@jack;:wheel;:wheelspacer;:caliper Hang it with wire, never by its hose.;:bracketbolt;:rotorscrew
+rotor rotorscrew|@jack;:wheel;:wheelspacer;:caliper~;:bracketbolt;:rotorscrew
 caliper caliperpiston|@jack;:wheel;@brake;:caliperbolt
 caliperbolt bracketbolt slidepin|@jack;:wheel
 padbracket|@jack;:wheel;Take off the caliper and hang it with wire. Don't let it hang by the hose.;Pull the pads and clips out of the bracket.;Remove the 2 big bolts behind it.
@@ -285,7 +285,7 @@ edfc edfcdial edfcwire tray|@bat;Unplug the controller.
 uca lca balljoint lcabush lcabolt fork forkbolt forkpinch radiusrod|@jack;:wheel;Split the ball joint with a puller. Don't hammer on the threads.
 trailing rearbar|@jack;:wheel Rear.;:drum;@brake;Unhook the parking brake cable.
 subframe|@hold;@jack;:lca;:rearmount;@shop
-knuckle|@jack;:wheel;:axlenut;:caliper Hang it with wire.;:rotor;:tierodend;:balljoint
+knuckle|@axn;@jack;:wheel;:axlenut;:caliper~;:rotor;:tierodend;:balljoint
 hub|:knuckle;Press the hub out of the bearing.
 wheelbearing snapring|:knuckle;:hub;:snapring;Press the bearing out. A shop can do this for you if you bring the knuckle.
 swaybar swaylink swaybush|@jack;:swaylink
@@ -473,5 +473,5 @@ screen|wbmirror wbcam`.split('\n').forEach(r => { const [k, ids] = r.split('|');
 const cleanOf = (id, layer) => CLEANERS[CLEAN[id] || (['engine', 'ignition', 'fuel'].includes(layer) ? 'degrease' : 'metal')];
 const FILLX = { transfill: 'mtf', waterpump: 'coolant', radcap: 'coolant', reservoir: 'coolant', oilcap: 'oil', dipstick: 'oil', oilpan: 'oil', drainplug: 'oil', transdrain: 'mtf', master: 'brake', brakeres: 'brake', bleeder: 'brake', tank: 'fuel', fuelpump: 'fuel', gascap: 'fuel', washertank: 'washer', washerpump: 'washer', accomp: 'gas134', clutchmaster: 'clutch', head: 'coolant', block: 'coolant' };
 // a part that needs another part off first inherits that part's fluid
-const fillsOf = (id, seen = new Set()) => { const out = new Set(); if (seen.has(id)) return out; seen.add(id); if (seen.size === 1 && FILLX[id]) out.add(FILLX[id]); for (const s of OFF[id] || []) { if (MFILL[s]) out.add(MFILL[s]); else if (s[0] === ':' && !/connected/.test(s)) fillsOf(s.slice(1).split(' ')[0], seen).forEach(f => out.add(f)); } return out; };
+const fillsOf = (id, seen = new Set()) => { const out = new Set(); if (seen.has(id)) return out; seen.add(id); if (seen.size === 1 && FILLX[id]) out.add(FILLX[id]); for (const s of OFF[id] || []) { if (MFILL[s]) out.add(MFILL[s]); else if (s[0] === ':' && !/connected/.test(s)) { const x = s.slice(1).split(' ')[0], hang = x.endsWith('~'); /* ~ means it comes off with its hose still on */ fillsOf(x.replace('~', ''), seen).forEach(f => hang && f === 'brake' || out.add(f)); } } return out; };
 const TOOLX = { fuelpump: '10 mm socket, extension and ratchet, #2 Phillips screwdriver, pliers, small flat screwdriver, rags, safety glasses, fire extinguisher' };

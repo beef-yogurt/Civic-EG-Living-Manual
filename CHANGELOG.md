@@ -2,6 +2,16 @@
 
 Newest first.
 
+## December 29, 2026: safer lessons, door panels, engine bay wires
+
+- Repair steps were checked against repair guides and owners' notes. Added what was missing: loosen the axle nut on the ground, push the caliper piston back, pump the brake pedal before driving, bleed air from brakes, clutch and coolant, set the timing belt tension, tighten rubber bushings with the car's weight on the wheels, and get an alignment.
+- Rotor and knuckle jobs now hang the brake caliper from a wire with its hose still connected.
+- Door panels follow photos of hatchbacks with crank windows: one large insert, an oval pull cup, and a black crank higher up, near the door handle.
+- The back seat has carpet on the trunk side, split down the middle.
+- The rear bumper beam was drawn twice. Now there's one, and both beams have their bolts.
+- Engine bay: the damper wire and the throttle cable no longer run through the brake booster, the vacuum hoses each have their own path, and sharp kinks in the wires are gone.
+- New file `SPECS_AND_BOM.md`: what's modeled, real sizes against the model, and the plan for CAD parts.
+
 ## December 28, 2026: dash from real VX photos, tidy wires, new pictures
 
 - The dash now follows photos of a 1993 Civic VX. The top over the gauges is a smooth arch, and both side vents sit up next to the gauges and the middle vents. They used to be too low.

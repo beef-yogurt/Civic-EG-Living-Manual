@@ -17,3 +17,6 @@ desktop.ini
 .env
 *.key
 *.pem
+
+# Photos of the owner's car. They can show the plate.
+refs/

@@ -215,7 +215,7 @@ const WALKS = [
     ['Fill the reservoir with fresh DOT 3 or DOT 4. Keep it above the low line the whole time, or you\'ll pull in air and start over.', 'master', { a: 130, e: 28 }],
     ['Put a clear hose on the bleeder with its end in a bottle of fluid.', 'bleeder caliper', { a: 60, e: 14, c: 1 }],
     ['Helper presses the pedal and holds. You open the bleeder, let fluid out, close it. Then they let go. Repeat until there are no bubbles.', 'bleeder brakepedal caliper', { a: 60, e: 14 }],
-    ['Do all four wheels. Service manuals give an order for your car, so check it first.', 'bleeder caliper wheelcyl', { a: 40, e: 30 }],
+    ['Do all four wheels. For this Civic, owners quoting Honda\'s manual go passenger rear, driver front, driver rear, passenger front. Check your own manual, because sources differ.', 'bleeder caliper wheelcyl', { a: 40, e: 30 }],
     ['Test the pedal before you drive. It should be high and hard. Rinse any spilled fluid off your paint with water right away.', 'brakepedal', { a: 150, e: 14 }]] },
 ];
 const BATT = { t: 'Clean the battery posts', m: '15 minutes', s: [
