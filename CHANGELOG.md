@@ -2,6 +2,17 @@
 
 Newest first.
 
+## December 28, 2026: lines under the car, caps, plug wires and seats
+
+- Brake, fuel and parking brake lines now run against the body with clips and bolts, and go around the gas tank instead of through it. Hose brackets added at the back wheels.
+- No more fuel color showing through the bottom of the gas tank.
+- Tap the washer bottle or the coolant bottle to open its cap. On the radiator cap, the red lever lifts first to let pressure out, then the cap turns and comes off. Tap the lever by itself to try it.
+- Valve cover: a deeper channel carries the plug wires under the plate and out the end. The plate now covers the hole at the driver's end.
+- Each plug wire has its cylinder number printed on it.
+- The A/C high side valve sits beside the low side valve, at the same height.
+- Seats rest on brackets bolted to the sliding rails, and the slide bar joins both rails.
+- Front and rear badges are larger. They're this project's own EG design.
+
 ## December 28, 2026: mirrors, header, plugs and pedals
 
 - Side mirrors reshaped from a photo: a rounder egg-shaped shell and a thick neck that flares out of the corner cover.

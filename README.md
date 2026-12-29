@@ -85,6 +85,7 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 |---|---|
 | `body.js`, `doors.js`, `cabin.js` | Body shell, doors and interior shapes |
 | `shell.js` | The outside of every other car |
+| `lines.js` | Paths of the brake, fuel and parking brake lines |
 | `refit.js` | Photo corrections to the real car: header, gearbox plugs, pedals, horn buttons |
 | `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
 | `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
