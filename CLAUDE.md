@@ -21,7 +21,7 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - Pull apart: `mat()` in `app.js` opens the doors, hood and hatch through the `pull` value of `Motion.move`.
 - The dash face is one section curve, `sec(z, v)` in `build.js`. Side vents and trim are placed on it, so move the curve and they follow. Shape is from photos of a 1993 VX.
 - Walkthrough steps: `OFF` in `tree.js` lists what comes off first. `:part` removes it, `:part~` takes it off with its hose still connected, `@name` is a macro. `BEF`, `AFT`, `safe`, `airOut` and `lastly` in `app.js` add the steps around refitting (bleeding, tension, alignment). The part page parses `OFF` too, so test both when adding a marker.
-- `SPECS_AND_BOM.md` holds the published sizes, the CAD axis system (+X passenger, +Y front, +Z up, mm) and the CAD plan. No CAD files exist yet.
+- `SPECS_AND_BOM.md` holds the published sizes, the CAD axis system (+X passenger, +Y front, +Z up, mm) and the CAD plan with what is guessed. `exports/` holds the CAD parts (`.step`, `.stl`, pictures). They come from a separate 3D Builds artifact, so the page doesn't load them, and changing the page doesn't change them.
 - `settle.js` runs after `Fit()` and moves small floating pieces onto what holds them.
 - In `render.js`, `studio()` lights rough surfaces and `gloss()` is what clear coat and glass mirror.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
@@ -52,4 +52,5 @@ The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses
 - `tests/lint.py` should list only keys, the key lock and the heater doors. Anything else is new and needs fixing.
 - Behind the dash, wires only meet parts where they plug in, clip on or pass through a hole. In the engine bay a few small ones still touch a neighbor near their plugs.
 - Simple cars share one generic face per body style. They aren't a likeness of each model.
+- The CAD work showed the page's hubs sit about 38 mm too far in, its track is about 9 mm narrow, and its steering rack passes through the rear engine mount.
 - `publish.bat` has not been run on Windows.

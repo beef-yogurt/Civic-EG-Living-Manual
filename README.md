@@ -71,6 +71,8 @@ Other cars start from a simple model like these, in the right size and layout:
 
 ## Open it
 
+CAD models of the main parts are in [exports](exports), with sizes and guesses listed in [SPECS_AND_BOM.md](SPECS_AND_BOM.md).
+
 There is nothing to install. It needs a browser with 3D graphics turned on.
 
 The copy opened this way saves your log in that browser only. Features that ask Claude for help work only in the claude.ai version.

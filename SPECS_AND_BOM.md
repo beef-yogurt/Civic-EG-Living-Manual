@@ -2,7 +2,7 @@
 
 For the CAD rebuild of the 1994 Civic hatchback (EG) with the B18C engine. Written 29 December 2026.
 
-Status: audit, spec check and plan are done. No CAD parts (`.step`, `.stl`) exist yet.
+Status: first version of all 11 sub-assemblies is drawn, 346 solid parts in all. Files are in `exports/`. None of it has been compared with photos of this exact car yet, so sizes marked as guesses are still guesses.
 
 ## 1. What exists today
 
@@ -103,6 +103,42 @@ Boxes are today's positions in the new axes, in mm. Each new part has to land in
 | 9 | Suspension | -744 to 744 | -2674 to 121 | 131 to 745 | Subframe, arms, coilovers, knuckles, brakes, rack |
 | 10 | Wheels | -851 to 851 | -2858 to 288 | 0 to 581 | 13 inch wheels, 175/70R13 tires, spacers, lug nuts |
 | 11 | Body and chassis | -846 to 846 | -3270 to 809 | 147 to 1294 | Panels, floor, rails, towers, core support, glass |
+
+### Where the finished CAD parts ended up
+
+Measured from the saved files, in mm. Every file is in millimeters and sits in its place on the car, so they line up when opened together. The timing side is at negative X and the gearbox at positive X, as planned.
+
+| # | File | Solids | X | Y | Z |
+|---|---|---|---|---|---|
+| 1 | `B18C_block` | 12 | -448 to 41 | -158 to 280 | 98 to 498 |
+| 2 | `VTEC_head` | 17 | -424 to 78 | 27 to 233 | 498 to 693 |
+| 3 | `Valve_cover` | 4 | -430 to 6 | 16 to 244 | 641 to 735 |
+| 4 | `GSR_gearbox` | 45 | 22 to 429 | -166 to 285 | 94 to 445 |
+| 5 | `Engine_mounts` | 15 | -575 to 460 | -219 to 211 | 198 to 646 |
+| 6 | `Intake` | 7 | -360 to 522 | -163 to 294 | 520 to 705 |
+| 7 | `Header` | 4 | -361 to 111 | -385 to 368 | 69 to 573 |
+| 8 | `Exhaust` | 3 | -31 to 461 | -3309 to -384 | 79 to 386 |
+| 9, 10 | `Suspension_and_wheels` | 71 | -849 to 849 | -2858 to 288 | 2 to 778 |
+| 11 | `Body_and_chassis` | 88 | -846 to 846 | -3270 to 808 | 85 to 1317 |
+
+Checks: no part passes through another at rest, or at the crank and joint positions that were tried. The positions in between weren't checked. The body `.step` is zipped. Most `.stl` files are large, so GitHub only has the two small ones. The rest are in the PC copy's `exports` folder.
+
+### Moved or guessed
+
+| What | Why | Still a guess? |
+|---|---|---|
+| Hubs 38 mm further out than the page's model | Published track and a 45 mm wheel offset | The offset is a guess |
+| Differential 26 mm rearward | The passenger axle joint hit the gearbox case | Yes |
+| Steering rack behind the rear engine mount | The page's model ran it through the mount | Yes |
+| Front frame rails 30 mm wide and lower, rear rails lower | They have to clear the shock forks, engine mount and rear coilovers | Yes |
+| Driver inner fender wall between the cam cover and coilover, with openings for the mount and upper arm | Only a small gap is left there | Yes |
+| Floor raised up to 6 cm in a band ahead of the rear axle | The rear toe links hit it | Yes |
+| Bore spacing 90 mm, gearbox shaft spacing | No source found | Yes |
+| Body panel curves | Taken from the page's model, which was shaped from photos | Yes |
+
+### Not drawn yet
+
+Side mirrors, door handles, wipers, badges, roof and pillar inner frames, door inner frames, interior, radiator, wiring, hoses, brake lines, fuel tank. The cams and valves are set in one position and don't move with the crank.
 
 Order: 1, 4, 2, 3, 5, 6, 7, 8, 9, 10, 11. The two worst parts come first, and later parts bolt to them. Body panels come last because curved sheet metal needs the best photos.
 

@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 29, 2026: CAD parts
+
+- New `exports/` folder with solid CAD models of the engine, gearbox, head, intake, header, exhaust, mounts, suspension, wheels and body, plus pictures of each from four sides. They open in any CAD program.
+- `SPECS_AND_BOM.md` lists where each one sits, what was moved and what is still a guess. They are for looking at and planning, not for making parts.
+
 ## December 29, 2026: safer lessons, door panels, engine bay wires
 
 - Repair steps were checked against repair guides and owners' notes. Added what was missing: loosen the axle nut on the ground, push the caliper piston back, pump the brake pedal before driving, bleed air from brakes, clutch and coolant, set the timing belt tension, tighten rubber bushings with the car's weight on the wheels, and get an alignment.
