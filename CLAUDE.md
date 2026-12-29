@@ -11,12 +11,13 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - `shell.js` draws the outside of every simple car. All panels are cut from one body shape (`P()` ends, `side()` sides), so they always meet. Change the shape there, not panel by panel.
 - `refit.js` (`Refit()`) corrects the real car from photos, just before `Fit()`: 4-2-1 header, gearbox plugs, pedal position, horn buttons, oxygen sensor wire. World coordinates.
 - `Refit2()` in the same file adds line clips, seat brackets and plug wire numbers. `lines.js` holds line paths already measured against the body, so `fit.js` must not shift those ids.
-- `Refit3()`: lip, spoiler and hatch glass hardware, tow hook, clock wires, pipe openings, and hubs stretched to meet the wheel spacers. The brakes sit about 7 cm further in than on a real car. Moving them needs new suspension links.
+- `Refit3()`: lip, spoiler and hatch glass hardware, tow hook, clock wires, pipe openings, the headliner's front cover, and the last block, which moves brakes, hubs and knuckles out to the wheel spacers and stretches the arms, axles, tie rods and hoses to reach. Positions in `build.js` for those parts are from before that move.
 - `engine.js`: `starter()`, `twoStep()` and the engine buttons.
 - `build.js` builds every car. For the real car it also merges `body doors cabin hoses details extras plugs`, then `Fit()` applies `fit.js`.
 - `app.js` screens, camera, lessons player, walkthroughs (`Walk`), log (`Garage`). `render.js` drawing.
 - `voice/index.js` maps each line (`Talk.key`) to a sound file, `m*.js` Mike and `f*.js` Sara. If any wording changes, that line falls back to the browser voice until it's recorded again (Kokoro, voices am_michael and af_heart).
 - `engine.js` engine sound. `makeEngineSynth` makes short loops at ten speeds (runs in Node too), `EngineSound` plays them and draws the Start engine button. It reads the page through `EngineSound.hook` in `app.js`. All loops stay locked to one crank position, so keep every playback rate equal to rpm / loop rpm.
+- Pull apart: `mat()` in `app.js` opens the doors, hood and hatch through the `pull` value of `Motion.move`.
 - `settle.js` runs after `Fit()` and moves small floating pieces onto what holds them.
 - In `render.js`, `studio()` lights rough surfaces and `gloss()` is what clear coat and glass mirror.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
@@ -44,7 +45,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses `chooser: false`.
 
 ## Open tasks
-- From `tests/lint.py`, still floating: sun visors, the bar under each front seat and its release handle, two lower dash bolts, four door card screws, the tailgate ground wire.
+- `tests/lint.py` should list only keys, the key lock and the heater doors. Anything else is new and needs fixing.
 - Most wires that still cross a surface do it on purpose (firewall holes, plugs). A few behind the dash still touch.
 - Simple cars share one generic face per body style. They aren't a likeness of each model.
 - `publish.bat` has not been run on Windows.

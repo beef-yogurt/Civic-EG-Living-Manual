@@ -333,7 +333,7 @@ const buildCar = C => {
   // squeeze-type clamps at both ends of the hoses drawn elsewhere
   for (const s of FIN0) if (/^(upperhose|lowerhose|overflowhose|pcvhose)$/.test(s.id) && s.g.cl) for (const c of s.g.cl) { if (c.length < 4) continue; let R0 = 9; for (let i = 0; i < s.g.p.length; i += 3) { const d = Math.hypot(s.g.p[i] - c[0][0], s.g.p[i + 1] - c[0][1], s.g.p[i + 2] - c[0][2]); if (d > .02) R0 = Math.min(R0, d); } for (const E of [c, [...c].reverse()]) CL.push({ id: 'hoseclamp', g: HoseKit.clamp(R0), m: mul(s.m, HoseKit.clampAt(E, R0)), c: LOOK[R0 < .72 ? 'steel' : 'zinc'], e: s.e }); }
   { // airbag warning on the driver's visor, readable when the visor is up
-    const { w, h } = Decals.ART.visorsrs; FIN.push({ id: 'visor', g: Decals.uv((a, b) => [-115.8 - b, 112.95 + b * .25 - .08, -24 + a], w, h, 'visorsrs', 2, 2), m: T(0, 0, 0), c: LOOK.label, e: [0, 0, 0] }); }
+    const { w, h } = Decals.ART.visorsrs; FIN.push({ id: 'visor', g: Decals.uv((a, b) => [-117.8 - b, 115.95 + b * .25 - .08, -24 + a], w, h, 'visorsrs', 2, 2), m: T(0, 0, 0), c: LOOK.label, e: [0, 0, 0] }); }
   // the core support is one welded piece, so it moves as one. Only its bolts and brackets come away
   const DONE = Settle(Fit(Refit3(Refit2(Refit(egPlugs(Refine5(Refine4(Refine.shift(Extras.shift([...FIN, ...CL], LOOK))))), LOOK), LOOK), LOOK))); for (const s of DONE) if (s.id === 'radsupport') s.e = s.c === LOOK.gold ? [58, 24, 0] : s.c === LOOK.trim ? [58, 14, 0] : [58, 0, 0];
   return DONE;

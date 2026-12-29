@@ -2,6 +2,15 @@
 
 Newest first.
 
+## December 28, 2026: brakes, suspension and pull apart
+
+- The brakes, hubs and knuckles sit where they do on a real car, flat against the wheel spacers. They used to sit about 7 cm too far in. The arms, axles, tie rods and hoses reach out to them.
+- Turning the steering wheel now moves the tie rods and bends the brake hoses.
+- Pull apart opens the doors, hood and hatch first, so you can see how things come out.
+- Sun visors hang from real mounts and hooks, closer to the roof. The bare metal edge above the windshield is covered.
+- The door panel screws, two dash bolts and the rear ground cable are fastened to something. Nothing on the car floats now.
+- No more thin yellow lines on the bottom of the gas tank.
+
 ## December 28, 2026: two-step, hardware, dash and floor
 
 - New engine start sound: the starter clunks in, whirs, drags on each squeeze, then the engine catches and settles.
