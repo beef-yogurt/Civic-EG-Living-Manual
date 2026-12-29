@@ -14,6 +14,9 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - `build.js` builds every car. For the real car it also merges `body doors cabin hoses details extras plugs`, then `Fit()` applies `fit.js`.
 - `app.js` screens, camera, lessons player, walkthroughs (`Walk`), log (`Garage`). `render.js` drawing.
 - `voice/index.js` maps each line (`Talk.key`) to a sound file, `m*.js` Mike and `f*.js` Sara. If any wording changes, that line falls back to the browser voice until it's recorded again (Kokoro, voices am_michael and af_heart).
+- `engine.js` engine sound. `makeEngineSynth` makes short loops at ten speeds (runs in Node too), `EngineSound` plays them and draws the Start engine button. It reads the page through `EngineSound.hook` in `app.js`. All loops stay locked to one crank position, so keep every playback rate equal to rpm / loop rpm.
+- `settle.js` runs after `Fit()` and moves small floating pieces onto what holds them.
+- In `render.js`, `studio()` lights rough surfaces and `gloss()` is what clear coat and glass mirror.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
 - `guide.js`, `lessons2.js` lesson text. `demo*.js` lesson animations. `motion.js`, `grab.js` things that move. `sounds.js` clips.
 - `car.mine` is true only for the detailed Civic. `car.owned` is true for a car from `mycar.js`. Other cars are simple models.
@@ -29,14 +32,17 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 - State uncertain facts as uncertain. Don't invent torque values or part numbers.
 
 ## Before every push
+0. More than one chat works on this project. `git fetch` first and merge `origin/main`. Never copy whole files from an older working folder over the repo: `app.js`, `build.js`, `render.js`, `index.html` and `app.css` hold changes from several chats. The claude.ai page must get the merged files too.
 1. `node --check` each changed file.
 2. `python3 tests/check.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
-3. Look at a picture of whatever changed, at desktop and phone size.
-4. Add a plain entry at the top of `CHANGELOG.md`.
+3. If a shape moved, `python3 tests/lint.py` (1 minute). It lists pieces that touch nothing. Keys, heater doors and lock faces are fine, they only show in use.
+4. Look at a picture of whatever changed, at desktop and phone size.
+5. Add a plain entry at the top of `CHANGELOG.md`.
 
 The repo's `mycar.js` keeps `use: false, chooser: true`. The claude.ai copy uses `chooser: false`.
 
 ## Open tasks
+- From `tests/lint.py`, still floating: sun visors, the bar under each front seat and its release handle, two lower dash bolts, four door card screws, the tailgate ground wire.
 - Most wires that still cross a surface do it on purpose (firewall holes, plugs). A few behind the dash still touch.
 - Simple cars share one generic face per body style. They aren't a likeness of each model.
 - `publish.bat` has not been run on Windows.
