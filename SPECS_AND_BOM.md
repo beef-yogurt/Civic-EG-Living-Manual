@@ -33,6 +33,8 @@ Meshes can't be turned into useful parametric STEP files. Each part has to be re
 
 ### Too blocky or missing detail, worst first
 
+This list is from the first audit. Everything on it except the steering rack has since been redrawn in the manual.
+
 | Part | What's wrong | How I know |
 |---|---|---|
 | Gearbox case | Drawn as a round, stepped cone. The real case is lopsided and angular, tall at the engine side, with a bulge for the differential | Compared with Y80 photos |
@@ -56,8 +58,8 @@ Meshes can't be turned into useful parametric STEP files. Each part has to be re
 | Overall length | 4,070 to 4,079 mm | 4,079 mm | Matches |
 | Width without mirrors | 1,695 to 1,699 mm | 1,693 mm | Matches |
 | Height | 1,288 mm (US figure) or 1,345 mm (other markets) | 1,294 mm, lowered on coilovers | Sources disagree. Needs a measurement |
-| Front track | 1,475 mm stock, 1,526 mm with 1 inch spacers | 1,517 mm | About 9 mm narrow |
-| Rear track | 1,465 mm stock, 1,516 mm with spacers | 1,507 mm | About 9 mm narrow |
+| Front track | 1,475 mm stock, 1,526 mm with 1 inch spacers | 1,526 mm | Matches |
+| Rear track | 1,465 mm stock, 1,516 mm with spacers | 1,516 mm | Matches |
 | Bore x stroke | 81 x 87.2 mm | 81 x 87.2 mm | Matches |
 | Deck height | 212 mm | 212 mm | Matches |
 | Rod length | 137.9 mm | 137.9 mm | Matches |

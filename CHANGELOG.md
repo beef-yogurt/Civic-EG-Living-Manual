@@ -2,6 +2,16 @@
 
 Newest first.
 
+## December 29, 2026: new engine and gearbox, moving valves, wheels and steering
+
+- The engine block, crank, rods, pistons, cylinder head, cams, rockers, valves, flywheel, clutch, water pump, oil pump and gearbox now use the detailed CAD shapes. The block has its web of ribs, the head has its real ports, and the gearbox is lopsided like the real one.
+- Start the engine or open "What VTEC does" to watch every rocker and valve follow its own cam lobe. Below VTEC the middle rocker moves alone. Above it, all three move together.
+- Fixed: cylinders 3 and 4 used to fire with the piston at the bottom.
+- Wheels: the center of the wheel sits further out, close to the lip, like in the photos. Hubs, brakes and spacers moved out to match. The other wheels you can try on fit the same way.
+- Steering: the shaft from the steering wheel now reaches the rack through two joints. The rack no longer runs through the rear engine mount.
+- Axles bend down to the gearbox like the real ones, and the lower arms and sway bar clear them.
+- New brake booster and alternator bracket shapes.
+
 ## December 29, 2026: CAD parts
 
 - New `exports/` folder with solid CAD models of the engine, gearbox, head, intake, header, exhaust, mounts, suspension, wheels and body, plus pictures of each from four sides. They open in any CAD program.

@@ -11,10 +11,10 @@ const LESSONS = [
     ['The cylinders fire in the order 1, 3, 4, 2. One fires every half turn of the crank, so the push is steady.', 'piston rod crank plug', { run: 1, a: 74, e: 8 }],
     ['The timing belt keeps the cams and crank in step. The cams turn at half the crank\'s speed. If this belt snaps, the pistons can hit open valves. That\'s why its age matters so much.', 'belt camgear crankgear tensioner waterpump cam crank piston intvalve exvalve', { run: 1, a: -78, e: 6 }]] },
   { t: 'What VTEC does', m: 'Two engines in one', s: [
-    ['A cam lobe pushes each valve open. A mild lobe is smooth at low rpm. A tall lobe breathes better at high rpm. VTEC gives you both.', 'cam rocker intvalve exvalve valvespring', { a: 70, e: 26 }],
-    ['At low rpm, each valve follows its own mild lobe. The middle rocker just bounces on a lost motion spring.', 'rocker lma cam', { a: 70, e: 34, x: 40 }],
+    ['A cam lobe pushes each valve open. A mild lobe is smooth at low rpm. A tall lobe breathes better at high rpm. VTEC gives you both.', 'cam rocker intvalve exvalve valvespring retainer', { run: 1, a: 125, e: 26 }],
+    ['At low rpm, each valve follows its own mild lobe. The middle rocker just bounces on a lost motion spring.', 'rocker lma cam intvalve valvespring retainer', { run: 1, a: 150, e: 14 }],
     ['Around 4,400 rpm on the US GS-R, the computer opens this solenoid and sends oil pressure to the rockers.', 'vtecsol vtecgasket vtecswitch head', { a: 125, e: 14, f: 'head' }],
-    ['The oil slides pins that lock the rockers together. Now every valve follows the tall middle lobe.', 'cam rocker vtecsol', { a: 60, e: 28 }],
+    ['The oil slides pins that lock the rockers together. Now every valve follows the tall middle lobe.', 'cam rocker vtecsol intvalve exvalve valvespring retainer', { run: 1, hi: 1, a: 150, e: 14 }],
     ['VTEC needs clean oil and good pressure. If it won\'t engage, check the oil level first, then the small screen in the solenoid gasket.', 'vtecgasket vtecsol vtecswitch dipstick', { a: 120, e: 14 }]] },
   { t: 'How the clutch works', m: 'From your left foot to the gearbox', s: [
     ['Your engine always spins. The clutch lets you disconnect it so you can stop and change gears.', 'flywheel clutchdisc clutch releasebearing releasefork inputshaft', { a: 60, e: 14, x: 60 }],
