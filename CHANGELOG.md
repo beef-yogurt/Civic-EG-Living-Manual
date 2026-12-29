@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 28, 2026: rear floor from real EG photos
+
+- The spare tire well is now a wide, squarish tub with a ribbed back wall and a round seat for the spare, like in photos of a stripped 1992 to 1995 hatchback. It used to be a round pan. Its exact size is an estimate.
+- The rear tow hook and the center jacking point are one loop in the middle of the back, as on the real car. They used to be two separate parts.
+- The floor jack in the rear jobs now lifts on that loop.
+- Checked the gearbox plugs against owner photos: 17 mm fill plug just behind the passenger axle, square-hole drain plug below it. No change needed.
+
 ## December 28, 2026: brakes, suspension and pull apart
 
 - The brakes, hubs and knuckles sit where they do on a real car, flat against the wheel spacers. They used to sit about 7 cm too far in. The arms, axles, tie rods and hoses reach out to them.
