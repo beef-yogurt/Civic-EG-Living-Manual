@@ -13,6 +13,17 @@ Newest first.
 - Seats rest on brackets bolted to the sliding rails, and the slide bar joins both rails.
 - Front and rear badges are larger. They're this project's own EG design.
 
+## December 28, 2026: engine sound, new paint and a floating-part checker
+
+Ideas from the open-source [REA-Car](https://github.com/Qwinty/rea-car) Lamborghini project (MIT). The code here is our own.
+
+- The engine makes sound now. It's worked out from how a B18C runs: four cylinders firing 1-3-4-2, the header and exhaust, the short ram intake and the valves. The starter cranks, it catches, idles, revs and shuts off.
+- The note changes at about 4,400 rpm, where the US GS-R engine's VTEC switches cams.
+- It sounds different by the tailpipe, over the engine and inside the car. It also plays in the driving lessons.
+- New Start engine button, then Hold to rev, with a live rpm reading. The Sounds setting turns it off.
+- New paint: metal flake that glows when light hits it, and clear coat and glass that mirror crisp lights instead of a gray haze.
+- New check, `tests/lint.py`, finds pieces that touch nothing. Fixed 14 side skirt clips, the hood sticker and the dots under the hood that hung in the air.
+
 ## December 28, 2026: mirrors, header, plugs and pedals
 
 - Side mirrors reshaped from a photo: a rounder egg-shaped shell and a thick neck that flares out of the corner cover.
