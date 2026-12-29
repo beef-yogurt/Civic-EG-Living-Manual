@@ -2,6 +2,12 @@
 
 Newest first.
 
+## December 29, 2026: front end reshaped from photos
+
+- Headlights are about a third taller, with a flat top and a round inner end, and they hang below the hood line like the real ones.
+- The hood's front edge wraps around each headlight, and its two creases are sharper.
+- The bumper's middle opening is wider at the top with small upper corners. The side openings slant and have black louvers.
+
 ## December 29, 2026: new engine and gearbox, moving valves, wheels and steering
 
 - The engine block, crank, rods, pistons, cylinder head, cams, rockers, valves, flywheel, clutch, water pump, oil pump and gearbox now use the detailed CAD shapes. The block has its web of ribs, the head has its real ports, and the gearbox is lopsided like the real one.
