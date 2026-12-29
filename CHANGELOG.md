@@ -2,6 +2,23 @@
 
 Newest first.
 
+## December 28, 2026: two-step, hardware, dash and floor
+
+- New engine start sound: the starter clunks in, whirs, drags on each squeeze, then the engine catches and settles.
+- New Two-step button next to Hold to rev. It holds about 4,800 rpm and pops, like a car waiting to launch.
+- Side air vents sit in the dash instead of cutting through it. The airbag wiring is tucked up behind the dash.
+- Added wires and plugs for the clock and the A/C and heater panel. Real wire colors can differ.
+- Door edges cleaned up. The lock is now a small slider beside the inside door handle. Tap it to lock.
+- The windshield pillar trim covers the metal and molding edge to edge.
+- Spare tire well is deeper and wider, flat at the back, with pressed ribs.
+- New rear jacking bracket and tow hook.
+- Tail light reflectors no longer poke through the body.
+- Exhaust pipes are hollow.
+- Hatch struts bolt to the glass with brackets, washers and nuts. Added glass hinges and spoiler studs, nuts and pads.
+- Front lip hardware from a photo: black wide-flange bolts and folded clip nuts on the bumper's edge.
+- Wheel spacers sit flat against the brake disc and drum. The disc's center is deeper than the real one to allow this.
+- The first screen uses a key, a warning sign and a wrench as icons.
+
 ## December 28, 2026: lines under the car, caps, plug wires and seats
 
 - Brake, fuel and parking brake lines now run against the body with clips and bolts, and go around the gas tank instead of through it. Hose brackets added at the back wheels.

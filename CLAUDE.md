@@ -11,6 +11,8 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - `shell.js` draws the outside of every simple car. All panels are cut from one body shape (`P()` ends, `side()` sides), so they always meet. Change the shape there, not panel by panel.
 - `refit.js` (`Refit()`) corrects the real car from photos, just before `Fit()`: 4-2-1 header, gearbox plugs, pedal position, horn buttons, oxygen sensor wire. World coordinates.
 - `Refit2()` in the same file adds line clips, seat brackets and plug wire numbers. `lines.js` holds line paths already measured against the body, so `fit.js` must not shift those ids.
+- `Refit3()`: lip, spoiler and hatch glass hardware, tow hook, clock wires, pipe openings, and hubs stretched to meet the wheel spacers. The brakes sit about 7 cm further in than on a real car. Moving them needs new suspension links.
+- `engine.js`: `starter()`, `twoStep()` and the engine buttons.
 - `build.js` builds every car. For the real car it also merges `body doors cabin hoses details extras plugs`, then `Fit()` applies `fit.js`.
 - `app.js` screens, camera, lessons player, walkthroughs (`Walk`), log (`Garage`). `render.js` drawing.
 - `voice/index.js` maps each line (`Talk.key`) to a sound file, `m*.js` Mike and `f*.js` Sara. If any wording changes, that line falls back to the browser voice until it's recorded again (Kokoro, voices am_michael and af_heart).

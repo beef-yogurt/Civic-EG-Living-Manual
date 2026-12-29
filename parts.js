@@ -218,8 +218,8 @@ spoiler|Rear spoiler|body|Stands up off the hatch for looks and a little rear gr
 sideskirt|Side skirt|body|Black trim along the bottom of the body between the wheels.|Loose clips let it flap or rattle.|1|30 min|Trim tool, Phillips screwdriver|body+&+lamp+assembly|Plastic|car
 skirtclip|Side skirt clip|body|Holds the side skirt on.|Broken legs. Buy a few spares.|1|2 min|Trim tool|body|Plastic|car
 linerclip|Liner push pin|body|Holds the wheel well liner on.|They snap with age. Buy a bag.|1|1 min|Flat screwdriver, trim tool|body|Nylon|car
-lipscrew|Front lip screw|body|Holds the lip to the bottom of the bumper.|Rust, or a lip that sags in the middle.|1|1 min|Phillips screwdriver|body|Stainless steel|car
-lipnut|Front lip speed nut|body|Slides over the bumper edge so the lip screw has metal to grip.|Stripped threads.|1|1 min|Your hands|body|Zinc plated steel|car
+lipscrew|Front lip bolt|body|Black bolt with a wide built-in washer. A step on it stops you from crushing the plastic lip.|Rust, or a lip that sags in the middle.|1|1 min|10 mm socket on most kits|body|Black steel|car
+lipnut|Front lip clip nut|body|A folded clip with a nut on top. It slides over the bumper's bottom edge so the lip bolt has metal to grip.|Stripped threads.|1|1 min|Your hands|body|Zinc plated steel|car
 gps|GPS module|electrical|Gives the mirror camera your speed and location.|No speed on the screen. Check the plug behind the mirror first.|1|5 min|Trim tool|electrical|Plastic|car
 visorclip|Sun visor clip|interior|Holds the loose end of the visor.|Cracked. The visor droops.|1|5 min|Phillips screwdriver|interior|Plastic|car
 keylock|Key lock|body|Takes the key. One in each front door, one in the tailgate, one on the steering column.|Key sticks or won't turn. Use dry graphite, not oil.|2|30 min|Phillips screwdriver, trim tool|body|Zinc, brass pins|car
