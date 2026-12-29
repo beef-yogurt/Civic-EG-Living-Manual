@@ -282,7 +282,7 @@ ucanut|@jack;Hold the arm up, then undo the nut from under the hood.
 mountnut|@jack;Hold the suspension up with a jack.
 edfcmotor|Turn the EDFC off.;Unplug it and loosen its lock nut.
 edfc edfcdial edfcwire tray|@bat;Unplug the controller.
-uca lca balljoint lcabush lcabolt fork forkbolt forkpinch radiusrod|@jack;:wheel;Split the ball joint with a puller. Don't hammer on the threads.
+uca lca balljoint lcabush lcabolt fork forkbolt forkpinch radiusrod|@jack;:wheel;Pull the cotter pin under the arm and back the big nut off a few turns.;Split the ball joint with a puller. Don't hammer on the threads.
 trailing rearbar|@jack;:wheel Rear.;:drum;@brake;Unhook the parking brake cable.
 subframe|@hold;@jack;:lca;:rearmount;@shop
 knuckle|@axn;@jack;:wheel;:axlenut;:caliper~;:rotor;:tierodend;:balljoint

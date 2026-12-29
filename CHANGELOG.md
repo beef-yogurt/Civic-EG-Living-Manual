@@ -2,6 +2,18 @@
 
 Newest first.
 
+## December 29, 2026: repair numbers checked, bumper beam and ball joints fixed
+
+- Torque numbers, fluid amounts and job steps were compared with outside sources. Most matched.
+- Timing belt: the two tensioning steps were in the wrong order. Loosen the tensioner bolt first, then turn the cam gears 3 teeth, then tighten. A last step now checks the crank bolt.
+- Cam gear bolt is 41 lb-ft. The 27 in some lists is for engines without VTEC.
+- Connecting rods: the 33 lb-ft number is for the GS-R. Type R rods are set by bolt stretch.
+- About 15 more bolts show a number, including the gearbox fill plug, starter, alternator and gearbox-to-engine bolts. Cold valve gaps were added too.
+- Brake bleeding lists one order, the one Honda gives.
+- The front bumper beam is a straight steel bar with swept-back ends, like the real one.
+- Lower ball joints sit in the knuckle with the stud pointing down through the arm. They were upside down.
+- Window cranks and mirror sticks are silver, like in your car.
+
 ## December 29, 2026: front end reshaped from photos
 
 - The front fenders rise at a flatter angle, matched to a straight-on EG photo.

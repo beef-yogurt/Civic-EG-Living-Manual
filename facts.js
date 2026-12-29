@@ -25,6 +25,7 @@ lugnut|Socket|19 mm|
 lugnut|Seat|Honda wheels use a ball seat. Most aftermarket wheels use a cone seat. Match your wheel|typical
 plug|Gap|1.1 mm (0.043 in)|Your Honda manual, page 23-3, B16A2
 plug|Socket|16 mm (5/8 in)|
+rocker|Valve gap, cold|Intake 0.006 to 0.007 in, exhaust 0.007 to 0.008 in|1994 to 2001 Integra owners list, GS-R and Type R
 accbelt|Used belt, push test|7.0 to 10.5 mm (0.28 to 0.41 in) with 22 lb|Your Honda manual, page 3-37
 accbelt|New belt, push test|5.0 to 8.0 mm (0.20 to 0.31 in)|Your Honda manual, page 3-37. B16A2 is the tight end
 acbelt|Length|Read the numbers on your old belt. Swap brackets change the length|

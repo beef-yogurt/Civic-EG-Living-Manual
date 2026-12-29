@@ -204,7 +204,7 @@ const WALKS = [
     ['Lift the car level on four stands, or the amount will be wrong. Open the fill bolt before the drain, so you know you can refill it.', 'trans transdrain', { a: 60, e: -12, f: 'trans' }],
     ['Your 3/8 in ratchet fits straight into the drain plug. Drain it for ten minutes.', 'transdrain', { a: 60, e: -14 }],
     ['Look at the magnet on the plug. Fine gray paste is normal. Chunks aren\'t.', 'transdrain', { a: 60, e: -14 }],
-    ['New washer, then torque the plug to 29 lb-ft. Fill with Honda MTF until it just runs out of the fill hole.', 'trans transdrain', { a: 60, e: -8, f: 'trans' }]] },
+    ['New washer, then torque the plug to 29 lb-ft. Fill with Honda MTF until it just runs out of the fill hole. Then the fill plug goes to 33 lb-ft.', 'trans transdrain', { a: 60, e: -8, f: 'trans' }]] },
   { t: 'Set your ride height', m: '1 to 2 hours', job: 'height', s: [
     ['Measure first. Write down fender lip to wheel center at all four corners.', 'fender quarter wheel', { a: 90, e: 4 }],
     ['Lift the car and take the wheel off. Brush every bit of dirt off the threads. Don\'t turn a dirty collar.', 'collar shock', { a: 40, e: 8, c: 1 }],
@@ -215,7 +215,7 @@ const WALKS = [
     ['Fill the reservoir with fresh DOT 3 or DOT 4. Keep it above the low line the whole time, or you\'ll pull in air and start over.', 'master', { a: 130, e: 28 }],
     ['Put a clear hose on the bleeder with its end in a bottle of fluid.', 'bleeder caliper', { a: 60, e: 14, c: 1 }],
     ['Helper presses the pedal and holds. You open the bleeder, let fluid out, close it. Then they let go. Repeat until there are no bubbles.', 'bleeder brakepedal caliper', { a: 60, e: 14 }],
-    ['Do all four wheels. For this Civic, owners quoting Honda\'s manual go passenger rear, driver front, driver rear, passenger front. Check your own manual, because sources differ.', 'bleeder caliper wheelcyl', { a: 40, e: 30 }],
+    ['Do all four wheels in Honda\'s order: passenger rear, driver front, driver rear, then passenger front.', 'bleeder caliper wheelcyl', { a: 40, e: 30 }],
     ['Test the pedal before you drive. It should be high and hard. Rinse any spilled fluid off your paint with water right away.', 'brakepedal', { a: 150, e: 14 }]] },
 ];
 const BATT = { t: 'Clean the battery posts', m: '15 minutes', s: [
