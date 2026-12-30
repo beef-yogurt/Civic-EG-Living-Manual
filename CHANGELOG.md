@@ -2,6 +2,14 @@
 
 Newest first.
 
+## December 29, 2026: doors, rear hubs and loose wires
+
+- Window cranks wind the other way, on both doors.
+- The back edge of each door is one closed painted face, with the latch bolted to it. The door panel now reaches that edge.
+- The spring behind the inside door handle no longer shows.
+- Rear hubs: the arm has a rounded end, and the spindle and its four bolts sit flat on it. The lower shock bolt goes through the arm, with a sleeve and a nut.
+- The colored wires on the gray plugs by the fenders run into the harness.
+
 ## December 29, 2026: tuning lesson
 
 - New lesson under Bigger jobs: Get it tuned, and listen for pinging. It plays a healthy engine and a pinging one, and covers what to check, ask, bring and get back. Both sounds are made by the page, not recorded.
