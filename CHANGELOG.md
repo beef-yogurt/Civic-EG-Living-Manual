@@ -2,6 +2,15 @@
 
 Newest first.
 
+## December 30, 2026: new lighting
+
+- Five lighting moods in Settings: Garage, Studio, Sunset, Cloudy and Night. Each one is a full 360 degree scene that shows up in the paint, glass and metal. Studio is close to the old look.
+- You can load your own 360 photo saved as .hdr. It stays on your device.
+- Floor shadows are sharp where the car touches the floor and softer farther away.
+- Small lights like LEDs have a soft glow of their own.
+- Low, Medium and High picture quality.
+- "Fine-tune the picture" opens a panel with a switch or slider for every effect, a frame counter and a speed test.
+
 ## December 30, 2026: electrical lessons checked, more torque numbers
 
 - No-start lesson: the fuel pump relay's 15 amp fuse is under the hood, marked ECU. The lesson used to send you to the box under the dash.
