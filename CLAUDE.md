@@ -46,6 +46,8 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 - Never draw the real plate, VIN or the Honda "H" emblem. The badge (`egBadge` in `body.js`) is our own block H on a six-sided plate. Keep it that way.
 - The engine is a Japanese Type R B18C, the gearbox is GS-R. Don't mix their part numbers. `VT` in `engine.js` is the VTEC point. The engine computer is a chipped P28 (no knock sensor input), probably a general tune, so real VTEC and rev limit numbers come from the chip.
 - In a walkthrough the whole car is tilted by the jack (`Walk.lifted`). Anything drawn at a part's place must use it too.
+- `lcabolt` (40 lb-ft) and `hub` (134) hold rear numbers only. `torque()` in `app.js` leaves them out of front jobs. The front lower arm bolt, radius rod and subframe bolts have no confirmed number.
+- 1994 to 1995 fuses: 31 (ECU, 15 A, under the hood) feeds the main relay. 24 under the dash (12 without airbags) feeds the alternator. The alternator drops to about 12.5 V with no load, so charging tests need the headlights on.
 - State uncertain facts as uncertain. Don't invent torque values or part numbers.
 
 ## Before every push

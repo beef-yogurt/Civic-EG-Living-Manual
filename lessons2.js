@@ -99,8 +99,8 @@ const L2 = (() => { const ML = { t: [-76.4, 88.4, -81.75], d: 92, a: 148, e: 10.
   const FC = { t: [-70, 53, -53], d: 50, a: 188, e: -26 };
   const fuse = { t: 'Check a fuse', m: '5 minutes. Fuse puller, flashlight', s: [
     ['Your car has two fuse boxes. This one is under the dash, above the driver\'s feet. It covers lights, wipers, radio and gauges.', 'cabfuse cabfuses clutchpedal brakepedal gaspedal', { cam: { t: [-72, 48, -46], d: 110, a: 190, e: -14 } }],
-    ['The other one is under the hood, by the battery. It covers the big stuff: main power, fans, horn, brake lights.', 'fusebox fuse battery', { a: 20, e: 44, act: ['flid'] }],
-    ['Key off. Find the number on the label. Hover over or tap a fuse here to see what it runs.', 'cabfuse cabfuses', { cam: FC }],
+    ['The other one is under the hood, by the battery. It covers the big stuff: main power, the engine computer, fuel pump, fans, horn and brake lights.', 'fusebox fuse battery', { a: 20, e: 44, act: ['flid'] }],
+    ['Key off. Find the number on the label. Hover over or tap a fuse here to see what it runs. Leave number 25 alone. It\'s for the airbag.', 'cabfuse cabfuses', { cam: FC }],
     ['Pull it straight out and hold it to the light. Look at the thin metal strip.', 'cabfuse cabfuses', { demo: 'fuses', cam: { t: [-70, 90, -52], d: 21, a: 180, e: 4 } }],
     ['Put in a new one with the same number on top. Never a bigger one. The fuse is there to burn before the wire does.', 'cabfuse cabfuses', { cam: FC }],
     ['If the new one pops right away, a wire is touching metal somewhere. Unplug things on that circuit one at a time until it stops.', 'cabfuse harness', { a: 150, e: 20 }]] };
@@ -157,7 +157,7 @@ const L2 = (() => { const ML = { t: [-76.4, 88.4, -81.75], d: 92, a: 148, e: 10.
     ['Oil line between the holes is fine. At or below the bottom hole is low. Dry tip means very low. Add 1 quart of 5W-30 here, under the black cap, wait a minute and read it again.', 'oilcap valvecover dipstick', { cam: { t: [6, 66, -12], d: 95, a: 14, e: 38 }, act: ['oil'], pt: 'oilcap' }],
     ['Oil was fine but the light came on? Don\'t start it again. This small switch turns the light on, and it might be bad, but so might the oil pump. Get a tow and have the oil pressure tested.', 'oilswitch oilfilter block', { a: 200, e: 6, pt: 'oilswitch oilfilter' }],
     ['Red battery. The alternator quit charging. You have maybe 20 to 40 minutes. Turn off the radio, fan and lights and drive somewhere safe.', 'cluster', wl('bat')],
-    ['Look at the belt first. Is it there and tight? Then put a meter on the battery with the engine running. You want about 13.5 to 14.5 volts. Around 12 means the alternator, its plug or its fuse.', 'accbelt alternator battery batcable', { a: 34, e: 30, act: ['hood'] }],
+    ['Look at the belt first. Is it there and tight? Then put a meter on the battery with the engine running and the headlights on. You want about 13.5 to 14.5 volts. Around 12 means the alternator, its plug or its fuse.', 'accbelt alternator battery batcable', { a: 34, e: 30, act: ['hood'] }],
     ['Red brake light. Lower the parking brake all the way. If the light stays on, the fluid is low or there is a leak.', 'cluster', wl('brake')],
     ['Check the fluid here. Low fluid usually means worn pads. If it dropped fast or the pedal feels soft, there is a leak. Don\'t drive it.', 'brakeres master', { a: 30, e: 34, act: ['hood'] }],
     ['Yellow check engine. The computer saved a code. Drive gently and read it this week. If it blinks or the engine shakes, stop.', 'cluster', wl('cel')],
@@ -187,16 +187,19 @@ const L2 = (() => { const ML = { t: [-76.4, 88.4, -81.75], d: 92, a: 148, e: 10.
     ['Fast clicking or slow cranking: weak battery. Put a meter on the posts with the car off. 12.6 volts is full. Under 12.2 needs a charge.', 'battery batcable', H_],
     ['Check the clamps next. Twist them by hand. If one moves, or you see white crust, clean it and tighten it. This fixes a lot of no-starts.', 'batcable battery', H_],
     ['One loud click: power gets to the starter but it won\'t turn. Tap it lightly with a hammer while a helper turns the key. If it starts, the starter is worn out.', 'starter batcable', { a: 200, e: 4 }],
-    ['Nothing at all: check the big fuses, then the small wire on the starter. It should have 12 volts while the key is turned to start.', 'fusebox starter', H_],
+    ['Nothing at all? Push the clutch all the way to the floor and try again. A small switch on the pedal blocks the starter until it\'s down.', 'clutchpedal', { a: 188, e: 6 }],
+    ['Still nothing? Check the big fuses under the hood. Then put it in neutral with the parking brake on, and have a helper hold the key at START. Measure the small wire on the starter. About 10 to 12 volts means the starter is bad. No volts means the clutch switch or the ignition switch.', 'fusebox starter ignswitch', H_],
     ['Cranks fine but won\'t catch: it needs fuel or spark. Turn the key to ON and listen at the back seat. The pump should hum for two seconds.', 'fuelpump tank mainrelay', { a: 150, e: 10 }],
-    ['No hum? On these cars it\'s often the main relay, tucked up under the dash on the driver side. Its solder cracks when it\'s hot. Start with the 15 amp fuel pump fuse, then the relay.', 'mainrelay cabfuses', { a: 190, e: -14 }],
+    ['No hum? Check the 15 amp fuse marked ECU in the box under the hood first. It feeds the main relay, and the relay runs the pump.', 'fusebox fuse mainrelay', H_],
+    ['Fuse is good? On these cars it\'s often the main relay, tucked up under the dash on the driver side. Its solder cracks when it\'s hot.', 'mainrelay', { a: 190, e: -14 }],
     ['Pump hums? Check for spark. Look at the distributor cap, then the igniter and coil inside. That\'s the next most common failure on this engine.', 'distributor distcap rotorbutton igncoil icm', H_]] };
   const tsAlt = { t: 'Test the charging system', m: '10 minutes. A meter', s: [
     ['Engine off for a while. Meter on the battery posts: red to plus, black to minus. Write the number down. 12.4 to 12.6 is healthy.', 'battery batcable', H_],
-    ['Start it and read again. You want about 13.5 to 14.5 volts.', 'battery alternator', H_],
-    ['Now turn on the headlights, fan and rear defroster. It should stay above 13. If it falls, the alternator can\'t keep up.', 'alternator headlight', H_],
+    ['Start it, turn on the headlights and read again. You want about 13.5 to 14.5 volts. With everything off it can read about 12.5, and that\'s normal. Honda\'s computer turns the alternator down to save gas.', 'battery alternator headlight', H_],
+    ['Leave the headlights on and add the heater fan and rear defroster. Have a helper hold the engine at about 2,000 rpm. It should still read about 13.5. If it keeps falling, the battery isn\'t being charged.', 'alternator headlight', H_],
     ['Too low? Look at the belt. Push on the middle of the longest stretch. About 3/8 of an inch of give is right. A shiny belt slips and squeals.', 'accbelt alternator crankpulley', H_],
-    ['Belt fine? Check the plug and the thick white wire on the back of the alternator, then the big fuse under the hood.', 'alternator fusebox connector', { a: 200, e: 20, act: ['hood'] }],
+    ['Belt fine? Look at the plug and the thick white wire on the back of the alternator. Don\'t touch that wire with a tool. It\'s live even with the key off.', 'alternator connector', { a: 200, e: 20, act: ['hood'] }],
+    ['Then check two fuses: the big 80 amp one under the hood, and number 24 under the dash. Number 24 turns the alternator on. On a Civic without airbags it\'s number 12.', 'fusebox cabfuses cabfuse alternator', { cam: FC }],
     ['Everything there checks out and it\'s still low: the alternator is worn out. Most parts stores test them for free, so have them check before you buy.', 'alternator', H_]] };
   const tsHot = { t: 'Find out why it runs hot', m: '30 minutes, engine cold to start', s: [
     ['Never open the cap on a hot engine. Wait until you can hold your hand on the upper hose. Then check the level here and in the bottle.', 'radcap radiator reservoir', H_],

@@ -2,6 +2,16 @@
 
 Newest first.
 
+## December 30, 2026: electrical lessons checked, more torque numbers
+
+- No-start lesson: the fuel pump relay's 15 amp fuse is under the hood, marked ECU. The lesson used to send you to the box under the dash.
+- No-start lesson: push the clutch to the floor first, and what 0 or 12 volts at the starter's small wire means.
+- Charging lesson: test with the headlights on. With everything off, Honda's computer turns the alternator down to about 12.5 volts, and a good alternator would look bad.
+- Charging lesson: names the two fuses to check, 80 amp under the hood and number 24 under the dash.
+- Fuse lesson: says what the under-hood box covers, and to leave the airbag fuse alone.
+- New torque numbers: rear arm bolts, trailing arm bushing, toe arm, rear hub nut, steering wheel nut, stock shock center nut and brake hose bolt. Each one names its source.
+- Front arm bolt, radius rod and subframe bolts stay marked as not confirmed, with the reason.
+
 ## December 30, 2026: garage floor tiles
 
 - New floor: gray ribbed garage tiles with a black border around the car, drawn at real size (40 cm, 15.75 in).
