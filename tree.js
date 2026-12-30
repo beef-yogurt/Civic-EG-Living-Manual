@@ -72,7 +72,7 @@ Windshield|windshield wsmold wsclip wsscrew wsglue wsdam wsholder cowltop cowlcl
 Side and back glass|glass rainguard mirror
 Stickers and labels|trimdecal sticker hoodlabel baylabel doorlabel fuellabel
 interior|Interior
-Trim panels|pillartrim quartertrim kickpanel sillplate headliner domelight carpet cargofloor cargotrim shocklid speakerblank gatelining rearsill
+Trim panels|pillartrim quartertrim kickpanel sillplate headliner domelight carpet cargofloor spare sparejack cargotrim shocklid speakerblank gatelining rearsill
 Seats and belts|seat seatrail seatbolt seatbelt rseat
 Dash and controls|dash glovebox cluster clock hazard switches radio radiobezel radiocage radiowire phonemount usb console airbagp dashend dashbolt hoodpull
 Heater and vents|heater vent ventduct defrostduct floorduct heaterbox mixdoor modemotor heatercore heatervalve heatercable blower blowerbox blowerresistor recircdoor recircmotor evapbox evaporator expvalve heaternut
@@ -183,6 +183,8 @@ sillplate|Pull straight up, one clip at a time.
 headliner|:visor;:domelight;:mirrorin;:pillartrim;Pop out the clips and slide it out through the hatch.
 domelight|Pry the lens off, then take out the two screws.
 cargofloor|Nothing else. Lift it out.
+spare|:cargofloor;Turn the big center bolt out by hand.
+sparejack|:cargofloor;Lift the jack and wrench out of their holders.
 cargotrim|:cargofloor;:shocklid;Take out the screws, then pop the clips with a trim tool.
 shocklid|Lift the front edge with a trim tool and pop it off.
 speakerblank|Pry it off with your fingers or a trim tool.

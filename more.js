@@ -227,6 +227,8 @@ kickpanel|Kick panel|interior|Covers the metal and wiring beside your feet. The 
 sillplate|Door sill plate|interior|Protects the edge of the carpet where you step in.|Cracks and missing clips.|1|10 min|Trim tool|interior|Plastic|car
 headliner|Headliner|interior|The fabric-covered ceiling.|Sagging fabric.|3|2 to 3 hr|Trim tool, Phillips screwdriver|interior|Fabric on board|car
 domelight|Dome light|interior|Ceiling light. It comes on with the doors.|Dead bulb or a worn switch.|1|10 min|Small flat screwdriver|interior|Plastic|car
+spare|Spare tire|wheels|A small tire for getting to a shop after a flat.|Low air. Old, cracked rubber.|1|10 min|None||Rubber, steel|car
+sparejack|Jack and lug wrench|wheels|For changing a flat at the roadside.|Missing, or a dry, rusty screw.|1|5 min|None||Steel|car
 cargofloor|Cargo floor|interior|Covers the spare tire well.|Sagging or torn.|1|2 min|None|interior|Carpet on board|car
 shocklid|Shock access lid|interior|Pops off so you can reach the top nuts of the rear shock. Honda's number is 83735-SR3 on the right side.|Broken tabs or a missing lid.|1|2 min|Trim tool|interior|Plastic|car
 speakerblank|Rear speaker cover|interior|The blank panel beside the back seat. Cars with rear speakers have a grille here instead.|Broken clips, rattles.|1|5 min|Trim tool|interior|Plastic|car

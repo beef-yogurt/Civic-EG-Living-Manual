@@ -2,6 +2,21 @@
 
 Newest first.
 
+## December 29, 2026: hatch area, shift linkage and door fixes, from the owner's photos
+
+- Tailgate: new inner shape and lining, with the latch hump, pull handle, light access doors, hinges and cables.
+- Cargo area: wheel arch humps, half-moon shock lids, and no more gap at the rear corner panels.
+- Tap the cargo floor to lift it. The spare tire, jack and wrench are underneath.
+- Hatch glass: latch box the right way up, with its loop on the side. No bolts through the glass.
+- Rear seat belts start high on the rear pillar.
+- Gold nuts and bolts are now silver, or black at the hatch.
+- Shift rod, stabilizer rod, solid bushings and shift boot are in the right places.
+- The gearbox ground cable is bolted to the gearbox and the frame rail.
+- Inside door handles rebuilt, with the LOCK tab.
+- Window cranks turn when you go around in circles.
+- Doors line up with the panel behind them, at the window line and the roof.
+- Wheel spacers and their studs turn with the wheels.
+
 ## December 29, 2026: chipped engine computer
 
 - The engine computer page, VTEC and rev limit notes, trouble code help, upgrade list and fault helper now know the computer is chipped.
