@@ -29,6 +29,9 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - In `render.js`, `studio()` lights rough surfaces and `gloss()` is what clear coat and glass mirror.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
 - `guide.js`, `lessons2.js` lesson text. `demo*.js` lesson animations. `motion.js`, `grab.js` things that move. `sounds.js` clips.
+- `pace.js` (`Pace`) makes the recorded voice the clock for a lesson's animation. Captions (`say`) are matched to the sentence that shares their words. When that can't work, pin the caption in `PIN`. If a lesson's wording changes, check its pins.
+- Lesson scenes play once (`Demo.end`). `Demo.see` lists the points that must stay on screen and `stepBack` in `app.js` moves the camera to fit them (only for cameras 150 or more away). Hands that hold a bar or knob use `{ ax }` in `ANCH` so the grip wraps around it. `o.pump` ties the car's height to the jack handle.
+- `Side` in `app.js` hides, shows and grows the text panel (`body.noside`, `main.tall`).
 - `car.mine` is true only for the detailed Civic. `car.owned` is true for a car from `mycar.js`. Other cars are simple models.
 
 ## Coordinates

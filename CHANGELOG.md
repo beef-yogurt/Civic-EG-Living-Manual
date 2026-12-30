@@ -2,6 +2,17 @@
 
 Newest first.
 
+## December 30, 2026: room for the car, and lessons in step with the voice
+
+- The text panel can be hidden on phones and computers. Hide puts it away, Menu brings it back, and the page remembers. On a phone you can also swipe the bar. During a lesson with the panel away, a small card keeps the words and buttons.
+- Phones: the panel starts smaller, and the three big choices sit side by side.
+- The lesson list is folded into groups.
+- Lessons and walkthroughs wait for the voice to start, and each caption waits for the words that go with it.
+- Animations play once and stop on the last picture, with a Replay button.
+- Only tiny parts get a circle. Bigger ones get a short name label, one time.
+- Jacking: the whole jack and both hands stay on screen, the car rises only when the handle comes down, and the stands face the right way with the groove along the seam.
+- Hands hold the shifter, parking brake and jack handle properly. The gas pump button and hood release steps no longer look at the inside of a panel.
+
 ## December 29, 2026: doors, rear hubs and loose wires
 
 - Window cranks wind the other way, on both doors.
