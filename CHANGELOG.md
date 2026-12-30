@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 29, 2026: tuning lesson
+
+- New lesson under Bigger jobs: Get it tuned, and listen for pinging. It plays a healthy engine and a pinging one, and covers what to check, ask, bring and get back. Both sounds are made by the page, not recorded.
+- The engine computer and knock sensor pages link to it.
+
 ## December 29, 2026: corner lights
 
 - Corner lights are clear beside the headlight and amber at the outer end, like the owner's car. They also fill their opening with no gap.

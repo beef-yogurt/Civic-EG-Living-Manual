@@ -348,7 +348,7 @@ const byT = (L, t) => L.find(x => x.t === t), PATH = [
   { h: 'Lights and mirrors', d: 'See better, and let other people see you.', L: [L2.lights, L2.warn, L2.mirrors, L2.hb, L2.aim, L2.bulbs, L2.fuse] },
   { h: 'Cabin, sound and comfort', d: 'Inside the car. Good jobs for a rainy day in the garage.', L: [L2.heat, L2.door, L2.radio, L2.sub, L2.edfc] },
   { h: 'Something\'s wrong. Track it down', d: 'One check at a time, easiest first. These also show up when you tap a part that needs them.', L: [...L2.TS] },
-  { h: 'Bigger jobs', d: 'Have someone experienced with you the first time.', L: [L2.paint, byT(WALKS, 'Change the gearbox fluid'), byT(WALKS, 'Change the front brake pads'), byT(WALKS, 'Bleed the brakes'), byT(WALKS, 'Set your ride height')] },
+  { h: 'Bigger jobs', d: 'Have someone experienced with you the first time.', L: [L2.tune, L2.paint, byT(WALKS, 'Change the gearbox fluid'), byT(WALKS, 'Change the front brake pads'), byT(WALKS, 'Bleed the brakes'), byT(WALKS, 'Set your ride height')] },
   { h: 'How it all works', d: 'For when you get curious.', L: [LESSONS[0], LESSONS[6], LESSONS[7], LESSONS[2], LESSONS[3], LESSONS[4], LESSONS[5], LESSONS[1]] }];
 // ---------- troubleshooting. A node has a question and answers, or a result: parts to check, most likely first
 const R = (p, tip, stop) => ({ p, tip, stop });
