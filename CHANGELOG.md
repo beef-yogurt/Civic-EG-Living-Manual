@@ -2,6 +2,14 @@
 
 Newest first.
 
+## December 30, 2026: lug nuts, the easy way
+
+- Every lug nut animation now lifts up with the legs instead of pushing down. Facing the wheel, the handle starts on the right (3 o'clock) to loosen and on the left (9 o'clock) to tighten. One hand lifts, the other holds the socket on the nut.
+- The last tightening uses a torque wrench that clicks, with the tires on the ground.
+- Lug nuts come off and go back on by hand while the car is up.
+- When you put a part back, its nuts and bolts stay off until their own step.
+- New voice recordings for the changed steps.
+
 ## December 30, 2026: tools and battery cables stop going through the car
 
 - Tools now look for open space around each bolt: the handle turns, tilts or gets a socket extension until it fits. Between bolts the tool backs out and comes in again.
