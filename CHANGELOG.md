@@ -2,6 +2,14 @@
 
 Newest first.
 
+## December 30, 2026: tools and battery cables stop going through the car
+
+- Tools now look for open space around each bolt: the handle turns, tilts or gets a socket extension until it fits. Between bolts the tool backs out and comes in again.
+- Battery steps: the wrench sits on the 10 mm clamp nuts. The red cover flips up first.
+- Battery cables bend as the clamps come off, and park beside the battery without passing through anything.
+- Jump-start lessons open the red cover before the clamp goes on.
+- The spare wheel sits against the wheel spacer, so the brake caliper no longer pokes through it.
+
 ## December 30, 2026: room for the car, and lessons in step with the voice
 
 - The text panel can be hidden on phones and computers. Hide puts it away, Menu brings it back, and the page remembers. On a phone you can also swipe the bar. During a lesson with the panel away, a small card keeps the words and buttons.
