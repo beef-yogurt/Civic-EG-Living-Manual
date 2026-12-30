@@ -2,6 +2,10 @@
 
 Newest first.
 
+## December 29, 2026: corner lights
+
+- Corner lights are clear beside the headlight and amber at the outer end, like the owner's car. They also fill their opening with no gap.
+
 ## December 29, 2026: hatch area, shift linkage and door fixes, from the owner's photos
 
 - Tailgate: new inner shape and lining, with the latch hump, pull handle, light access doors, hinges and cables.
