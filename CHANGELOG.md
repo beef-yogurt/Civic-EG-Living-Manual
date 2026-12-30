@@ -2,6 +2,10 @@
 
 Newest first.
 
+## December 29, 2026: chipped engine computer
+
+- The engine computer page, VTEC and rev limit notes, trouble code help, upgrade list and fault helper now know the computer is chipped.
+
 ## December 29, 2026: Type R engine, new front details
 
 - The engine is now treated as a Japanese Integra Type R B18C with a GS-R gearbox: part numbers, specs, spark plugs, VTEC point, redline, lessons and engine sound.

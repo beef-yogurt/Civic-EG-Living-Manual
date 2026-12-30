@@ -59,7 +59,8 @@ jackpoint|Stands|Notched seam behind the front wheels and ahead of the rear ones
 speaker|Front door size|6.5 inch|typical
 spoiler|Style|Backyard Special|Your message
 crankpulley|Bolt|19 mm, plus a pulley holder tool|
-ecu|Type|OBD1 plugs. A stock P72 is set up for a GS-R, not a Type R|typical
+ecu|Type|OBD1, chipped|Your message
+ecu|Rev limit and VTEC point|Set by the chip. Ask your tuner|typical
 hood|Prop hole|Two holes. The second one holds it higher|Your message
 brakepad|Socket|12 mm caliper bolt|
 `.trim().split('\n').forEach(l => { const [i, a, b, c] = l.split('|'); (FACTS[i] ||= []).push([a, b, c]); });

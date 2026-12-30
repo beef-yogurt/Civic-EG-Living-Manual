@@ -13,7 +13,7 @@ const LESSONS = [
   { t: 'What VTEC does', m: 'Two engines in one', s: [
     ['A cam lobe pushes each valve open. A mild lobe is smooth at low rpm. A tall lobe breathes better at high rpm. VTEC gives you both.', 'cam rocker intvalve exvalve valvespring retainer', { run: 1, a: 125, e: 26 }],
     ['At low rpm, each valve follows its own mild lobe. The middle rocker just bounces on a lost motion spring.', 'rocker lma cam intvalve valvespring retainer', { run: 1, a: 150, e: 14 }],
-    ['Somewhere from 5,700 to 6,000 rpm on a Type R, the computer opens this solenoid and sends oil pressure to the rockers.', 'vtecsol vtecgasket vtecswitch head', { a: 125, e: 14, f: 'head' }],
+    ['Somewhere from 5,700 to 6,000 rpm on a stock Type R, the computer opens this solenoid and sends oil pressure to the rockers.', 'vtecsol vtecgasket vtecswitch head', { a: 125, e: 14, f: 'head' }],
     ['The oil slides pins that lock the rockers together. Now every valve follows the tall middle lobe.', 'cam rocker vtecsol intvalve exvalve valvespring retainer', { run: 1, hi: 1, a: 150, e: 14 }],
     ['VTEC needs clean oil and good pressure. If it won\'t engage, check the oil level first, then the small screen in the solenoid gasket.', 'vtecgasket vtecsol vtecswitch dipstick', { a: 120, e: 14 }]] },
   { t: 'How the clutch works', m: 'From your left foot to the gearbox', s: [

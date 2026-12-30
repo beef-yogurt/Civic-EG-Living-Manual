@@ -87,8 +87,9 @@ battery batterytie|A|Small AGM battery|Saves weight and clears space next to a B
 battery batcable|N|Trunk relocation|Moves weight to the back and tidies the bay.|Needs thick cable, a fuse at the battery and a vented box.|battery relocation kit
 groundwire batcable|N|Fresh ground wires|Corroded grounds cause odd faults on old Hondas. New ones are cheap and clear up a lot.||Honda Civic ground wire kit
 harness bayloom connector|A|Swap engine harness|A clean plug-in loom with every B18C plug in the right place.|Say which computer and which plugs your engine has.|B-series OBD1 engine harness Civic EG
+ecu|A|A tune on your chipped computer|Someone with a dyno can set fuel and spark for your exact engine and write a new chip.|You need a tuner who still works on OBD1 Hondas. Ask for a copy of the file.|OBD1 Honda chip tuning Type R
 ecu|O|Type R computer (P73)|Honda's own settings for this engine.|Check which plugs it has. Many need an adapter harness, and some have an immobilizer.|Integra Type R P73 ECU
-ecu|A|Hondata S300 in a P28|Fully tunable. This is how you make your intake and header pay off.|You need a tuner. A P28 can't read the knock sensor.|Hondata S300 P28 ECU
+ecu|A|Hondata S300|Tune it from a laptop, with no chip swaps.|You need a tuner, and it replaces your current chip. A P28 can't read the knock sensor.|Hondata S300 P28 ECU
 mainrelay|S|New main relay|The usual cause of a hot Honda that won't start.||1994 Honda Civic main relay
 o2|N|Wideband sensor and gauge|Shows the real air and fuel mix. A must before tuning.||wideband air fuel gauge kit
 mapsensor|A|3 or 4 bar sensor|Reads boost pressure.|Only for a turbo or supercharger.|Honda 4 bar MAP sensor
