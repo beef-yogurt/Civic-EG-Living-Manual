@@ -37,7 +37,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 - No `Math.round` on u or v inside a `sheet()` function. Its normals come from small differences, so it goes black.
 - Fastener shifts in `fit.js` are by index within a part id. Adding or reordering bolts shifts them.
 - Never draw the real plate, VIN or the Honda "H" emblem. The badge (`egBadge` in `body.js`) is our own block H on a six-sided plate. Keep it that way.
-- The engine is a Japanese Type R B18C, the gearbox is GS-R. Don't mix their part numbers. `VT` in `engine.js` is the VTEC point. The engine computer is chipped, tune unknown, so real VTEC and rev limit numbers come from the chip.
+- The engine is a Japanese Type R B18C, the gearbox is GS-R. Don't mix their part numbers. `VT` in `engine.js` is the VTEC point. The engine computer is a chipped P28 (no knock sensor input), probably a general tune, so real VTEC and rev limit numbers come from the chip.
 - In a walkthrough the whole car is tilted by the jack (`Walk.lifted`). Anything drawn at a part's place must use it too.
 - State uncertain facts as uncertain. Don't invent torque values or part numbers.
 

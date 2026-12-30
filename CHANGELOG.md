@@ -5,6 +5,7 @@ Newest first.
 ## December 29, 2026: chipped engine computer
 
 - The engine computer page, VTEC and rev limit notes, trouble code help, upgrade list and fault helper now know the computer is chipped.
+- It is a P28 with a general chip, not a tune made for this car. A P28 can't read the knock sensor, so the pages say to use premium, go easy at high rpm and get a dyno tune.
 
 ## December 29, 2026: Type R engine, new front details
 

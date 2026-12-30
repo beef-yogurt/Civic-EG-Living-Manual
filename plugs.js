@@ -111,7 +111,7 @@ vtec2|VTEC pressure switch|C128|green|vtecswitch|1,0,.1|1 2|The computer checks 
 1;BLU/BLK;Signal;Shows the switch opened;0;0;0, then 12 in VTEC;ECU D6;T
 2;BLK;Ground;Ground for the switch;0;0;0;Ground;T
 
-knock|Knock sensor|one wire|gray|knock|-1,.2,0|1|Shielded wire. Stock VX harnesses don't have it, so your swap may have added it.
+knock|Knock sensor|one wire|gray|knock|-1,.2,0|1|Shielded wire. Stock VX harnesses don't have it, so your swap may have added it. Your P28 computer can't read it either way.
 1;RED/BLU;Signal;Tiny voltage when the engine pings;0;0;Pulses if it knocks;ECU D3;T
 
 oilp|Oil pressure switch|C118|black|oilswitch|-1,.2,0|1|
