@@ -3,7 +3,7 @@
 const Gfx = (() => {
   const KEY = 'cp-gfx', load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
   // on/off switches, then amounts. Every number is a multiplier or a plain value, and 'def' is the look the page ships with
-  const DEF = { q: 'high', mood: 'garage', env: 1, envI: 1, bg: 1, key: 1, sh: 1, soft: 1, bias: 1, hard: 1, ao: 1, aoI: 1, aoR: 1, tone: 'aces', exp: 1, grade: 1, con: 1, sat: 1, temp: 0, tint: 0, vig: .12, bloom: 1, blI: 1, blT: 1 };
+  const DEF = { q: 'high', mood: 'garage', env: 1, envI: 1, bg: 1, key: 1, sh: 1, soft: 1, bias: 1, hard: 1, ao: 1, aoI: 1, aoR: 1, tone: 'aces', exp: 1, grade: 1, con: 1, sat: 1, temp: 0, tint: 0, vig: .12, bloom: 1, blI: 1, blT: 1, mat: 1, det: 1, peel: 1, spk: 1, dust: 0 };
   const S = { ...DEF, ...load() };
   // dpr sharpness cap (wide screen, phone), msaa edge smoothing, sn shadow map size, ss shadow samples, fs floor shadow samples, na shading samples x 2, rf floor mirror, fr frames blended once the picture is still
   const Q = { low: { dpr: [1, 1], msaa: 2, sn: 1024, ss: 6, fs: 10, na: 4, rf: 0, fr: 8, pcss: 0 }, medium: { dpr: [1.5, 1.3], msaa: 4, sn: 2048, ss: 10, fs: 16, na: 6, rf: 1, fr: 16, pcss: 1 }, high: { dpr: [2, 1.6], msaa: 4, sn: 3072, ss: 14, fs: 24, na: 9, rf: 1, fr: 24, pcss: 1 } };
@@ -62,13 +62,15 @@ const Gfx = (() => {
       sec('Surroundings', 'env', sl('envI', 'Brightness', 0, 2), sl('bg', 'Backdrop', 0, 1), sl('key', 'Main light', 0, 2)),
       sec('Shadows', 'sh', sl('soft', 'Softness', .2, 4), sl('bias', 'Gap fix', 0, 4)),
       sec('Corner shading', 'ao', sl('aoI', 'Strength', 0, 2), sl('aoR', 'Reach', .3, 3)),
+      sec('Materials', 'mat', sl('det', 'Surface grain', 0, 2.5), sl('peel', 'Paint ripple', 0, 4), sl('spk', 'Paint sparkle', 0, 3), sl('dust', 'Road dust', 0, 1)),
       sec('Brightness curve', null, chips('tone', [['aces', 'ACES'], ['agx', 'AgX']]), sl('exp', 'Exposure', .3, 2.5)),
       sec('Color', 'grade', sl('con', 'Contrast', .6, 1.5, .02), sl('sat', 'Color strength', 0, 2), sl('temp', 'Cool to warm', -1, 1), sl('tint', 'Green to pink', -1, 1), sl('vig', 'Dark edges', 0, 1)),
       sec('Glow', 'bloom', sl('blI', 'Strength', 0, 3), sl('blT', 'Only brighter than', .5, 3)),
+      api.model ? sec('Your own 3D model', null, api.model()) : null,
       el('button', { type: 'button', class: 'gre', text: 'Put everything back', onclick: () => { Object.assign(S, DEF); save(); hook(); sync(); } })));
     api.host.append(box); box.addEventListener('pointerdown', e => e.stopPropagation()); box.addEventListener('wheel', e => e.stopPropagation()); sync();
     const loop_ = () => { const n = fps(); f.textContent = n ? n + ' FPS' : 'Still'; }; api.loop = loop_; loop(); };
   const loop = () => { if (!timer) timer = setInterval(() => api.loop?.(), 250); };
-  const setup = o => { el = o.el; hook = o.go; api.host = o.host; api.test = o.test; o.quality.append(chips('q', [['low', 'Low'], ['medium', 'Medium'], ['high', 'High']])); o.moods.append(moods()); sync(); };
+  const setup = o => { el = o.el; hook = o.go; api.host = o.host; api.test = o.test; api.model = o.model; o.quality.append(chips('q', [['low', 'Low'], ['medium', 'Medium'], ['high', 'High']])); o.moods.append(moods()); sync(); };
   const api = { S, Q, DEF, MOODS, ENV, mood, set, open, setup, tick, fps, readHdr, get last() { return last; }, get photo() { return photo; }, get rev() { return rev; }, q: () => Q[S.q] || Q.high }; return api;
 })();

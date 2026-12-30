@@ -2,6 +2,16 @@
 
 Newest first.
 
+## December 30, 2026: better materials
+
+- Bumps on cast metal, rubber, plastic and cloth are smoother and hold up at any zoom.
+- Brushed metal and brake discs shine across their brush lines.
+- Paint has a faint ripple in its clear coat, and the metallic flakes get finer as you zoom in.
+- Fixed: the carpet, printed labels, colored fuses and inner door sheets were drawn like dull metal.
+- The red part of the Recaro seats looks like fabric now, not shiny plastic.
+- The tuning panel has a Materials section, with optional road dust. Dust is off to start.
+- You can open your own .glb 3D model next to the car from the bottom of the tuning panel. Compressed models (Draco, Meshopt, KTX2) aren't supported.
+
 ## December 30, 2026: new lighting
 
 - Five lighting moods in Settings: Garage, Studio, Sunset, Cloudy and Night. Each one is a full 360 degree scene that shows up in the paint, glass and metal. Studio is close to the old look.
