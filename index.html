@@ -10,6 +10,7 @@
 <header>
   <button id="carbtn" type="button" aria-haspopup="dialog"><b id="car">1994 Civic VX with B18C swap</b><span id="carsub">Loading your car</span></button>
   <form id="find" autocomplete="off"><input id="q" type="search" placeholder="Search parts, how-tos, problems" aria-label="Search parts, how-tos and problems"><ul id="hits" hidden></ul></form>
+  <button id="setbtn" type="button" aria-label="Settings" title="Settings" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h10M19 7h2M3 17h2M11 17h10"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
 </header>
 <main>
   <section id="stage" aria-label="3D model">
@@ -25,6 +26,9 @@
   </section>
   <div id="side"><div id="grip"><button id="hide" type="button">Hide</button><i></i><button id="size" type="button" aria-expanded="false">Bigger</button></div><nav id="tabs" aria-label="Sections"></nav><aside id="info" aria-live="polite"></aside></div>
 </main>
+<dialog id="settings" aria-labelledby="seth"><form method="dialog"><h2 id="seth">Settings</h2>
+  <label class="setr"><span><b>Garage floor tiles</b><small>Gray ribbed tiles with a black border. Turn it off for the plain floor.</small></span><input id="tiles" type="checkbox" role="switch"></label>
+  <button value="x" class="big">Done</button></form></dialog>
 <dialog id="picker"><form method="dialog"><h2>Pick your car</h2>
   <button id="mine" type="button"><b>My Civic</b><span>1994 VX hatch, B18C, GS-R 5-speed</span></button>
   <div class="sel"><label>Year<select id="py"></select></label><label>Make<select id="pm"></select></label><label>Model<select id="po"></select></label><label>Trim or engine<select id="pt"></select></label></div>

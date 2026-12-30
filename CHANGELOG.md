@@ -2,6 +2,12 @@
 
 Newest first.
 
+## December 30, 2026: garage floor tiles
+
+- New floor: gray ribbed garage tiles with a black border around the car, drawn at real size (40 cm, 15.75 in).
+- New Settings button next to the search box, with a switch to go back to the plain floor. The page remembers your choice.
+- The plain floor still shows in the wind tunnel and in lessons that happen on the road.
+
 ## December 30, 2026: lug nuts, the easy way
 
 - Every lug nut animation now lifts up with the legs instead of pushing down. Facing the wheel, the handle starts on the right (3 o'clock) to loosen and on the left (9 o'clock) to tighten. One hand lifts, the other holds the socket on the nut.
