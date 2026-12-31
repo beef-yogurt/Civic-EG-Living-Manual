@@ -3,17 +3,17 @@
 const Gfx = (() => {
   const KEY = 'cp-gfx', load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
   // on/off switches, then amounts. Every number is a multiplier or a plain value, and 'def' is the look the page ships with
-  const DEF = { q: 'high', mood: 'garage', env: 1, envI: 1, bg: 1, key: 1, sh: 1, soft: 1, bias: 1, hard: 1, ao: 1, aoI: 1, aoR: 1, tone: 'aces', exp: 1, grade: 1, con: 1, sat: 1, temp: 0, tint: 0, vig: .12, bloom: 1, blI: 1, blT: 1, mat: 1, det: 1, peel: 1, spk: 1, dust: 0 };
+  const DEF = { q: 'high', mood: 'garage', env: 1, envI: 1, bg: 1, key: 1, sh: 1, soft: 1, bias: 1, hard: 1, ao: 1, aoI: 1, aoR: 1, tone: 'aces', exp: 1, grade: 1, con: 1, sat: 1, temp: 0, tint: 0, vig: .12, bloom: 1, blI: 1, blT: 1, mat: 1, det: 1, peel: 1, spk: 1, dust: 0, fx: 1, mote: .5, beam: .5, gi: 1, rim: .5, fr: 1, fb: 1, dof: 0, dofA: 1, glide: 1 };
   const S = { ...DEF, ...load() };
   // dpr sharpness cap (wide screen, phone), msaa edge smoothing, sn shadow map size, ss shadow samples, fs floor shadow samples, na shading samples x 2, rf floor mirror, fr frames blended once the picture is still
-  const Q = { low: { dpr: [1, 1], msaa: 2, sn: 1024, ss: 6, fs: 10, na: 4, rf: 0, fr: 8, pcss: 0 }, medium: { dpr: [1.5, 1.3], msaa: 4, sn: 2048, ss: 10, fs: 16, na: 6, rf: 1, fr: 16, pcss: 1 }, high: { dpr: [2, 1.6], msaa: 4, sn: 3072, ss: 14, fs: 24, na: 9, rf: 1, fr: 24, pcss: 1 } };
+  const Q = { low: { dpr: [1, 1], msaa: 2, sn: 1024, ss: 6, fs: 10, na: 4, rf: 0, fr: 8, pcss: 0, gi: 0, air: 0, motes: 90 }, medium: { dpr: [1.5, 1.3], msaa: 4, sn: 2048, ss: 10, fs: 16, na: 6, rf: 1, fr: 16, pcss: 1, gi: 1, air: 2, motes: 160 }, high: { dpr: [2, 1.6], msaa: 4, sn: 3072, ss: 14, fs: 24, na: 9, rf: 1, fr: 24, pcss: 1, gi: 1, air: 4, motes: 260 } };
   // id: which picture env() paints. 0 is the original studio, worked out by formula. k key light, r second light, dir points at the light, fl floor tint, w how wide shadows spread, ei brightness of the surroundings
   const MOODS = {
-    studio: { n: 'Studio', id: 0, kd: [.34, .86, .38], k: [2.35, 2.291, 2.209], rd: [-.6, .38, -.62], r: [.76, .855, .95], fl: [1, 1, 1], w: 1, ei: 1 },
+    studio: { n: 'Studio', id: 0, kd: [.34, .86, .38], k: [2.35, 2.291, 2.209], rd: [-.6, .38, -.62], r: [.76, .855, .95], fl: [1, 1, 1], w: 1, ei: 1, beam: 0 },
     garage: { n: 'Garage', id: 1, kd: [.26, .90, .34], k: [2.15, 2.13, 2.05], rd: [.86, .30, -.18], r: [1.0, 1.12, 1.3], fl: [1.02, 1.02, 1], w: 1.35, ei: 1 },
-    sunset: { n: 'Sunset', id: 2, kd: [.58, .42, .62], k: [3.5, 2.15, 1.12], rd: [-.6, .5, -.6], r: [.36, .5, .85], fl: [1.05, .86, .74], w: .8, ei: 1 },
-    cloudy: { n: 'Cloudy', id: 3, kd: [.15, .96, .2], k: [1.15, 1.2, 1.26], rd: [-.5, .7, -.5], r: [.5, .56, .62], fl: [.96, 1, 1.05], w: 2.6, ei: 1 },
-    night: { n: 'Night', id: 4, kd: [.35, .82, -.42], k: [.95, 1.12, 1.55], rd: [-.75, .3, .5], r: [1.25, .45, .95], fl: [.42, .46, .62], w: 1, ei: 1 }
+    sunset: { n: 'Sunset', id: 2, kd: [.58, .42, .62], k: [3.5, 2.15, 1.12], rd: [-.6, .5, -.6], r: [.36, .5, .85], fl: [1.05, .86, .74], w: .8, ei: 1, beam: 1.2 },
+    cloudy: { n: 'Cloudy', id: 3, kd: [.15, .96, .2], k: [1.15, 1.2, 1.26], rd: [-.5, .7, -.5], r: [.5, .56, .62], fl: [.96, 1, 1.05], w: 2.6, ei: 1, beam: 0.25 },
+    night: { n: 'Night', id: 4, kd: [.35, .82, -.42], k: [.95, 1.12, 1.55], rd: [-.75, .3, .5], r: [1.25, .45, .95], fl: [.42, .46, .62], w: 1, ei: 1, beam: 0.8 }
   };
   const own = { n: 'My photo', id: 9, kd: [.34, .86, .38], k: [2, 1.97, 1.9], rd: [-.6, .38, -.62], r: [.5, .55, .6], fl: [1, 1, 1], w: 1, ei: 1 }; let photo = null, rev = 0;
   const mood = () => S.mood === 'own' ? (photo ? own : MOODS.garage) : MOODS[S.mood] || MOODS.garage;
@@ -63,6 +63,10 @@ const Gfx = (() => {
       sec('Shadows', 'sh', sl('soft', 'Softness', .2, 4), sl('bias', 'Gap fix', 0, 4)),
       sec('Corner shading', 'ao', sl('aoI', 'Strength', 0, 2), sl('aoR', 'Reach', .3, 3)),
       sec('Materials', 'mat', sl('det', 'Surface grain', 0, 2.5), sl('peel', 'Paint ripple', 0, 4), sl('spk', 'Paint sparkle', 0, 3), sl('dust', 'Road dust', 0, 1)),
+      sec('Air and light', 'fx', sl('mote', 'Floating dust', 0, 2), sl('beam', 'Light beams', 0, 2), sl('gi', 'Bounced color', 0, 2), sl('rim', 'Edge light', 0, 2)),
+      sec('Floor reflection', null, sl('fr', 'Strength', 0, 2), sl('fb', 'Blur', 0, 2)),
+      sec('Background blur', 'dof', el('small', { text: 'Shows once the picture is still.' }), sl('dofA', 'Amount', .2, 3)),
+      sec('Camera', null, sl('glide', 'Glide after a drag', 0, 2)),
       sec('Brightness curve', null, chips('tone', [['aces', 'ACES'], ['agx', 'AgX']]), sl('exp', 'Exposure', .3, 2.5)),
       sec('Color', 'grade', sl('con', 'Contrast', .6, 1.5, .02), sl('sat', 'Color strength', 0, 2), sl('temp', 'Cool to warm', -1, 1), sl('tint', 'Green to pink', -1, 1), sl('vig', 'Dark edges', 0, 1)),
       sec('Glow', 'bloom', sl('blI', 'Strength', 0, 3), sl('blT', 'Only brighter than', .5, 3)),

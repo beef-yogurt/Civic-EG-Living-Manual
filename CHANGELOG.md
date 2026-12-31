@@ -2,6 +2,15 @@
 
 Newest first.
 
+## December 30, 2026: air, light and camera
+
+- Dust floats in the garage light, and soft light shafts show behind the car.
+- The floor reflection is sharp where the car touches the floor and softer farther up.
+- Bright parts tint what's next to them, and edges catch a little light.
+- Background blur, like a camera lens. It's off to start, and shows once the picture is still.
+- The view glides to a stop after you let go of a drag. It doesn't if your device asks for less motion.
+- All of it has sliders in Settings, Fine-tune the picture. Low quality skips the light shafts and bounced color.
+
 ## December 30, 2026: better materials
 
 - Bumps on cast metal, rubber, plastic and cloth are smoother and hold up at any zoom.
