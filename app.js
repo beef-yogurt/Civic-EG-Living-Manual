@@ -328,6 +328,7 @@ $('py').onchange = () => onY(); $('pm').onchange = () => onM(); $('po').onchange
 $('carbtn').onclick = () => { $('picker').showModal(); if (!$('py').options.length) { fill($('py'), years.map(y => [y, y]), 1994); onY(EXT ? 'honda' : 'Honda'); } };
 // turns the car once and counts the frames
 const speedTest = done => { if (Learn.S.on || Walk.S.on || Tunnel.S.on) return; const a0 = cam.a, t0 = performance.now(); let n = 0, ms = 0; spin = false; const f = () => { const q = performance.now() - t0; moving_ = true; cam.a = to.a = a0 + 360 * Math.min(1, q / 4000); draw(); n++; ms += Gfx.last; if (q < 4000) requestAnimationFrame(f); else { cam.a = to.a = a0; done(Math.round(n * 1000 / q), (ms / n).toFixed(1)); go(); } }; requestAnimationFrame(f); };
+Grab.X.drop = g => RD?.dropGeo(g);
 RD && Model.setup({ R: RD, el, go: () => go(), car: () => ({ x: mid, hz: car.size[8] / 2 }), view: (t, d) => { setView(0, true); spin = false; Object.assign(to, { t, d, a: -62, e: 14 }); go(); } });
 Gfx.setup({ el, model: RD ? Model.ui : null, host: $('stage'), go: () => go(), test: speedTest, quality: $('setq'), moods: $('setm') }); $('tune').onclick = () => { $('settings').close(); Gfx.open(); };
 $('setbtn').onclick = () => { $('tiles').checked = TILES; $('settings').showModal(); }; $('tiles').onchange = e => { TILES = e.target.checked; store.set('tiles', TILES); go(); }; $('settings').addEventListener('click', e => { if (e.target === $('settings')) $('settings').close(); });

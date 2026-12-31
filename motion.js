@@ -23,6 +23,8 @@ const Motion = (() => {
     pos = k => { const q = st[k]; if (!q) return 0; const v = q.one ? q.v : (q.ez ? ease(q.v) : swing(k, q.to, q.v)) + settle(k, q); return /^(hatch|gate|fuel)$/.test(k) ? popv(v) : v; },
     // a tight bolt: you lean on it, it holds, then it gives all at once. 0 to 1 in, 0 to 1 out
     brk = u => u <= 0 ? 0 : u < .45 ? .07 * ease(u / .45) : .07 + .93 * (1 - (1 - Math.min(1, (u - .45) / .55)) ** 3);
+  // the shifter turns on its ball. x side to side, y front to back, both -1 to 1. gears() is the run through all five
+  const lever = (x, y) => about(-104, 30, 0, R(8 * x, 0, -13 * y)), gears = p => { const g = [[0, 0], [1, 1], [1, -1], [0, 1], [0, -1], [-1, 1], [0, 0], [0, 0]], i = Math.min(6, Math.floor(p * 7)), f = ease(Math.min(1, (p * 7 - i) * 1.7)), a = g[i], b = g[i + 1]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]; };
   const st = {}, val = k => st[k] ? st[k].v : 0, now = () => performance.now();
   const CORNER = /^(wheel|tire|wheelspacer|spacernut|spacerstud|lugnut|lugstud|centercap|valvestem|rotor|rotorscrew|hub|axlenut|drum)$/, STEER = /^(wheel|tire|wheelspacer|spacernut|spacerstud|lugnut|lugstud|centercap|valvestem|rotor|rotorscrew|hub|axlenut|caliper|padbracket|caliperbolt|bracketbolt|brakepad|padclip|slidepin|caliperpiston|bleeder|banjo|banjowasher|dustshield|knuckle|wheelbearing|snapring)$/;
   const cornerOf = c => (c[0] < -130 ? 2 : 0) + (c[2] > 0 ? 1 : 0), side = v => v < 0 ? -1 : 1;
@@ -53,7 +55,7 @@ const Motion = (() => {
       if (id === 'seatbelt' && Math.abs(c[2]) < 14 && c[0] < -205 && c[0] > -225) add('rseat', v => { const t = ease(Math.min(1, v * 3.2)); return mul(T(1.4 * t, -1.2 * t, 0), about(-215.6, 48.6, 0, R(0, 0, -72 * t))); });
       if (id === 'rseat' && e[1] === 1) add('rseat', v => about(-222, 57.4, 0, R(0, 0, -100 * v)));
       if (id === 'steering' || id === 'airbag') add('steer', p => mul(T(-98, 79.6, -34), R(0, 0, 66), R(0, 540 * wh(p), 0), R(0, 0, -66), T(98, -79.6, 34)));
-      if (/^(shifter|shiftknob|shiftboot)$/.test(id) && !s.fx) { const k = id === 'shiftboot' ? .55 : 1; add('shift', p => { const g = [[0, 0], [1, 1], [1, -1], [0, 1], [0, -1], [-1, 1], [0, 0], [0, 0]], i = Math.min(6, Math.floor(p * 7)), f = ease(Math.min(1, (p * 7 - i) * 1.7)), a = g[i], b = g[i + 1]; return about(-104, 30, 0, R(k * 8 * (a[0] + (b[0] - a[0]) * f), 0, -k * 13 * (a[1] + (b[1] - a[1]) * f))); }); }
+      if (/^(shifter|shiftknob)$/.test(id) && !s.fx) add('shift', p => lever(...gears(p)));
       if (id === 'antenna' && s.g.seg) { const n = s.g.seg, l = Math.hypot(s.m[4], s.m[5], s.m[6]), d = [4, 5, 6].map(i => s.m[i] / l); add('ant', v => { let q = 0; for (let i = 1; i <= n; i++) q += 25.5 * Math.max(0, Math.min(1, v * 3 - (3 - i))); return T(d[0] * q, d[1] * q, d[2] * q); }); }
       if (id === 'cargofloor') add('cfloor', v => about(-241.4, 51.2, 0, R(0, 0, -74 * v)));
       if (id === 'handbrake') add('hand', v => about(-150, 43, 0, R(0, 0, 26 * v)));
@@ -78,5 +80,5 @@ const Motion = (() => {
     if (look === 'amberL' || look === 'amberT') { if (sg) return [2.8, 1.35, .1]; if (H && look === 'amberL') return [1.5, .72, .08]; return null; } if (id === 'hazard' && look === 'red' && hz && bl) return [2.6, .2, .1];
     if (H > 1 && (id === 'bulb' && look === 'lampL' || id === 'headlight' && (look === 'mirror' || look === 'lampL'))) return LT.high ? [2.7, 1.95, .28] : [2.3, 2.28, 2.2]; if (id === 'taillight' && look === 'tail' && (H || brk)) return brk ? [2.8, .14, .1] : [1.45, .09, .08]; if (id === 'taillight' && look === 'clearT' && (LT.rev || typeof Grab !== 'undefined' && Grab.gear() === 'Reverse')) return [2.4, 2.35, 2.2];
     if (H) { if (id === 'platelight') return [2.2, 2.1, 1.8]; if (id === 'cluster') return look === 'gwhite' ? [2.9, 1.3, .1] : look === 'gface' ? [.42, .19, .02] : look === 'stitch' ? [3, .9, .06] : null; if (id === 'radio' && look === 'bluelcd') return [.08, .2, .95]; if (id === 'radio' && look === 'gwhite') return [1.1, 1.8, 3]; if (id === 'heater' && look === 'gwhite') return [2.6, 1.2, .16]; } return null; };
-  return { aim, at, rodA, rodB, tip, hoodM, doorAt: (z, p) => at(doorM(z, 1), p), K, st, screw, wire, tapOf, keyOf, fire, isOn, step, move, tint, val, pos, brk, start: () => { last = now(); }, clear: () => { for (const k in st) st[k].one ? delete st[k] : st[k].to = 0; }, set, any: () => Object.keys(st).length > 0 || !!LT.turn || !!LT.haz, key: () => Object.entries(st).map(([k, q]) => k + Math.round(q.v * 5)).join() };
+  return { aim, at, rodA, rodB, tip, hoodM, doorAt: (z, p) => at(doorM(z, 1), p), K, st, screw, wire, tapOf, keyOf, fire, isOn, step, move, tint, val, lever, gears, pos, brk, start: () => { last = now(); }, clear: () => { for (const k in st) st[k].one ? delete st[k] : st[k].to = 0; }, set, any: () => Object.keys(st).length > 0 || !!LT.turn || !!LT.haz, key: () => Object.entries(st).map(([k, q]) => k + Math.round(q.v * 5)).join() };
 })();

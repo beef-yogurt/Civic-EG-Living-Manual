@@ -2,6 +2,10 @@
 
 Newest first.
 
+## December 30, 2026: shift boot
+
+- Fixed: the shifter poked through its boot when you moved it. The boot now bends. Its bottom edge stays on the console and its top follows the shifter. The rubber boot underneath does the same.
+
 ## December 30, 2026: things have weight
 
 - Doors, hood, hatch and tailgate swing up to their stops, then rock a little and settle.
