@@ -38,6 +38,9 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - Shift boots bend: `boot()` in `grab.js` reshapes them (`s.geo`) from the shifter's angle, which comes from `Grab.H` (by hand) plus `Motion.gears` (the run through the gears). `Motion.lever` is the shifter's pivot. Don't give the boots a plain rotation.
 - Window cranks (owner's wish, both doors, seen from the seat): clockwise is down, counterclockwise is up, for the handle and the cursor. `lin: 1` on a `Motion.st` entry means a hand is on it, so it isn't eased.
 - Opening the gas door must not move the camera.
+- Speed: `geo()` in `render.js` stores shared corners once, `lod()` makes lighter triangle lists for far away (picked by pixel size in `lvl`). After loading, `g.n` is an `Int16Array` (`trim` in `app.js`), so divide by 32767 when reading it.
+- `unseen.js` lists pieces that can't be seen from outside while the car is shut. `sceneKey` in `app.js` must match, or the list is ignored and everything is drawn (slower, never wrong). After moving any shape run `python3 tests/unseen.py` again (about 15 minutes).
+- `crank()` in `grab.js` puts the pointer on the crank's own face, with the door where it really is. Don't go back to a fixed axis.
 - Floor: `tile()` in `render.js` draws the garage tiles from math, no picture. Lines are averaged over each pixel (`gap`), so they don't shimmer far away. `FT` is 1 when they're on. The switch is `TILES` in `app.js` (`#settings`), off by itself in the wind tunnel and road lessons (`Learn.S.road`). A typo in shader text only shows as a black stage, `node --check` doesn't see it.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
 - `guide.js`, `lessons2.js` lesson text. `demo*.js` lesson animations. `motion.js`, `grab.js` things that move. `sounds.js` clips.
@@ -64,6 +67,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 1. `node --check` each changed file.
 2. `python3 tests/check.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
 3. If a shape moved, `python3 tests/lint.py` (1 minute). It lists pieces that touch nothing. Keys, heater doors and lock faces are fine, they only show in use.
+   Then `python3 tests/unseen.py`, or the page falls back to drawing everything.
 4. Look at a picture of whatever changed, at desktop and phone size.
 5. Add a plain entry at the top of `CHANGELOG.md`.
 

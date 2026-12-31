@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 30, 2026: faster, and window cranks
+
+- The car takes far less graphics memory, loads quicker, and each frame draws far fewer pieces. The picture looks the same.
+- From outside with everything shut, pieces nobody can see aren't drawn.
+- Labels and distant shapes are prepared a little at a time, so the first moments don't stall.
+- Fixed: with a door open, the window crank could turn against your cursor, depending on where you looked from. Now it follows from every side.
+
 ## December 30, 2026: window cranks, steering wheel, gas door
 
 - Window cranks turn clockwise for down and counterclockwise for up, seen from the seat, on both doors. Your cursor has to go around the same way, and the handle follows it exactly.
