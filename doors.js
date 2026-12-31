@@ -2,7 +2,7 @@
 const DoorKit = (() => {
   const { T, R, mul, merge, tube, lathe, cyl, ring, box, bolt, nut, sheet, beam, gear, coil } = G, I = T(0, 0, 0), X90 = R(90, 0, 0), Z90 = R(0, 0, 90), PI = Math.PI;
   const zt = [[20, 73.4], [30, 75.6], [40, 77.2], [60, 77.6], [70, 77], [78, 74.7], [84, 72]], zi = y => { let i = 0; while (i < zt.length - 2 && y > zt[i + 1][0]) i++; const f = Math.max(0, Math.min(1, (y - zt[i][0]) / (zt[i + 1][0] - zt[i][0]))); return zt[i][1] + (zt[i + 1][1] - zt[i][1]) * f; };
-  const P0 = [-120, 46], SP = [-107.6, 53], ARM = 25, topY = 68.5, botY = 36, val = s => Motion.val('win' + s), chan = s => topY + (botY - topY) * val(s), ang = s => Math.asin((chan(s) - P0[1]) / ARM) * 57.2958, A0 = Math.asin((topY - P0[1]) / ARM) * 57.2958;
+  const P0 = [-120, 46], SP = [-107.6, 53], ARM = 25, topY = 68.5, botY = 36, val = s => Motion.pos('win' + s), chan = s => topY + (botY - topY) * val(s), ang = s => Math.asin((chan(s) - P0[1]) / ARM) * 57.2958, A0 = Math.asin((topY - P0[1]) / ARM) * 57.2958;
   const build = LOOK => { const o = []; for (const s of [-1, 1]) { const D = [0, 0, s * 96], add = (id, g, look, m = I, x = {}) => { const q = { id, g, m, c: LOOK[look], e: x.e || D }; if (x.hold) q.hold = x.hold; q.dr = s; o.push(q); }, z = (y, d = 0) => s * (zi(y) + d), face = (x, y, d = 0) => mul(T(x, y, z(y, d)), R(s > 0 ? 180 : 0, 0, 0)); // local +z points into the cabin
       const inn = R(90 * -s, 0, 0); // local +y points into the cabin
       // window regulator: spindle and small gear, big toothed sector, two crossing arms with rollers, channel under the glass

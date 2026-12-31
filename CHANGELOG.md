@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 30, 2026: window cranks, steering wheel, gas door
+
+- Window cranks turn clockwise for down and counterclockwise for up, seen from the seat, on both doors. Your cursor has to go around the same way, and the handle follows it exactly.
+- The whole steering wheel can be grabbed and turned: rim, spokes and center pad. A press on a horn button still honks, a drag turns the wheel.
+- The camera stays where it is when you open the gas door or take the cap off.
+- Fixed: the rubber boot under the console cut into the shifter. The leather boot now closes snugly around the lever.
+
 ## December 30, 2026: shift boot
 
 - Fixed: the shifter poked through its boot when you moved it. The boot now bends. Its bottom edge stays on the console and its top follows the shifter. The rubber boot underneath does the same.
