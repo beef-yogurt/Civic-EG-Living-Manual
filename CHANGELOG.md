@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 30, 2026: things have weight
+
+- Doors, hood, hatch and tailgate swing up to their stops, then rock a little and settle.
+- When the car comes off the jack in a repair, the body dips onto its springs and settles. The wheels stay put. The size of the dip is a guess.
+- Tight bolts and lug nuts hold first, then give all at once.
+- Fixed: the hatch struts, tailgate cables and door check straps lagged behind while they moved.
+
 ## December 30, 2026: air, light and camera
 
 - Dust floats in the garage light, and soft light shafts show behind the car.
