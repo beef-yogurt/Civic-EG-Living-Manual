@@ -41,6 +41,11 @@ Static page, no build step, no libraries. `index.html` loads the scripts in orde
 - Speed: `geo()` in `render.js` stores shared corners once, `lod()` makes lighter triangle lists for far away (picked by pixel size in `lvl`). After loading, `g.n` is an `Int16Array` (`trim` in `app.js`), so divide by 32767 when reading it.
 - `unseen.js` lists pieces that can't be seen from outside while the car is shut. `sceneKey` in `app.js` must match, or the list is ignored and everything is drawn (slower, never wrong). After moving any shape run `python3 tests/unseen.py` again (about 15 minutes).
 - `crank()` in `grab.js` puts the pointer on the crank's own face, with the door where it really is. Don't go back to a fixed axis.
+- `holds.js` (`HOLDS`): what each fastener presses on (`seat`) and which parts come free when all of that kind are out (`frees`). `graph.js` (`Graph`) joins it with `OFF` in `tree.js` into one removal graph: `need`, `frees`, `left(id, gone)`, `order(id)`, `loops()`. A new fastener id needs a line in `holds.js`, a size in `SOCK` (`care.js`, star = worked out from the thread) and, if a real source has it, a torque in `MY`. `Walk.plan` adds a step for each fastener kind before its part, and `tests/check.py` fails if the order breaks.
+- `bolts.js` (`Bolts`) is the very last build step. `BSEAT` slides single fasteners along their own axis by index, after everything else. `python3 tests/bolts.py` measures them all and prints what floats, is buried or touches something.
+- `layers.js`: `Layers` (six systems, `isolate(test)`), `Strip` (take it apart yourself, piece by piece) and `Check` (bolt list). It can't see inside `app.js`, so it gets what it needs through `LX`. Ghosts (`gh` on an item) are drawn depth first in `render.js`, so only the nearest layer shows at 15%.
+- Tightening order: `patt()` in `Walk` says ring, face or even, `inOrder()` gives the order, `S.seq` is the practice where you tap the bolts. `tags()` draws the numbers.
+- Instancing: `share()` in `app.js` points pieces of the same shape at one geometry (`g.sh` counts them) and `batch()`/`drawN()` in `render.js` draw them in one call, with place, color, glow and pick number per copy. Never edit `g.p` of a finished piece in place. `window.__noinst = 1` turns it off for comparing pictures.
 - Floor: `tile()` in `render.js` draws the garage tiles from math, no picture. Lines are averaged over each pixel (`gap`), so they don't shimmer far away. `FT` is 1 when they're on. The switch is `TILES` in `app.js` (`#settings`), off by itself in the wind tunnel and road lessons (`Learn.S.road`). A typo in shader text only shows as a black stage, `node --check` doesn't see it.
 - `sw.js`, `manifest.webmanifest` make the github.io version installable. Raise `BOX` in `sw.js` when old copies must be dropped.
 - `guide.js`, `lessons2.js` lesson text. `demo*.js` lesson animations. `motion.js`, `grab.js` things that move. `sounds.js` clips.
@@ -65,7 +70,7 @@ Centimeters. x forward (front axle 0, rear -257), y up, z passenger side +. In `
 ## Before every push
 0. More than one chat works on this project. `git fetch` first and merge `origin/main`. Never copy whole files from an older working folder over the repo: `app.js`, `build.js`, `render.js`, `index.html` and `app.css` hold changes from several chats. The claude.ai page must get the merged files too.
 1. `node --check` each changed file.
-2. `python3 tests/check.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
+2. `python3 tests/check.py` and, if a bolt or its part moved, `python3 tests/bolts.py` (needs Playwright with Chromium, about 5 minutes without a graphics card).
 3. If a shape moved, `python3 tests/lint.py` (1 minute). It lists pieces that touch nothing. Keys, heater doors and lock faces are fine, they only show in use.
    Then `python3 tests/unseen.py`, or the page falls back to drawing everything.
 4. Look at a picture of whatever changed, at desktop and phone size.

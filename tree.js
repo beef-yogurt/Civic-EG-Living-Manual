@@ -102,19 +102,24 @@ oilcap dipstick|Nothing else. Just twist or pull it out.
 belt|@bat;@jack;:wheel Front driver side only.;:accbelt;@hold;:sidemount;:valvecover;:crankpulley;:uppercover;:lowercover;@tdc;Loosen the tensioner bolt half a turn, push the tensioner back, and slip the belt off.;Don't turn the cams or crank with the belt off. The valves can hit the pistons.
 tensioner tensionspring tensionerbolt crankgear crankkey|:belt
 lowercover|@bat;@jack;:wheel Front driver side only.;:accbelt;@hold;:sidemount;:valvecover;:crankpulley;:uppercover
-camgear camgearbolt|:belt;Hold the cam still while you loosen the bolt.
+camgearbolt|:belt;Hold the cam still while you loosen the bolt in the middle of each gear.
+camgear|:belt;:camgearbolt
 uppercover|:valvecover;:coverbolt
-crankpulley crankbolt|@bat;@jack;:wheel Front driver side only.;:accbelt;Hold the pulley with a Honda pulley holder tool. This bolt is very tight.
-cam camseal camplug|:valvecover;:belt;:camgear;:distributor;Loosen the cam holder bolts a little at a time, from the ends to the middle.
-cambolt rocker lma|:cam
+crankbolt|@bat;@jack;:wheel Front driver side only.;:accbelt;Hold the pulley with a Honda pulley holder tool while you turn the bolt left. It's very tight.
+crankpulley|@bat;@jack;:wheel Front driver side only.;:accbelt;:crankbolt
+cambolt|:valvecover;:belt;:camgear;:distributor;Loosen the cam holder bolts a little at a time, from the ends to the middle.
+cam camseal camplug|:valvecover;:belt;:camgear;:distributor;:cambolt
+rocker lma|:cam
 vtecsol vtecgasket|@cold;Unplug its connectors.;Take out its 3 bolts. Clean the small filter screen behind it.
 vtecswitch|@cold;Unplug it and unscrew it from the solenoid.
-head headgasket headbolt|@bat;@cool;@press;:intakearm;:valvecover;:belt;:cam;:distributor;:upperhose;:intake;:exmanifold;Loosen the head bolts a third of a turn at a time, from the outside in.
+headbolt|:cam;Loosen the head bolts a third of a turn at a time, from the outside in.
+head headgasket|@bat;@cool;@press;:intakearm;:valvecover;:belt;:cam;:distributor;:upperhose;:intake;:exmanifold;:headbolt
 intvalve exvalve valvespring retainer keeper valveseal valveguide|:head;:cam;:rocker;Squeeze the spring with a valve spring compressor and lift out the keepers.
 block|:trans;:head;:oilpan;Lift the engine out with an engine hoist.
 piston pistonring wristpin rod|:head;@oil;:oilpan;:oilpickup;Take off the rod cap, then push the piston out through the top. Mark each one with its cylinder number.
 rodbearing|@oil;:oilpan;:oilpickup;Take off one rod cap at a time. Keep caps matched to their rods.
-crank mainbearing thrustwasher mainbolt|:block;:oilpump;:piston;:flywheel;Keep the main caps in order.
+mainbolt|:block;:oilpump;:piston;:flywheel;Loosen the main cap bolts a little at a time, from the ends to the middle. Keep the caps in order.
+crank mainbearing thrustwasher|:block;:oilpump;:piston;:flywheel;:mainbolt
 crankseal|:belt;:crankgear;Pry the old seal out without scratching the shaft.
 rearseal|:trans;:clutch;:flywheel;Pry the old seal out without scratching the crank.
 oilfilter|@jack;@oil;Unscrew it with a filter wrench. Check that the old rubber ring came off too.
@@ -158,10 +163,11 @@ pcv|:pcvhose
 pcvhose|Squeeze the clamps and pull it off.
 exmanifold exgasket exnut|@cold;@jack;:o2;:downpipe;:exnut Soak them in penetrating oil the night before.
 o2|@cold;Unplug it.;Use an O2 sensor socket.
+exhbolt|@cold;@jack;Soak the threads with penetrating oil and wait ten minutes, then unscrew the spring bolts.
 downpipe donut|@cold;@jack;:o2
 cat|@cold;@jack;:downpipe;Undo the bolts at both ends.
 exhanger exhhook|@cold;@jack;Hold the pipe up with a stand. Spray the rubber with soapy water and slide it off both hooks.
-exhspring exhbolt|@cold;@jack;Soak the threads with penetrating oil and wait ten minutes.
+exhspring|@cold;@jack;:exhbolt
 exhflange resonator|@cold;@jack;:exhbolt;:exhanger;Lower the pipe with a helper.
 exhtip|@cold;Loosen its clamp or cut the weld, then slide it off.
 muffler|@cold;@jack;:exhbolt;:exhanger;Lower the back of the pipe first, then slide it out over the rear suspension.
@@ -190,7 +196,7 @@ shocklid|Lift the front edge with a trim tool and pop it off.
 speakerblank|Pry it off with your fingers or a trim tool.
 rearsill|Open the hatch and the gate.;Pop out the round clips.;Lift the strip off.
 gatelining|Open the gate.;Pop the clips along the edge with a trim tool.
-toearm|@jack;:wheel;Mark where the bolts sit.;Take out the bolt at each end. Get an alignment after.
+toearm|@jack;:wheel;Mark where the bolts sit.;:lcabolt
 carpet|:seat;:console;:sillplate;Unclip it at the edges and lift it out in one piece.
 upperhose lowerhose|@cool;Squeeze the clamps, then twist the hose loose.
 heaterhose|@cool;Squeeze the clamps. Slit an old hose rather than pull hard on the heater core pipe.
@@ -206,7 +212,8 @@ harness ecu|@bat;Take photos and label every plug.
 alternator altbracket altbolt|@bat;:accbelt;Unplug it and undo the battery wire.;:altbolt
 accbelt|@bat;:acbelt;Loosen the alternator's two mounting bolts half a turn.;Back off the adjusting bolt until the alternator swings toward the engine.;Slip the belt off.
 acbelt|@bat;Loosen the idler pulley nut half a turn.;Back off the adjusting bolt until the belt goes slack.;Slip the belt off.
-acidler acidlernut acadj|:acbelt
+acidlernut acadj|:acbelt
+acidler|:acbelt;:acidlernut
 altadj|@bat;:accbelt
 starter starterbolt|@bat;@jack;Undo the thick battery wire and the small plug.;:starterbolt
 headlight|:fbumper;Unplug the bulb.;:headlightbolt
@@ -225,7 +232,7 @@ banjowasher|:banjo
 fuelwasher|@press;Undo the fitting bolt and catch the gas with a rag.
 pedalspring|Unhook it with pliers. Wear glasses.
 taillight|Open the hatch trim and take off the nuts from inside.
-platelight|Two small screws.
+platelight|:platelightscrew
 horn|:fbumper
 wiper|Lift the arm, press the small tab, and slide the blade down off its hook.
 glovebox|Take out the screws at the bottom hinge, then pull the lid out.
@@ -262,8 +269,9 @@ halfshaft|@axn;@jack;@mtf;:axle Driver side.
 brakepad padclip|@jack;:wheel;:caliperbolt Lower one only. Swing the caliper up.
 rotor rotorscrew|@jack;:wheel;:wheelspacer;:caliper~;:bracketbolt;:rotorscrew
 caliper caliperpiston|@jack;:wheel;@brake;:caliperbolt
-caliperbolt bracketbolt slidepin|@jack;:wheel
-padbracket|@jack;:wheel;Take off the caliper and hang it with wire. Don't let it hang by the hose.;Pull the pads and clips out of the bracket.;Remove the 2 big bolts behind it.
+caliperbolt slidepin|@jack;:wheel
+bracketbolt|@jack;:wheel;:caliper~;Remove the 2 big bolts behind the pad bracket.
+padbracket|@jack;:wheel;:caliper~;:bracketbolt;:brakepad
 dustshield|@jack;:wheel;:hub
 drum|@jack;:wheel Rear.;:wheelspacer;Push the parking brake lever all the way down, so the shoes let go of the drum.;Pull the drum straight off.
 shoes shoespring adjuster holddown|:drum;Take a photo. Do one side at a time so you can copy the other.
@@ -272,7 +280,8 @@ backplate|:shoes;:hub
 master brakeres|Suck the fluid out with a turkey baster.;@brake;Take off the 2 nuts.
 booster|:master;Unhook the pushrod at the brake pedal.
 propvalve brakeline|@jack;@brake;Use a flare nut wrench so the fittings don't round off.
-brakehose banjo|@jack;:wheel;@brake
+banjo|@jack;:wheel;@brake
+brakehose|@jack;:wheel;@brake;:banjo
 bleeder|@jack;:wheel;Put a clear hose on it first.
 brakepedal|Unhook the booster pushrod.
 handbrake|:console
@@ -284,9 +293,10 @@ ucanut|@jack;Hold the arm up, then undo the nut from under the hood.
 mountnut|@jack;Hold the suspension up with a jack.
 edfcmotor|Turn the EDFC off.;Unplug it and loosen its lock nut.
 edfc edfcdial edfcwire tray|@bat;Unplug the controller.
-uca lca balljoint lcabush lcabolt fork forkbolt forkpinch radiusrod|@jack;:wheel;Pull the cotter pin under the arm and back the big nut off a few turns.;Split the ball joint with a puller. Don't hammer on the threads.
+lcabolt forkbolt forkpinch|@jack;:wheel
+uca lca balljoint lcabush fork radiusrod|@jack;:wheel;Pull the cotter pin under the arm and back the big nut off a few turns.;Split the ball joint with a puller. Don't hammer on the threads.
 trailing rearbar|@jack;:wheel Rear.;:drum;@brake;Unhook the parking brake cable.
-subframe|@hold;@jack;:lca;:rearmount;@shop
+subframe|@hold;@jack;:lca;:rearmount;:subframebolt;@shop
 knuckle|@axn;@jack;:wheel;:axlenut;:caliper~;:rotor;:tierodend;:balljoint
 hub|:knuckle;Press the hub out of the bearing.
 wheelbearing snapring|:knuckle;:hub;:snapring;Press the bearing out. A shop can do this for you if you bring the knuckle.
@@ -313,7 +323,9 @@ tierod rackboot|@jack;:wheel;:tierodend Count the turns, so the alignment stays 
 tierodend|@jack;:wheel;Loosen the lock nut.;Split the joint with a puller.
 wheel tire|@jack;:lugnut
 lugnut|@jack
-wheelspacer spacernut spacerstud|@jack;:wheel;Take off the four nuts inside the spacer, then pull it straight off the hub.
+spacerstud|:wheelspacer
+spacernut|@jack;:wheel;Take off the four nuts inside the spacer.
+wheelspacer|@jack;:wheel;:spacernut;Pull the spacer straight off the hub.
 gatecable|Hold the gate up with your knee, then take out one bolt at each end.
 platelightscrew|Turn the two screws out. Go slow, they rust in place.
 lugstud|:wheel;:wheelspacer;:drum Or the front rotor.
@@ -329,14 +341,17 @@ fbumper|Take out the screws at the wheel wells and the clips on top.;Pull it for
 keylock|Take the door panel off and unhook its rod.;Slide the flat spring clip off the back, then push the lock out.
 carkey|Pull it straight out. The ignition only lets go in the 0 position.
 weld|This is part of the body. A welding shop has to grind and redo it.
-sideskirt skirtclip|Pull the push pins along the bottom, then pop the top clips free one at a time.
+skirtclip|Pull the push pins along the bottom, then pop the top clips free one at a time.
+sideskirt|:skirtclip
 linerclip|Pull the center button up, then pry the pin out.
 lipscrew lipnut|Turn the screws out from below. Hold the lip up as the last ones come out.
 gps|Peel it off slowly with a plastic tool. Follow the wire up the pillar and unplug it at the mirror.
 visorclip|Take out its screw.
-lip|@jack;Take out its screws and clips from below.
+lip|@jack;:lipscrew
 fender|:fbumper;:fenderliner;Take out the bolts along the top and in the door gap.
-fenderliner mudguard|:wheel;Take out the clips and screws.
+linerclip|:wheel;Take out the clips and screws around the edge.
+fenderliner|:wheel;:linerclip
+mudguard|:wheel;Take out its screws.
 quarter roof apron floor framerail radsupport firewall floorcross sill apillar bpillar roofrail roofbow rearwheelhouse rearrail rearcross rearpanel quarterinner|This panel is welded on. It's a body shop job.
 fueldoor|Two small bolts at the hinge.
 antenna|Take out the 2 screws at the pillar. Tie a string to the wire before you pull it out.
@@ -398,7 +413,7 @@ seatrail|:seat
 seatbolt|Slide the seat all the way back, then all the way forward.
 seatbelt|Take off the cover at each bolt.
 rseat|Take out the center bolt and lift the cushion.
-dash|@bag;:steering;:cluster;:radio;:console;:airbagp Have an airbag shop do this step.;Label every plug.
+dash|@bag;:steering;:cluster;:radio;:console;:airbagp Have an airbag shop do this step.;:dashbolt;Label every plug, then lift the dash out with a helper.
 cluster|@bat;Take off the hood around the gauges, then 4 screws.
 clock hazard switches|@bat;Pry it out gently with a plastic tool, then unplug it.
 radio|@bat;:radiobezel;Push a release key into the slot on each side until it clicks.;Pull the stereo straight out toward you.
@@ -410,18 +425,19 @@ vent|Pop it out with a plastic tool.
 blower|@bat;:glovebox;Unplug it and take out the screws.
 heatervalve|@cool;:heaterhose;Unhook the cable from its arm, then take the valve off its bracket.
 heatercable|Slide the cable out of its clip and lift its loop off the valve arm. Mark where the clip held it.
-heaterbox|@cool;:heaterhose;:dash;Take out the nuts that hold it to the firewall and pull it straight back. Keep it level, since coolant is still inside.
+heaterbox|@cool;:heaterhose;:dash;:heaternut;Pull the heater box straight back. Keep it level, since coolant is still inside.
 mixdoor modemotor|:dash;Unhook the cable or unplug it, then take out its screws.
 ventduct defrostduct|:dash;Take out the screws or clips and lift it off.
 floorduct|Take out its screw and slide it off the heater unit.
-evapbox evaporator expvalve|Have a shop recover the refrigerant first. It's the law, and the spray can freeze skin.;:glovebox;Undo the two A/C lines at the firewall and cap them.;Take out the screws and nuts, then pull the case out.
-blowerbox recircdoor recircmotor|@bat;:glovebox;:blower;Unplug the wires and take out its bolts.
+evapbox evaporator expvalve|Have a shop recover the refrigerant first. It's the law, and the spray can freeze skin.;:glovebox;Undo the two A/C lines at the firewall and cap them.;:heaternut;Take out the screws, then pull the case out.
+blowerbox recircdoor recircmotor|@bat;:glovebox;:blower;Unplug the wires.;:heaternut
 blowerresistor|:glovebox;Unplug it, then take out its two screws. It gets hot, so let it cool.
 cabfuse|@bat;Unplug the connectors, then take out its two bolts.
 cabfuses|Key off. Find the fuse on the label, then pull it straight out with the plastic puller.;Look at the metal strip inside. Broken means blown. Put in a new one with the same number.
 heatercore|@cool;:heaterhose;:dash
 floormat|Nothing else.
-mirrorin visor|Take out its screws.`.split('\n').forEach(r => { const [ids, st] = r.split('|'); ids.split(' ').forEach(i => OFF[i] = st.split(';')); });
+mirrorin|Take out its screws.
+visor|:visorclip`.split('\n').forEach(r => { const [ids, st] = r.split('|'); ids.split(' ').forEach(i => OFF[i] = st.split(';')); });
 Object.assign(OFF, { plugcoverbolt: ['Nothing else. Just unscrew it.'], coverbolt: ['Nothing else. Just unscrew it.'] });
 
 const CLEANERS = {

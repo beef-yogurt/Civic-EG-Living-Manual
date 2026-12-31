@@ -2,6 +2,17 @@
 
 Newest first.
 
+## December 31, 2026: every bolt accounted for
+
+- **Removal order.** Every part and bolt now sits in one map of what holds what (`graph.js`). Walkthroughs are built from it, so a part never comes off before its bolts, and nothing comes off before what covers it.
+- **Take it apart yourself** (More, Work on it). Tap any bolt or part. It only comes off when nothing holds it. If it can't, you're told which bolts and parts are in the way, and they light up.
+- **Walkthroughs.** Each bolt step shows the size, the torque and how many there are, with small numbers on the bolts in the order to turn them. The picture moves in closer and leans toward the bolt being turned. Tap a part out of order and it says why it can't move yet.
+- **Practice.** When you put things back, you tap the bolts yourself, and only an even order is accepted: a star for wheels and round parts, middle to ends for covers and the head.
+- **Layers** (More menu). Six systems you can keep solid, ghost to 15% or hide. **Isolate** in a walkthrough ghosts everything the job doesn't touch.
+- **Bolt check** (More menu). All 472 fasteners with size and torque. The ones with no confirmed torque glow. New numbers with a source: exhaust spring bolts, airbag bolts, shift detent bolts.
+- **Clearance pass.** All pieces share one scale and one origin. Measured every bolt against the part it holds and moved 134 that floated or were buried. Also fixed: the hole in the driver's shock tower beside the timing cover, the engine mount plates and their bolts, the rear shock towers, the starter bolts, the frame rail where it cut the A/C belt pulley, and the exhaust pipe where it went through the rear crossmember. The wiper motor and driver's horn moved clear of their neighbors.
+- **Speed.** Bolts, nuts, washers and clips of the same shape are drawn together. Each can still be tapped by itself.
+
 ## December 30, 2026: faster, and window cranks
 
 - The car takes far less graphics memory, loads quicker, and each frame draws far fewer pieces. The picture looks the same.

@@ -156,7 +156,32 @@ rotorscrew|#3 Phillips. An impact driver saves you here
 tierodend|17 mm*
 balljoint|17 mm*
 fuelfilter|17 mm and 14 mm wrenches*
-oilfilter|Filter wrench, or your hands`.trim().split('\n').forEach(r => { const [id, s] = r.split('|'); SOCK[id] = [s.replace('*', ''), s.endsWith('*')]; });
+oilfilter|Filter wrench, or your hands
+plugcoverbolt|10 mm*
+hoseclamp|8 mm, or a flat screwdriver
+acidlernut|14 mm*
+exhbolt|14 mm*
+bellbolt|17 mm*
+ucanut|14 mm*
+subframebolt|19 mm*
+spacernut|19 mm*
+steeringnut|19 mm*
+airbagbolt|Torx T30
+pedalnut|12 mm*
+columnnut|12 mm*
+headlightbolt|10 mm*
+dashbolt|10 mm*
+heaternut|10 mm*
+regbolt|10 mm*
+lipscrew|10 mm*
+lipnut|10 mm wrench*
+latchscrew|#3 Phillips
+platescrew|#2 Phillips*
+platelightscrew|#2 Phillips*
+cardscrew|#2 Phillips*
+speakerscrew|#2 Phillips*
+visorclip|#2 Phillips*
+wsscrew|#2 Phillips`.trim().split('\n').forEach(r => { const [id, s] = r.split('|'); SOCK[id] = [s.replace('*', ''), s.endsWith('*')]; });
 
 // ---------- jobs on this car, with about how many times you might do each one in five years
 const TOOLS = { r38: ['3/8 in ratchet', '3/8 drive ratchet 72 tooth', 'Drives nearly every socket here'], s10: ['10 mm socket, deep and shallow', '10mm socket set 3/8 deep shallow 6 point', 'Covers, trim, battery, sensors. Buy two, because they vanish'], s12: ['12 mm socket, deep and shallow', '12mm socket 3/8 deep 6 point', 'Header, intake, distributor, caliper pins'], s14: ['14 mm socket, deep and shallow', '14mm socket 3/8 deep 6 point', 'Coilover tops, seats, belts, mounts'], s17: ['17 mm socket', '17mm socket 1/2 drive 6 point', 'Oil drain plug, suspension, engine mounts'], s19: ['19 mm socket, 1/2 in', '19mm impact socket 1/2 drive', 'Lug nuts and the crank bolt'], ext: ['Extensions, 3 and 6 in', '3/8 drive extension set', 'Reach past everything in the bay'], jack: ['Floor jack', 'low profile floor jack', 'Get a low one. Your car is lowered'], stands: ['Two jack stands', 'jack stands pair 3 ton', 'Never go under a car held up by just a jack'], tw: ['Torque wrench, 10 to 150 lb-ft', 'torque wrench 1/2 drive 10-150 ft lb', 'Every torque number in this app needs one'], bar: ['Breaker bar, 1/2 in', '1/2 breaker bar 24 inch', 'Old, rusty bolts'], w: ['Wrench set, 8 to 19 mm', 'metric combination wrench set 8mm-19mm', 'Holds the nut while you turn the bolt'], ph: ['#2 Phillips and a flat screwdriver', 'screwdriver set phillips flat', 'Clamps, trim, sensors'], pli: ['Pliers and needle nose', 'pliers set needle nose', 'Hose clamps and clips'], pan: ['Drain pan', 'oil drain pan', 'Oil, coolant and gear oil'], fil: ['Oil filter wrench', 'oil filter wrench 65mm', 'It\'s tight in there with a B-series'], fun: ['Long funnel', 'long neck transmission funnel', 'Fills the gearbox from the top'], plug: ['Spark plug socket, 16 mm (5/8 in)', '5/8 16mm spark plug socket magnetic', 'Your plugs sit in deep wells'], feel: ['Gap gauge', 'feeler gauge spark plug gap tool', 'Plug gap and valve clearance'], cwin: ['C-clamp or piston tool', 'brake caliper piston tool', 'Pushes the caliper piston back'], bcl: ['Brake cleaner', 'brake parts cleaner', 'Cleans before every brake job'], pen: ['Penetrating oil', 'penetrating oil spray', 'Soak rusty bolts the night before'], hose: ['Bleeder hose and bottle', 'one man brake bleeder kit', 'Brakes and clutch'], line: ['Line wrenches, 10 and 14 mm', 'metric flare nut wrench set', 'Won\'t round off brake and fuel fittings'], trim: ['Plastic trim tools', 'plastic trim removal tool set', 'Dash, EDFC and camera wiring'], met: ['Multimeter', 'automotive multimeter', 'Finds dead circuits'], hexk: ['Hex keys, metric', 'metric allen key set', 'Shifter, shift joint, Tein tops'], spn: ['Tein spanner wrench', 'Tein coilover spanner wrench', 'Turns the height collars'], tim: ['Timing light', 'timing light inductive', 'After you touch the distributor'], s32: ['32 mm axle nut socket, 1/2 in', '32mm axle nut socket 1/2 drive', 'Axles, clutch and hub jobs. Many stores lend them'], bj: ['Ball joint separator', 'ball joint separator tool', 'Axles and suspension. Many stores lend them'], imp: ['Impact wrench, 1/2 in', 'cordless impact wrench 1/2', 'Nice to have for axle and crank bolts'], punch: ['8 mm pin punch', '8mm pin punch set', 'Drives out the stock shift pin'], hold: ['Honda crank pulley holder, 50 mm hex', 'Honda crank pulley holder tool 50mm', 'For the crank bolt. Rent or buy when you need it'], s22: ['Oxygen sensor socket, 22 mm', 'oxygen sensor socket 22mm 7/8', 'Oxygen sensor only'], p12: ['12-point socket set, 1/2 in', '12 point metric socket set 1/2', 'Flywheel, pressure plate and head bolts'], hoist: ['Transmission jack or engine hoist', 'transmission jack', 'Clutch jobs. Rent it'], algn: ['Clutch alignment tool', 'Honda B series clutch alignment tool 24 spline', 'Usually comes in the clutch kit'], press: ['Hydraulic press', 'shop press 12 ton', 'Bushings and bearings. A machine shop can do it instead'], seal: ['Seal puller and pick set', 'seal puller pick set', 'Seals and O-rings'], wb: ['Wire brush', 'wire brush set', 'Coilover threads and battery posts'] };

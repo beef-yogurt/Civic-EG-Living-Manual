@@ -65,22 +65,22 @@ const EngineFit = (() => {
       const c = [16.5, 58.3, -52], e = [0, 20, -96], q = R(0, 90, 0); one('sidemount', c, 3.4, 5, q, e);
       add('sidemount', merge([box(5.6, .7, 5.6, .25), T(16.5, 62, -51.8)], [box(4.4, 1.2, 3.6, .3), T(16.5, 61.4, -52)]), 'dark', e);
       for (const x of [14.4, 18.6]) { add('sidemount', cyl(.5, 3.4, 18), 'zinc', e, T(x, 63.9, -51.8)); add('sidemountnut', merge([nut(1.5, 1.05), I], [ring(1.15, .55, .2, 26), T(0, -.6, 0)]), 'gold', [0, 32, -96], T(x, 64.35, -51.8)); }
-      add('sidemountnut', merge(...long(8.8)), 'gold', [30, 32, -96], mul(T(21.1, 58.3, -52), R(0, 0, -90)));
+      add('sidemountnut', merge(...long(8.75)), 'gold', [30, 32, -96], mul(T(19.87, 58.3, -52), R(0, 0, -90)));
       for (const x of [13.4, 19.6]) add('sidemount', beam([[x, 53.8, -52.6], [x, 56, -52.4], [x, 58.3, -52], [x, 60.2, -52]], [8, 6.6, 4.6, 2.6], .5, [1, 0, 0], 6), 'dark', e);
-      add('sidemount', box(8.4, .4, 9, .12), 'dark', e, T(17.2, 54.1, -52.8)); add('sidemountnut', bolt(1.2, 1.6), 'gold', [0, 32, -96], T(20.6, 54.7, -56)); add('sidemountnut', bolt(1.2, 1.6), 'gold', [0, 32, -96], T(20.6, 54.7, -49.6));
+      add('sidemount', box(10.6, .4, 9.2, .12), 'dark', e, T(17.6, 54.1, -52.8)); add('sidemountnut', bolt(1.2, 1.6), 'gold', [0, 32, -96], T(21.4, 54.3, -55.4)); add('sidemountnut', bolt(1.2, 1.6), 'gold', [0, 32, -96], T(21.4, 54.3, -50.2));
       // cast arm on the engine
       add('sidemount', merge([box(8, 1.4, 8.6, .5), T(16.5, 62.95, -51.2)], [beam([[16.4, 63.2, -46.6], [16, 58, -46.3], [13.6, 51, -46.1], [11.6, 45, -45.9], [11.4, 42, -45.9]], 1.2, [7.4, 6, 5.4, 6.6, 6.4], [1, 0, 0], 8), I], [beam([[16.5, 62.4, -49.6], [16.3, 60.4, -48], [15.9, 57.4, -47]], [.6, 2, .6], .9, [1, 0, 0], 6), I], ...[[9.6, 45.6], [14, 46.6], [11.6, 42]].map(([x, y]) => [bolt(1.3, 3), mul(T(x, y, -46.5), R(-90, 0, 0))])), 'alu', e); }
     { // gearbox mount on the frame rail
       const c = [4, 50, 41], e = [0, 26, 44], q = R(0, 90, 0); one('transmount', c, 3.5, 5, q, e);
-      add('transmount', merge(...[.8, 7.2].map(x => [beam([[x, 43.6, 41], [x, 47, 41], [x, 50, 41], [x, 52, 41]], [9, 8, 5.4, 3], .5, [1, 0, 0], 6), I]), [box(10, .5, 9.4, .15), T(4, 43.95, 41)]), 'dark', e);
-      for (const [x, z] of [[-.2, 37.6], [8.2, 37.6], [-.2, 44.4], [8.2, 44.4]].slice(0, 2)) add('transmountbolt', bolt(1.3, 2.4), 'gold', [0, 38, 44], T(x, 44.4, z));
-      add('transmountbolt', merge(...long(8.6)), 'gold', [26, 38, 44], mul(T(8.6, 50, 41), R(0, 0, -90)));
+      add('transmount', merge(...[.8, 7.2].map(x => [beam([[x, 43.6, 41], [x, 47, 41], [x, 50, 41], [x, 52, 41]], [9, 8, 5.4, 3], .5, [1, 0, 0], 6), I]), [box(13.4, .5, 9.4, .15), T(4, 43.95, 41)]), 'dark', e);
+      for (const [x, z] of [[-1.1, 38.4], [9.1, 38.4]]) add('transmountbolt', bolt(1.3, 2.4), 'gold', [0, 38, 44], T(x, 44.2, z));
+      add('transmountbolt', merge(...long(8.95)), 'gold', [26, 38, 44], mul(T(7.46, 50, 41), R(0, 0, -90)));
       add('transmount', merge([beam([[12.4, 39.2, 31], [11.4, 41, 31.4], [8.6, 46, 33], [5.6, 49.6, 35.6], [4, 50.2, 38.4]], [7.6, 7, 5.4, 4.8, 4.6], [1.7, 1.8, 2, 2.2, 2.4], [0, .4, -1], 6), I], [box(9, 1, 11.4, .4), T(12.4, 38.7, 31)]), 'alu', e);
       [[9.4, 27], [15.4, 27], [12.4, 35]].forEach(([x, z]) => add('transmountbolt', bolt(1.4, 3), 'gold', [0, 38, 44], T(x, 39.4, z))); }
     { // rear mount: rubber in the crossmember bracket, cast T arm to the back of the block
       const c = [-15.4, 26, -8], e = [-34, -20, 0]; one('rearmount', c, 4, 5.6, I, e);
       add('rearmount', merge([box(13, .6, 9, .2), T(-15.4, 20.6, -8)], ...[-1, 1].map(s => [beam([[-15.4, 20.4, -8 + s * 3.7], [-15.4, 23.4, -8 + s * 3.7], [-15.4, 26, -8 + s * 3.7], [-15.4, 28, -8 + s * 3.7]], [11, 9, 6, 3.4], .5, [0, 0, 1], 6), I])), 'dark', e);
-      add('rearmountbolt', merge(...long(9.6)), 'gold', [-34, -8, 24], mul(T(-15.4, 26, -3.6), X90));
+      add('rearmountbolt', merge(...long(9.95)), 'gold', [-34, -8, 24], mul(T(-15.4, 26, -4.04), X90));
       [[-20.6, -11], [-20.6, -5], [-10.2, -8]].forEach(([x, z]) => add('rearmountbolt', bolt(1.3, 2.8), 'gold', [-34, -8, 0], T(x, 21.2, z)));
       add('rearmount', merge([beam([[2.2, 30, -8], [-3, 30, -8], [-8, 29.8, -8], [-11.6, 28.6, -8]], [12, 7, 5, 4.8], [2.6, 2.3, 2.6, 2.4], [0, 1, 0], 6), I], [box(1.4, 5.2, 13, .4), T(-.3, 31, -8)]), 'alu', e);
       [-13, -3].forEach(z => add('rearmountbolt', bolt(1.4, 3), 'gold', [-34, -8, 0], mul(T(-1.1, 31, z), Z90))); }

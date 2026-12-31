@@ -29,6 +29,8 @@ Everyone gets the same files, because the manual runs in a web browser. After do
 - **Learn step by step.** Lessons move the car, the camera, the tools and a pair of gloved hands for you: gas, stick shift, oil, tires, jump-starts, spark plugs and more.
 - **Work the controls.** Turn the steering wheel, honk the horn, use the lights and wipers, shift gears and slide the heater levers, with sound.
 - **Fix it.** Take-apart walkthroughs show the tools, the bolts and the order. A troubleshooter helps with noises and warning lights.
+- **Take it apart yourself.** Tap any bolt or part. It only comes off once nothing holds it, and you're told why if it can't.
+- **Layers and bolt check.** Ghost or hide whole systems, isolate one job, and see the size and torque of every bolt.
 - **Keep a log.** Record maintenance by date and mileage.
 
 ## Build your own car
@@ -93,6 +95,7 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 | `refit.js` | Photo corrections to the real car: header, gearbox plugs, pedals, horn buttons |
 | `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
 | `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
+| `holds.js`, `graph.js`, `bolts.js`, `layers.js` | What each bolt holds, the removal order, bolt seating, and the layers, take-apart and bolt check tools |
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
 | `grab.js`, `motion.js`, `sounds.js` | Controls you can move, and their sounds |
 | `render.js`, `app.js`, `app.css` | Drawing, screens and buttons |
