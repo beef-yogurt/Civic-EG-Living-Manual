@@ -7,8 +7,8 @@ const Reach = (() => {
     return { G_, n, o, R }; };
   // distance from p to the nearest surface point, up to r
   const near = (K, x, y, z, r) => { let b = r * r; const x0 = fl(x - r), x1 = fl(x + r), y0 = fl(y - r), y1 = fl(y + r), z0 = fl(z - r), z1 = fl(z + r); for (let i = x0; i <= x1; i++) for (let j = y0; j <= y1; j++) for (let k = z0; k <= z1; k++) { const a = K.G_.get(key(i, j, k)); if (!a) continue; for (let q = 0; q < a.length; q += 3) { const d = (a[q] - x) ** 2 + (a[q + 1] - y) ** 2 + (a[q + 2] - z) ** 2; if (d < b) b = d; } } return Math.sqrt(b); };
-  // B: list of [x, y, z, needed room, weight] in the tool's own space. floor: turns a spot into its height off the ground. Returns how much of it is too close
-  const hit = (K, m, B, floor) => { let s = 0; for (const [a, b, c, r, w] of B) { const x = m[0] * a + m[4] * b + m[8] * c + m[12], y = m[1] * a + m[5] * b + m[9] * c + m[13], z = m[2] * a + m[6] * b + m[10] * c + m[14]; if (floor && floor[0] * x + floor[1] * y + floor[2] * z + floor[3] < r) s += w * (r + 1); const d = near(K, x, y, z, r); if (d < r) s += w * (r - d); } return s; };
+  // B: list of [x, y, z, needed room, weight] in the tool's own space. A spot right on a surface means the tool goes through something, which costs extra. floor: turns a spot into its height off the ground. Returns how much of it is too close
+  const hit = (K, m, B, floor) => { let s = 0; for (const [a, b, c, r, w] of B) { const x = m[0] * a + m[4] * b + m[8] * c + m[12], y = m[1] * a + m[5] * b + m[9] * c + m[13], z = m[2] * a + m[6] * b + m[10] * c + m[14]; if (floor && floor[0] * x + floor[1] * y + floor[2] * z + floor[3] < r) s += w * (r + 1); const d = near(K, x, y, z, r); if (d < r) s += w * (r - d) + (w >= 2 && d < .6 ? 5 : 0); if (s > 90) return s; } return s; };
   return { cloud, near, hit };
 })();
 // The two battery cables. The clamp end lifts off its post and parks beside the battery while the wire bends to follow. The other end stays bolted down.

@@ -1,10 +1,10 @@
 """Checks how every bolt, nut and screw sits on the part it holds (the list is HOLDS in holds.js).
 python3 tests/bolts.py [folder]     prints heads that are buried in metal, hang in the air, or touch another part.
-Fix a line by changing BSEAT in bolts.js (cm along the bolt, plus is out). Some lines are fine as they are: cone seats
+--all also prints the ones in FINE. Fix a line by changing BSEAT in bolts.js (cm along the bolt, plus is out). Some lines are fine as they are: cone seats
 (lug and spacer nuts), cup washers (plug cover, valve cover) and bolts whose part has no surface of its own."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
-here = os.path.dirname(os.path.abspath(__file__)); app = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(here)
+here = os.path.dirname(os.path.abspath(__file__)); A = [a for a in sys.argv[1:] if a != '--all']; app = os.path.abspath(A[0]) if A else os.path.dirname(here)
 JS = r"""()=>{const S=__v.SCENE,FX=/bolt$|nut$|screw$|bleeder$|banjo$/,ANY=/bolt$|nut$|screw$|clip$|stud$|clamp$|^plug$|bleeder$|banjo$/,W=S.map(s=>s.abs?s.abs():s.m);
 const bb=S.map((s,i)=>{const m=W[i],p=s.g.p,b=[1e9,1e9,1e9,-1e9,-1e9,-1e9];for(let k=0;k<p.length;k+=3)for(let r=0;r<3;r++){const v=m[r]*p[k]+m[4+r]*p[k+1]+m[8+r]*p[k+2]+m[12+r];if(v<b[r])b[r]=v;if(v>b[r+3])b[r+3]=v}return b});
 const out=[],cnt={};
@@ -28,7 +28,11 @@ return JSON.stringify(out)}"""
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files']); pg = b.new_page(viewport={'width': 320, 'height': 240}); pg.set_default_timeout(580000)
     pg.route('**/fonts.*', lambda r: r.abort()); pg.add_init_script('window.__still=1'); pg.goto('file://' + app + '/index.html'); pg.wait_for_timeout(500); L = json.loads(pg.evaluate(JS)); b.close()
-ok = 0; rows = {}
+# looked at and fine as they are, with the reason
+FINE = {'cambolt': 'hidden cover inside', 'plugcoverbolt': 'cup washer', 'covernut': 'cup washer', 'distbolt': 'in a slot', 'flybolt': 'set into the flywheel', 'starterbolt': 'seat is cast into the block', 'axlenut': 'set into the hub', 'lugnut': 'cone seat',
+        'spacernut': 'cone seat', 'rotorscrew': 'countersunk', 'locknut': 'under the damper motor', 'lipscrew': 'rubber washer', 'pedalnut': 'under the carpet', 'heaternut': 'under the carpet', 'seatbolt': 'under the carpet', 'airbagbolt': 'under its cap',
+        'exhbolt': 'spring under the head', 'regbolt': 'behind the plastic sheet', 'speakerscrew': 'through the door skin', 'sidemountnut': 'on the mount stud', 'bleeder': 'threaded into the caliper'}
+ok = 0; fine = 0; rows = {}
 for f in L:
     if f.get('odd'): ok += 1; continue
     o = [a for a, n in f['oth'].items() if n > 4]; w = []
@@ -36,6 +40,7 @@ for f in L:
     if f['gap'] and f['gap'] > .08: w.append('floats %.2f' % f['gap'])
     if o: w.append('touches ' + ' '.join(o))
     if not w: ok += 1; continue
+    if f['id'] in FINE and '--all' not in sys.argv: fine += 1; continue
     rows.setdefault(f['id'] + ': ' + ', '.join(w), []).append(f['n'])
 for k, v in rows.items(): print(k, '  #' + ','.join(map(str, v)))
-print(ok, 'of', len(L), 'sit right')
+print(ok, 'of', len(L), 'sit right,', fine, 'more are fine as they are (see FINE),', len(L) - ok - fine, 'need a look')

@@ -95,6 +95,8 @@ Plain HTML, CSS and JavaScript with a small custom WebGL renderer. No libraries 
 | `refit.js` | Photo corrections to the real car: header, gearbox plugs, pedals, horn buttons |
 | `build.js`, `more.js`, `details.js`, `extras.js`, `hoses.js`, `plugs.js` | Engine, suspension, wiring, hoses and small parts |
 | `fit.js` | Small corrections that seat bolts and route wires clear of other parts |
+| `clear.js` | Small corrections where two parts cut into each other |
+| `keep.js`, `stamp.js`, `start.js` | Saves the car's shapes on the device so later visits open faster |
 | `holds.js`, `graph.js`, `bolts.js`, `layers.js` | What each bolt holds, the removal order, bolt seating, and the layers, take-apart and bolt check tools |
 | `guide.js`, `lessons2.js`, `demo*.js` | Lessons and their animations |
 | `grab.js`, `motion.js`, `sounds.js` | Controls you can move, and their sounds |

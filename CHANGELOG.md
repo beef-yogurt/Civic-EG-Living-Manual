@@ -2,6 +2,14 @@
 
 Newest first.
 
+## December 31, 2026: parts stop cutting into each other, better tools, faster return visits
+
+- **Overlaps.** Measured every pair of parts on the car. 59 pairs that cut into each other are now clear, mostly under the hood and in the suspension: front upper arms and coils, brake rotor and caliper bracket, radiator and frame rail, washer bottle, coolant bottle, timing covers, rear arch lips, fuel filler pipe, and more. What's left are real joints, like plugs in sockets, or small touches on hidden pieces. `tests/pairs.py` watches for new ones.
+- **Bolts.** All the bolts, nuts and screws the bolt test checks now sit right or have a reason they don't look like a plain bolt (cone seats on lug nuts, nuts under the carpet). The front brake hose fitting was rebuilt: caliper, copper washer, hose eye, copper washer, bolt. The starter's bolts moved out from behind its body.
+- **Brake and fuel lines** under the floor go through the crossmembers in rubber strips.
+- **Tools.** Checked the tools in every walkthrough. A ratchet or torque wrench that had no room becomes a flat wrench, a screwdriver leans away from what's beside it, and bolts don't back out through the body. Fixed: on an open door, the tools and hands worked where the door would be if it were shut. Fixed: loosening the axle nut showed no breaker bar. Now the center cap comes off and the bar goes on.
+- **Faster return visits.** The car's curved shapes are saved on your device the first time (about 30 MB) and read back after that. In my test the wait dropped from about 20 seconds to 12 on a slow machine without a graphics card. A new version of the car clears the old copy by itself.
+
 ## December 31, 2026: every bolt accounted for
 
 - **Removal order.** Every part and bolt now sits in one map of what holds what (`graph.js`). Walkthroughs are built from it, so a part never comes off before its bolts, and nothing comes off before what covers it.

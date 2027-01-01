@@ -22,7 +22,8 @@ for(const id of ids){if(!W.can(id))continue;for(const side of [[true,-1]]){W.S.s
 
 // strip: clear to every part, then it must come free
 const S=__v.Strip;S.start();let st=0,stuck=0;for(const id of ids){if(Graph.isFast(id))continue;S.gone.clear();const s=__v.SCENE.find(q=>q.id===id);S.clearTo(s);const L=S.left(s);st++;if(L.length){stuck++;if(stuck<15)o.push('stuck '+id+' '+L.map(q=>q.id).join(','))}}S.stop();return o.filter(l=>!l.startsWith('cowlclip'))}"""
-fails = []
+import subprocess
+fails = [] if subprocess.run([sys.executable, str(ROOT / 'tests' / 'stamp.py'), '--check']).returncode == 0 else ['stamp.js is out of date: run tests/stamp.py']
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files'])
     for name, (text, least) in CASES.items():

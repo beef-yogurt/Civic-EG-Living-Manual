@@ -19,7 +19,7 @@ tbbolt|throttle|throttle
 flybolt|flywheel|flywheel
 bellbolt|trans|trans
 altbolt|alternator altbracket|alternator
-starterbolt|starter|starter
+starterbolt|starter trans|starter
 axlenut|hub axle|axle
 lugnut|wheel|wheel
 rotorscrew|rotor|rotor

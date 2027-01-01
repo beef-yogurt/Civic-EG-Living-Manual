@@ -335,6 +335,6 @@ const buildCar = C => {
   { // airbag warning on the driver's visor, readable when the visor is up
     const { w, h } = Decals.ART.visorsrs; FIN.push({ id: 'visor', g: Decals.uv((a, b) => [-117.8 - b, 115.95 + b * .25 - .08, -24 + a], w, h, 'visorsrs', 2, 2), m: T(0, 0, 0), c: LOOK.label, e: [0, 0, 0] }); }
   // the core support is one welded piece, so it moves as one. Only its bolts and brackets come away
-  const DONE = (typeof Bolts === 'undefined' ? s => s : Bolts)((typeof Trunk === 'undefined' ? s => s : Trunk)((typeof Solids === 'undefined' ? s => s : Solids.fit)(Settle(Fit(Refit3(Refit2(Refit(egPlugs(Refine5(Refine4(Refine.shift(Extras.shift([...FIN, ...CL], LOOK))))), LOOK), LOOK), LOOK))), LOOK).map(s => { if (s.id === 'radsupport') s.gold_ = s.c === LOOK.gold; return s; }), LOOK), LOOK); for (const s of DONE) if (s.id === 'radsupport') s.e = s.gold_ ? [58, 24, 0] : s.c === LOOK.trim ? [58, 14, 0] : [58, 0, 0];
+  const DONE = (typeof Clear === 'undefined' ? s => s : Clear)((typeof Bolts === 'undefined' ? s => s : Bolts)((typeof Trunk === 'undefined' ? s => s : Trunk)((typeof Solids === 'undefined' ? s => s : Solids.fit)(Settle(Fit(Refit3(Refit2(Refit(egPlugs(Refine5(Refine4(Refine.shift(Extras.shift([...FIN, ...CL], LOOK))))), LOOK), LOOK), LOOK))), LOOK).map(s => { if (s.id === 'radsupport') s.gold_ = s.c === LOOK.gold; return s; }), LOOK), LOOK), LOOK); for (const s of DONE) if (s.id === 'radsupport') s.e = s.gold_ ? [58, 24, 0] : s.c === LOOK.trim ? [58, 14, 0] : [58, 0, 0];
   return DONE;
 };
