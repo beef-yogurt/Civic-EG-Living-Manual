@@ -21,6 +21,7 @@ antenna + pillartrim: 0.28
 apillar + doorseal: 0.76
 apillar + roof: 0.63
 apillar + sill: 1.80
+apron + fender: 0.30
 apron + fenderliner: 1.30
 apron + framerail: 1.59
 apron + groundwire: 0.38
@@ -74,7 +75,6 @@ caliper + slidepin: 0.30
 camgear + uppercover: 0.29
 camplug + valvecover: 0.32
 canister + purgehose: 0.35
-capholder + gascap: 0.39
 carpet + column: 1.48
 carpet + columnboot: 1.20
 carpet + fillerneck: 1.80
@@ -182,8 +182,8 @@ exhhook + rearrail: 2.39
 exhtip + muffler: 0.37
 fender + sill: 1.08
 fenderliner + fillerneck: 1.97
-fillerneck + quarter: 1.64
-fillerneck + rearwheelhouse: 1.96
+fillerneck + quarter: 1.57
+fillerneck + rearwheelhouse: 1.93
 firewall + fuelline: 0.65
 firewall + wipermotor: 2.29
 floor + floorcross: 1.28
@@ -204,13 +204,13 @@ fork + shock: 0.51
 fpr + fuelreturn: 0.59
 framerail + radsupport: 0.83
 framerail + weld: 0.96
+fueldoor + gascap: 0.40
 fuelpump + tank: 3.94
 fuelrail + harness: 0.39
 fuelrail + injector: 0.34
 fuelrail + injseal: 0.42
 gatelatch + hatchlatch: 0.48
 gearbearing + trans: 0.58
-gps + wbmirror: 0.78
 groundwire + radsupport: 0.69
 groundwire + recircmotor: 0.53
 groundwire + trans: 0.37
@@ -319,8 +319,7 @@ trans + weld: 1.09
 valvestem + wheel: 0.32
 vtecsol + vtecswitch: 1.69
 washerhose + washertank: 2.39
-washerpump + washertank: 0.55
-wbmirror + wbwire: 0.77
+washerpump + washertank: 0.36
 wheel + wheelspacer: 0.48
 wiper + wiperarm: 0.60
 wiperarm + wiperlink: 0.82

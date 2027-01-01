@@ -2,6 +2,13 @@
 
 Newest first.
 
+## December 31, 2026: backup camera in the mirror, smoother body
+
+- **Backup camera.** In reverse, the mirror shows what the camera above the plate sees in the scene right now, flipped like a mirror, with green, yellow and red lines on the ground. Shift by hand, or open the mirror or shifter and press Put it in reverse. Open the gate and the picture tips with it. The line distances (about 4, 6 and 10 feet) are ours, not from the real camera.
+- **Front fenders.** The bulge over the front wheels is gone. The side now runs in one curve from the widest point to the nose, and the same at the back to the tail.
+- **Rear corners.** The dent and hard edge under the rear pillar are gone. The side flows into the pillar and around to the gate, and the gap beside the gate is even.
+- The mirror's two cables no longer poke through its screen.
+
 ## December 31, 2026: parts stop cutting into each other, better tools, faster return visits
 
 - **Overlaps.** Measured every pair of parts on the car. 59 pairs that cut into each other are now clear, mostly under the hood and in the suspension: front upper arms and coils, brake rotor and caliper bracket, radiator and frame rail, washer bottle, coolant bottle, timing covers, rear arch lips, fuel filler pipe, and more. What's left are real joints, like plugs in sockets, or small touches on hidden pieces. `tests/pairs.py` watches for new ones.
