@@ -22,7 +22,7 @@ const Keep = (() => {
   const run = build => { if (got) { mode = 2; at = { h: 0, f: 0, x: 0 }; try { const S = build(); if (at.h !== got.h.length || at.f !== got.f.length || at.x !== got.x.length) bad(); api.used = 1; return S; } catch (e) { console.warn(e.message); drop(); } finally { mode = 0; deep = 0; got = null; } }
     if (!able()) return build(); mode = 1; rec = { h: [], f: [], n: [], x: [] }; try { return build(); } finally { mode = 0; deep = 0; save(); } };
   // starts the page: at once on a first visit, or as soon as the saved shapes are read
-  const start = src => { const add = () => { const s = document.createElement('script'); s.src = src; document.body.append(s); }; if (!able() || store.get() !== VER) { document.write('<script src="' + src + '"></' + 'script>'); return; }
+  const start = src => { const add = () => { const s = document.createElement('script'); s.src = src; document.body.append(s); }; if (!able() || store.get() !== VER) return add();
     const w = document.querySelector('#boot span'); if (w) w.textContent = 'Using the shapes saved on this device.'; let on = 0; const go = v => { if (on) return; on = 1; clearTimeout(t); if (v && v.v === VER && v.h && v.f && v.n && v.x) got = v; else if (v) drop(); add(); }, t = setTimeout(() => go(null), 6000); todo('readonly', s => s.get('car')).then(v => go(v), () => go(null)); };
   const api = { grid, num, run, start, drop, used: 0, get mode() { return mode; }, _test: v => { rec = v === undefined ? rec : v; return rec; } }; return api;
 })();
