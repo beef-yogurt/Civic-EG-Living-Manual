@@ -1,1 +1,1 @@
-const STAMP = 'f75c82f1ba66';
+const STAMP = '2eab14520d3c';

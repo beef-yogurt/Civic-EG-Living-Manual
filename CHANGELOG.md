@@ -2,6 +2,13 @@
 
 Newest first.
 
+## January 1, 2027: steering wheel, window cranks, door handles, hood lever, sharp picture
+- Steering wheel: grab it and turn it. It follows your hand, stays where you leave it, and the front wheels turn with it. It works through a window too when you're close to the car.
+- Window cranks: the handle stays under the cursor all the way around, on both doors, with the door open or shut.
+- Inside door handles: click one and it pulls, springs back and the door opens. You can also drag it. If the door is locked, it tells you to slide the LOCK tab first.
+- Hood release: rebuilt from photos of the real part, a flat flap with a hood picture in a black housing. It now bolts to the left side wall, under the corner of the dash. Click it and the hood opens. The owner's manual gives the spot in words, so the exact height is a close guess.
+- Picture: moving the camera no longer makes it blocky. Resolution stays at or close to full, and moving pictures are as smooth as still ones.
+
 ## January 1, 2027: lights, mirrors and the back corner
 - Tail lights rebuilt from close photos of a real 1994 EG hatch: one smooth lens per light, a dark red rim, the amber or clear window set into the top, fine molded squares, and a thin even seal. No more loose blocks or black gaps.
 - Front corner light: a rounded end with a thin black outline, a slanted joint to the headlight, clear in front and amber at the end like the owner's car. The line between bumper and fender now meets it partway up, as on the real car.

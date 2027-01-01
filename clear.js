@@ -67,7 +67,6 @@ const Clear = (S, LOOK) => { if (!S.some(s => s.id === 'edfc')) return S; const 
   { const o = S.find(s => s.id === 'brakeline'); if (o) for (const [x, y] of [[-154.6, 16.6], [-145.4, 16.5], [-99.9, 15.75], [-92.1, 15.7]]) S.push({ ...o, g: G.box(.6, 1.6, 7.2, .2), m: T(x, y, -19.35), c: LOOK.rubber }); }
 
   // ---------- inside
-  push('hoodpull', [-62, 56, -61.2], 13, [0, 0, 2.7]);
   { const near = c => c[0] > -72 && c[0] < -44 && c[2] > 60 && c[2] < 70 && c[1] > 34 && c[1] < 54; move('ecu', [0, 0, -.8]); push('harness connector', [-57, 44, 64], 14, [0, 0, -.8], near); }
   warp('cabfuse', p => { const w = st(56, 62, p[1]) * st(-64, -59, p[0]); return w ? [p[0] + 1.2 * w, p[1], p[2] - 4.2 * w] : null; });
   push('brakeline', [-218.4, 37.8, 25.6], 8, [0, -.7, 0]); push('gaspedal', [-58, 70.3, -21.8], 7, [0, 0, 1.2]); push('floorduct', [-61, 46, -12], 5, [0, -.7, 0]); both('bpillar', [-174.4, 59.6, 75.7], 9, [-2.2, 0, 0]);
