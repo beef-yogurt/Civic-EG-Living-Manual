@@ -2,6 +2,13 @@
 
 Newest first.
 
+## January 1, 2027: lights, mirrors and the back corner
+- Tail lights rebuilt from close photos of a real 1994 EG hatch: one smooth lens per light, a dark red rim, the amber or clear window set into the top, fine molded squares, and a thin even seal. No more loose blocks or black gaps.
+- Front corner light: a rounded end with a thin black outline, a slanted joint to the headlight, clear in front and amber at the end like the owner's car. The line between bumper and fender now meets it partway up, as on the real car.
+- Back corner: the hatch glass is wider at the bottom, so its rounded corner sits past the gate seam. The paint runs smoothly from the side to the pillar, the glass and the gate. The gate's lower corners are rounded.
+- Door mirrors: lower and wider housing, a short foot growing out of a painted triangle, and the slanted fold seam. The ring around the housing is gone.
+- The gas door, gate lining and mirror adjusters were moved to fit the new shapes.
+
 ## December 31, 2026: backup camera in the mirror, smoother body
 
 - **Backup camera.** In reverse, the mirror shows what the camera above the plate sees in the scene right now, flipped like a mirror, with green, yellow and red lines on the ground. Shift by hand, or open the mirror or shifter and press Put it in reverse. Open the gate and the picture tips with it. The line distances (about 4, 6 and 10 feet) are ours, not from the real camera.

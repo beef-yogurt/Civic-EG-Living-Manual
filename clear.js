@@ -73,10 +73,9 @@ const Clear = (S, LOOK) => { if (!S.some(s => s.id === 'edfc')) return S; const 
   push('brakeline', [-218.4, 37.8, 25.6], 8, [0, -.7, 0]); push('gaspedal', [-58, 70.3, -21.8], 7, [0, 0, 1.2]); push('floorduct', [-61, 46, -12], 5, [0, -.7, 0]); both('bpillar', [-174.4, 59.6, 75.7], 9, [-2.2, 0, 0]);
 
   // ---------- under the smoother rear shoulder and front fender
-  both('pillartrim cargotrim quarterinner', [-297, 90, 69], 15, [2.5, -1.2, -3.4]); both('tailgate', [-309, 88, 56], 7, [1.3, -1, 0], (m, s) => s.c === LOOK.paint && box(s).a[0] > -319.5);
-  cut('tailgate', p => Math.abs(p[2]) > 55.4 && p[1] > 89 && p[0] > -304, (m, s) => s.c === LOOK.void); cut('roof', p => p[0] < -292.5 && p[1] < 94.4 && Math.abs(p[2]) > 50);
+  both('pillartrim cargotrim quarterinner', [-297, 90, 69], 15, [2.5, -1.2, -3.4]); 
   both('headlightbracket', [43, 59, 67], 8, [0, -1.5, -1.1]); for (const k of [-1, 1]) { move('headlightbolt', [0, -1.45, -1.05 * k], c => c[2] * k > 64 && c[1] > 57 && c[0] > 38 && c[0] < 47); move('gascap', [0, 0, 1.6 * k], c => c[2] * k > 50); }
-  if (globalThis.EGS?.drop) warp('fueldoor', p => p[1] > 78 && p[0] > -290 && p[0] < -260 ? [p[0], p[1], p[2] + EGS.drop(p[0], p[1])] : null);
+  if (globalThis.EGS?.drop) warp('fueldoor', p => p[1] > 74 && p[0] > -290 && p[0] < -260 ? [p[0], p[1], p[2] + EGS.drop(p[0], p[1] + 4.8)] : null);
   both('radsupport', [56.1, 13.4, 48.2], 8, [-.5, .5, 0]);
   move('apron', [0, -1.4, 0], (c, s) => s.c === LOOK.steel && c[0] > 28 && c[0] < 34 && c[1] > 65);
 

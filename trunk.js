@@ -6,7 +6,7 @@ const Trunk = (S, LOOK) => { const E = globalThis.EGS; if (!E || !S.some(s => s.
   const add = (id, g, look, m = I, e = [0, 0, 0], x = {}) => { const { nm, nt, ...r } = x; if (nm) g = { ...g, nm, nt }; const s = { id, g, m, c: LOOK[look], e, ...r }; S.push(s); return s; };
   const w = (m, p, i) => [0, 1, 2].map(r => m[r] * p[i] + m[4 + r] * p[i + 1] + m[8 + r] * p[i + 2] + m[12 + r]), bb = s => { const l = [1e9, 1e9, 1e9], h = [-1e9, -1e9, -1e9]; for (let i = 0; i < s.g.p.length; i += 3) w(s.m, s.g.p, i).forEach((v, k) => { l[k] = Math.min(l[k], v); h[k] = Math.max(h[k], v); }); return [l, h]; };
   const drop = f => { for (let i = S.length - 1; i >= 0; i--) if (f(S[i])) S.splice(i, 1); };
-  const bx = (y, z) => E.backX(Math.min(y + 4.8, 91), z), edge = z => { const p = E.hEdge(z); return [p[0], p[1] - 4.8]; }, wall = (x, y) => E.Z(x, y + 4.8), pane = (x, y) => E.gz(x, y + 4.8);
+  const bx = (y, z) => E.gateI(Math.min(y + 4.8, 91), z), edge = z => { const p = E.hEdge(z); return [p[0], p[1] - 4.8]; }, wall = (x, y) => E.Z(x, y + 4.8), pane = (x, y) => E.gz(x, y + 4.8);
   // both faces of a thin sheet
   const two = (f, nu, nv, d = .12) => merge([sheet(f, nu, nv), I], [sheet((u, v) => { const p = f(1 - u, v); return p; }, nu, nv), T(0, 0, 0)]);
   // rounded rectangle, 0 to 1 around
@@ -20,16 +20,20 @@ const Trunk = (S, LOOK) => { const E = globalThis.EGS; if (!E || !S.some(s => s.
   const xi = z => -309.2 + 2.4 * (Math.abs(z) / 52) ** 2.4, top_ = z => edge(z)[1] - 1.1;
   // inner skin of the gate: flat behind the lining, rolling up to meet the edge under the glass
   const shell = (y, z) => { const t = top_(z), e = edge(z); return lerp(Math.max(xi(z) - 2.6, bx(y, z) + 1.4), e[0] + 1.7, ss(t - 7, t, y)); };
-  add('tailgate', two((u, v) => { const z = lerp(-57, 57, u); if (v < .06) return [lerp(bx(57.2, z) + .5, shell(57.4, z), v / .06), 57.2, z]; const k = (v - .06) / .94, t = top_(z), y = lerp(57.2, t, Math.min(1, k / .94)); const x = shell(y, z); if (k <= .94) return [x, y, z]; return [lerp(x, edge(z)[0] + .5, (k - .94) / .06), t, z]; }, 80, 50), 'paint', I, eT);
-  both(s => add('tailgate', two((u, v) => { const y = lerp(57.2, top_(57), u), a = bx(y, 57.2) + .4; return [lerp(Math.min(a, shell(y, 57) - .1), shell(y, 57), v), y, s * 57]; }, 30, 4), 'paint', I, eT));
+  // the lower corners are rounded like the outer skin
+  const zW = y => { const b = 60.7 - y; return b > 0 ? 53 + Math.sqrt(Math.max(.2, 16 - b * b)) : 57; };
+  add('tailgate', two((u, v) => { let z = lerp(-57, 57, u); if (v < .06) { z *= zW(57.2) / 57; return [lerp(bx(57.2, z) + .5, shell(57.4, z), v / .06), 57.2, z]; } const k = (v - .06) / .94, t = top_(z), y = lerp(57.2, t, Math.min(1, k / .94)); z *= zW(y) / 57; const x = shell(y, z); if (k <= .94) return [x, y, z]; return [lerp(x, edge(z)[0] + .5, (k - .94) / .06), t, z]; }, 80, 50), 'paint', I, eT);
+  both(s => add('tailgate', two((u, v) => { const y = lerp(57.2, top_(57), u ** 1.5), q = zW(y), a = bx(y, q + .2) + .4; return [lerp(Math.min(a, shell(y, q) - .1), shell(y, q), v), y, s * q]; }, 40, 4), 'paint', I, eT));
   // lining: one deep plastic tray with rounded ends, a sloped front edge and a hump over the latch
   const LW = 53, Y0 = 58.2, HZ = 5, YT = z => top_(cl(z, -48, 48)) - .5, GR = z => YT(z) - 7.6;
+  // never closer than 1.7 cm to the gate's outer skin
+  const off_ = (y, z, x) => { const m = bx(y, z) + 1.7, d = x - m; return d > 2 ? x : m + .5 * (d + Math.sqrt(d * d + .25)); };
   const lin = (y, z) => { const t = YT(z), a = Math.abs(z), d = Math.min(LW - a, y - Y0, t - y), rx = cl((a - (LW - 9)) / 9), ry = cl((Y0 + 9 - y) / 9), dc = rx > 0 && ry > 0 ? 9 * (1 - Math.hypot(rx, ry)) : d, D = Math.max(0, Math.min(d, dc)), k = Math.sqrt(1 - (1 - cl(D / 2.2)) ** 2);
     const slope = 2.9 * ss(GR(z) + .3, t + .6, y) ** 1.2, line = .28 * Math.exp(-(((y - GR(z)) / .28) ** 2)), hump = 5.4 * ss(5.3, 4.2, Math.abs(z - HZ)) * ss(t - 8.4, t - 5.2, y), cup = 1.5 * ss(8, 7.3, Math.abs(z + 9.6)) * ss(2.7, 2.1, Math.abs(y - t + 4.9)), rim = .45 * ss(9, 8.4, Math.abs(z + 9.6)) * ss(3.6, 3, Math.abs(y - t + 4.9));
-    return shell(y, z) * 0 + lerp(xi(z) - 2.6, xi(z) + 1.5 - slope * (1 - ss(5.6, 4.4, Math.abs(z - HZ)) * .75) - line - cup + rim + hump, k); };
+    return off_(y, z, lerp(xi(z) - 2.6, xi(z) + 1.5 - slope * (1 - ss(5.6, 4.4, Math.abs(z - HZ)) * .75) - line - cup + rim + hump, k)); };
   const du = u => { const q = 2 * u - 1; return Math.sin(q * PI / 2) * .35 + q * .65; };
   add('gatelining', sheet((u, v) => { const z = LW * du(1 - u) , t = YT(z), y = lerp(Y0, t, (du(v) + 1) / 2); return [lin(y, z), y, z]; }, 230, 90), 'dashc', I, eL);
-  add('gatelining', sheet((u, v) => { const z = LW * du(u), t = YT(z), y = lerp(Y0, t, v); return [xi(z) - 2.62, y, z]; }, 40, 10), 'dashc', I, eL);
+  add('gatelining', sheet((u, v) => { const z = LW * du(u), t = YT(z), y = lerp(Y0, t, v); return [Math.max(xi(z) - 2.62, bx(y, z) + 1.3), y, z]; }, 40, 10), 'dashc', I, eL);
   { // latch mouth, pull handle, light access doors, screw and cable notches
     const yT = YT(HZ); add('gatelatch', merge([box(3, 1.2, 3.4, .3), T(-304.6, yT - .35, HZ)], [box(1, 3.4, 2.4, .3), T(xi(HZ) + 6.55, yT - 1.7, HZ)]), 'void', I, eT, { nm: 'Tailgate latch', nt: 'The hook in here grabs the steel loop on the glass. A dab of white grease keeps it quiet.' });
     add('gatelatch', merge([beam([[-306, yT - 1.6, HZ], [-305.6, yT - .4, HZ], [-304.4, yT + .05, HZ], [-303.5, yT - .7, HZ]], .8, .7, [0, 0, 1], 5), I]), 'steel', I, eT, { nm: 'Latch hook', nt: 'Grabs the steel loop on the glass.' });
@@ -127,8 +131,8 @@ const Trunk = (S, LOOK) => { const E = globalThis.EGS; if (!E || !S.some(s => s.
 
   // ---------- doors: the paint now reaches the same line as the panel behind, with a thin black strip on top, and the window frame tucks under the roof edge
   { drop(s => { if (s.id !== 'door' || s.c !== LOOK.trim) return false; const [l, h] = bb(s); return l[1] > 75 && h[1] < 84 && h[0] - l[0] > 100; });
-    const bl = x => E.belt(x), bz = (A, C, B, t) => [0, 1, 2].map(i => (1 - t) ** 2 * A[i] + 2 * t * (1 - t) * C[i] + t * t * B[i]), F = -53.6, B = E.DRy(86) + .3; both(s => { const ex = [0, 0, s * 96], sd = f => s > 0 ? f : (u, v) => f(1 - u, v), lip = (x, v) => { const a = bl(x) - .9, b = bl(x) + 1.2, S0 = [x, a, E.Z(x, a) + .05], T_ = [x, b, E.gz(x, b) + .25], q = bz(S0, [x, a + (b - a) * .42 + .4, S0[2] * .985], T_, v); return [q[0], q[1] - 4.8, s * q[2]]; };
-      add('door', sheet(sd((u, v) => lip(lerp(B, F, u), v)), 80, 12), 'paint', I, ex); add('door', sheet(sd((u, v) => { const x = lerp(B, F, 1 - u); return lip(x, v).map((q, i) => i === 2 ? q - s * .25 : q); }), 60, 4), 'paint', I, ex);
+    const bl = x => E.belt(x), bz = (A, C, B, t) => [0, 1, 2].map(i => (1 - t) ** 2 * A[i] + 2 * t * (1 - t) * C[i] + t * t * B[i]), FR = v => E.DFy(bl(-53) - .9 + 2.1 * v) - .5, F = -69.6, B = E.DRy(86) + .3; both(s => { const ex = [0, 0, s * 96], sd = f => s > 0 ? f : (u, v) => f(1 - u, v), lip = (x, v) => { const a = bl(x) - .9, b = bl(x) + 1.2, S0 = [x, a, E.Z(x, a) + .05], T_ = [x, b, E.gz(x, b) + .25], q = bz(S0, [x, a + (b - a) * .42 + .4, E.Z(x, a + (b - a) * .42 + .4) + .05], T_, v); return [q[0], q[1] - 4.8, s * q[2]]; };
+      add('door', sheet(sd((u, v) => lip(lerp(B, FR(v), u), v)), 80, 12), 'paint', I, ex); add('door', sheet(sd((u, v) => { const x = lerp(B, FR(v), 1 - u); return lip(x, v).map((q, i) => i === 2 ? q - s * .25 : q); }), 60, 4), 'paint', I, ex);
       add('door', sheet(sd((u, v) => { const x = lerp(B + .2, F, u), t = v * PI * 1.15 - .3, y = bl(x) + 1.05 + .85 * (1 - Math.cos(t)); return [x, y - 4.8, s * (E.gz(x, y) + .1 + .75 * Math.sin(t))]; }), 80, 12), 'trim', I, ex, { nm: 'Window belt strip', nt: 'Wipes the glass as it goes down.' }); });
     for (const s of S) if (s.id === 'door' && s.c === LOOK.trim) { const [l, h] = bb(s); if (h[1] < 117) continue; const p = new Float32Array(s.g.p), m = s.m; let hit = 0; for (let i = 0; i < p.length; i += 3) { const q = w(m, s.g.p, i), d = -1.1 * ss(118.6, 120.4, q[1]) * ss(-158, -164, q[0]) * Math.sign(q[2]); if (!d) continue; hit = 1; for (let k = 0; k < 3; k++) p[i + k] += m[k * 4 + 2] * d / (m[k * 4] ** 2 + m[k * 4 + 1] ** 2 + m[k * 4 + 2] ** 2); } if (hit) { s.g = { ...s.g, p }; for (const k of ['h', 'c', 'r']) delete s.g[k]; } } }
 
