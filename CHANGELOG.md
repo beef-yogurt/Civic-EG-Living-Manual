@@ -8,7 +8,7 @@ Newest first.
 - **Bolts.** All the bolts, nuts and screws the bolt test checks now sit right or have a reason they don't look like a plain bolt (cone seats on lug nuts, nuts under the carpet). The front brake hose fitting was rebuilt: caliper, copper washer, hose eye, copper washer, bolt. The starter's bolts moved out from behind its body.
 - **Brake and fuel lines** under the floor go through the crossmembers in rubber strips.
 - **Tools.** Checked the tools in every walkthrough. A ratchet or torque wrench that had no room becomes a flat wrench, a screwdriver leans away from what's beside it, and bolts don't back out through the body. Fixed: on an open door, the tools and hands worked where the door would be if it were shut. Fixed: loosening the axle nut showed no breaker bar. Now the center cap comes off and the bar goes on.
-- **Faster return visits.** The car's curved shapes are saved on your device the first time (about 30 MB) and read back after that. In my test the wait dropped from about 20 seconds to 12 on a slow machine without a graphics card. A new version of the car clears the old copy by itself.
+- **Faster return visits.** The car's curved shapes are saved on your device the first time (about 30 MB) and read back after that. Measured on the owner's PC, the wait dropped from about 16 seconds to 7 or 8. A new version of the car clears the old copy by itself.
 
 ## December 31, 2026: every bolt accounted for
 
