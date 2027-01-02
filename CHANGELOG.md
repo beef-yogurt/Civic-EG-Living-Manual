@@ -2,6 +2,10 @@
 
 Newest first.
 
+## January 1, 2027: no more mist from the headlights
+- Took out the visible beams in the air. They looked like water spraying from the lamps, and clean air doesn't show a beam anyway. The light still shines through the glass and lands on the floor.
+- The glare around the lamps is smaller and even on both sides.
+
 ## January 1, 2027: lights that really shine
 - Headlights: a bulb behind the glass lights up the silver bowl, and the ribbed lens breaks it into bright stripes. How much you see changes with where you stand, like a real bowl. Lows are white, highs are yellow, like the owner's car.
 - The beam lands on the floor with a flat cutoff on low and a far bright spot on high. At night you can see it in the air.
