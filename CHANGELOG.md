@@ -2,6 +2,13 @@
 
 Newest first.
 
+## January 1, 2027: lights that really shine
+- Headlights: a bulb behind the glass lights up the silver bowl, and the ribbed lens breaks it into bright stripes. How much you see changes with where you stand, like a real bowl. Lows are white, highs are yellow, like the owner's car.
+- The beam lands on the floor with a flat cutoff on low and a far bright spot on high. At night you can see it in the air.
+- Tail lights: two bulbs glow as hot spots behind the red lens, dim when driving and much brighter on the brake. Turn signals glow amber and the backup lights white. They color the floor and bumper near them.
+- Bulbs take a moment to warm up and fade out.
+- The size and spread of the beam are typical for this kind of headlight, not measured on the owner's car.
+
 ## January 1, 2027: steering wheel, window cranks, door handles, hood lever, sharp picture
 - Steering wheel: grab it and turn it. It follows your hand, stays where you leave it, and the front wheels turn with it. It works through a window too when you're close to the car.
 - Window cranks: the handle stays under the cursor all the way around, on both doors, with the door open or shut.
